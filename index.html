@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Overview - CDAL &amp; BSX Hub</title>
+<link rel="stylesheet" href="site.css?v=8bf2d178dd">
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark mark-light"><svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+<title id="title">CDAL: mark</title>
+<rect x="4" y="4" width="56" height="56" rx="5.00" fill="#0D1015"/><path fill="#FFFFFF" d="M19.91 41.66Q17.97 41.66 16.52 40.8Q15.07 39.94 14.29 38.36Q13.52 36.78 13.52 34.62Q13.52 32.39 14.32 30.79Q15.11 29.19 16.57 28.3Q18.03 27.42 20.02 27.42Q21.81 27.42 23.13 28.15Q24.44 28.88 25.21 30.21Q25.97 31.54 26.04 33.35H22.87Q22.59 32.02 21.85 31.29Q21.11 30.56 20 30.56Q18.56 30.56 17.74 31.62Q16.92 32.68 16.92 34.62Q16.92 36.47 17.72 37.49Q18.51 38.52 19.91 38.52Q20.89 38.52 21.58 37.91Q22.26 37.3 22.59 36.19H25.77Q25.64 37.87 24.87 39.1Q24.1 40.33 22.82 40.99Q21.54 41.66 19.91 41.66ZM33.34 41.59Q31.73 41.59 30.53 40.73Q29.33 39.87 28.67 38.29Q28.02 36.71 28.02 34.55Q28.02 32.37 28.67 30.79Q29.33 29.21 30.53 28.35Q31.73 27.49 33.34 27.49Q34.32 27.49 35.13 27.91Q35.94 28.34 36.33 29.1H37.14V22.75H40.67V41.25H37.14V39.98H36.33Q35.94 40.72 35.13 41.16Q34.32 41.59 33.34 41.59ZM34.39 38.45Q35.81 38.45 36.59 37.42Q37.38 36.38 37.38 34.53Q37.38 32.68 36.59 31.65Q35.81 30.63 34.39 30.63Q32.99 30.63 32.21 31.66Q31.42 32.7 31.42 34.55Q31.42 36.4 32.21 37.43Q32.99 38.45 34.39 38.45Z"/><rect x="43.94" y="22.75" width="6.54" height="18.49" fill="#D7263D"/>
+</svg></span>
+      <span class="brand-mark mark-dark"><svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+<title id="title">CDAL: mark</title>
+<rect x="4" y="4" width="56" height="56" rx="5.00" fill="#F1F2F4"/><path fill="#0D1015" d="M19.91 41.66Q17.97 41.66 16.52 40.8Q15.07 39.94 14.29 38.36Q13.52 36.78 13.52 34.62Q13.52 32.39 14.32 30.79Q15.11 29.19 16.57 28.3Q18.03 27.42 20.02 27.42Q21.81 27.42 23.13 28.15Q24.44 28.88 25.21 30.21Q25.97 31.54 26.04 33.35H22.87Q22.59 32.02 21.85 31.29Q21.11 30.56 20 30.56Q18.56 30.56 17.74 31.62Q16.92 32.68 16.92 34.62Q16.92 36.47 17.72 37.49Q18.51 38.52 19.91 38.52Q20.89 38.52 21.58 37.91Q22.26 37.3 22.59 36.19H25.77Q25.64 37.87 24.87 39.1Q24.1 40.33 22.82 40.99Q21.54 41.66 19.91 41.66ZM33.34 41.59Q31.73 41.59 30.53 40.73Q29.33 39.87 28.67 38.29Q28.02 36.71 28.02 34.55Q28.02 32.37 28.67 30.79Q29.33 29.21 30.53 28.35Q31.73 27.49 33.34 27.49Q34.32 27.49 35.13 27.91Q35.94 28.34 36.33 29.1H37.14V22.75H40.67V41.25H37.14V39.98H36.33Q35.94 40.72 35.13 41.16Q34.32 41.59 33.34 41.59ZM34.39 38.45Q35.81 38.45 36.59 37.42Q37.38 36.38 37.38 34.53Q37.38 32.68 36.59 31.65Q35.81 30.63 34.39 30.63Q32.99 30.63 32.21 31.66Q31.42 32.7 31.42 34.55Q31.42 36.4 32.21 37.43Q32.99 38.45 34.39 38.45Z"/><rect x="43.94" y="22.75" width="6.54" height="18.49" fill="#F04B60"/>
+</svg></span>
+      <span>
+        <div class="brand-title">CDAL &middot; BSX &middot; BSX Lua</div>
+        <div class="brand-sub">Crimson Desert Address Library &amp; Script Extender</div>
+      </span>
+    </a>
+    <div class="top-actions">
+      <span class="pill-stat num">Game <b>2.06.01</b> (<code>1.0.0.3850</code>)</span>
+      <span class="pill-stat num">CDAL IDs <b>4,776 / 4,776</b></span>
+      <span class="pill-stat num">Lua API <b>427</b> fn &middot; <b>48</b> ev</span>
+      <button type="button" id="theme-toggle">Theme</button>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Primary navigation">
+    <a href="index.html" aria-current="page">Overview</a><a href="docs.html">Docs</a><a href="lua-api.html">Lua API</a><a href="examples.html">Examples &amp; Cookbook</a><a href="game-builds.html">Game Builds &amp; IDs</a><a href="mods.html">Enrolled Mods</a><span class="spacer"></span><a class="ext-link" href="https://github.com/cdal-dev/CDAL" target="_blank" rel="noopener">GitHub</a><a class="ext-link" href="https://ko-fi.com/ratrider" target="_blank" rel="noopener"><span class="heart">&#9829;</span>Support on Ko-fi</a>
+  </nav>
+
+  <main>
+    
+  <section class="grid-4" aria-label="Ecosystem metrics">
+    <div class="card">
+      <div class="kpi-label">Latest Recorded Build</div>
+      <div class="kpi-val">2.06.01</div>
+      <div class="kpi-sub">Exe <code>1.0.0.3850</code> &middot; Added 2026-11-30</div>
+    </div>
+    <div class="card">
+      <div class="kpi-label">CDAL Engine Database</div>
+      <div class="kpi-val">4,776 <span style="font-size:13px;color:var(--muted);font-weight:400">/ 4,776 IDs</span></div>
+      <div class="kpi-sub">2,855 fn &middot; 1,502 hooks &middot; 238 offsets &middot; 262 data &middot; 106 vtables</div>
+      <div class="kpi-sub" id="ids-breakdown">181 replaced or removed &middot; 6 held for BSX on 2.06.01 (4,963 cataloged across all builds)</div>
+    </div>
+    <div class="card">
+      <div class="kpi-label">BSX Lua API (1-8)</div>
+      <div class="kpi-val">427 <span style="font-size:13px;color:var(--muted);font-weight:400">functions</span></div>
+      <div class="kpi-sub">48 events &middot; 176 types &middot; 56 namespaces &middot; <a href="lua-api.html">API docs &rarr;</a></div>
+    </div>
+    <div class="card">
+      <div class="kpi-label">Cookbook &amp; Examples</div>
+      <div class="kpi-val">125 <span style="font-size:13px;color:var(--muted);font-weight:400">entries</span></div>
+      <div class="kpi-sub">37 Cookbook recipes + 82 Lua + 6 C/C++ &middot; <a href="examples.html">Browse source &rarr;</a></div>
+    </div>
+  </section>
+
+  <section class="grid-3" aria-label="Platform pillars">
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+        <h3>1. CDAL (Core Foundation)</h3>
+        <span class="badge ok">v0.8.0 &middot; Public Beta</span>
+      </div>
+      <p style="margin:0 0 10px;color:var(--muted)">Permanent numeric IDs for 4,963 targets across 1,619 BlackSpace namespaces in <code>CrimsonDesert.exe</code> plus a shared hook chain manager (<code>cdal::hooks</code>).</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn primary" href="game-builds.html">Browse 4,963 IDs</a>
+        <a class="btn" href="docs.html#quickstart">Quickstart</a>
+        <a class="btn" href="mods.html">Enroll a Mod</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+        <h3>2. BSX &amp; BSX Lua (Script Extender)</h3>
+        <span class="badge accent">v0.4.0 &middot; Public Alpha</span>
+      </div>
+      <p style="margin:0 0 10px;color:var(--muted)">Event dispatcher, per-slot <code>CoSave</code>, tiered Lua runtime (<code>Safe</code> / <code>Changes</code> / <code>Native</code>), <code>tweaks.json</code> packs, and Experimental default-off F10 ImGui overlay (<code>BSX.Lua.UI/5</code>).</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn primary" href="lua-api.html">Lua API Reference</a>
+        <a class="btn" href="docs.html#bsx-integration">Integrating with BSX</a>
+        <a class="btn" href="docs.html#lua-first-mod">First Lua Mod</a>
+        <a class="btn" href="#tiers">INI Gates &amp; Tiers</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+        <h3>3. CDAL Studio &amp; Cookbook</h3>
+        <span class="badge">Public Beta &middot; Desktop + CLI</span>
+      </div>
+      <p style="margin:0 0 10px;color:var(--muted)">Integrated workbench for C++ ASI porting and BSX Lua authoring: offline runner (<code>bsx-lua-run</code>), Flow Builder, Tweak Pack editor, Live Game Inspector, and 125 recipes &amp; examples.</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn primary" href="examples.html">Open Cookbook</a>
+        <a class="btn" href="docs.html#studio">Studio Guide</a>
+        <a class="btn" href="game-builds.html">Build Fingerprints</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-head">
+    <h2>Documentation</h2>
+    <span class="sub"><a href="docs.html">Browse all 28 guides &rarr;</a></span>
+  </div>
+  <section class="grid-4" aria-label="Documentation by reader">
+    <div class="card">
+      <h3>Players</h3>
+      <ul class="doc-dir-list">
+        <li><a href="docs.html#quickstart">Quickstart &amp; Install</a></li>
+        <li><a href="docs.html#game-updates">After a Game Update</a></li>
+        <li><a href="docs.html#reporting">Report a Problem</a> &middot; <a href="report-api.html">API Issue</a></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Mod Authors</h3>
+      <ul class="doc-dir-list">
+        <li><a href="docs.html#porting-guide">Porting an .asi Mod</a></li>
+        <li><a href="docs.html#mod-authors">Using CDAL in a Plugin</a></li>
+        <li><a href="docs.html#studio">CDAL Studio</a></li>
+        <li><a href="docs.html#packs">Site Packs</a> &middot; <a href="docs.html#enroll">Enroll</a></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>BSX &amp; BSX Lua</h3>
+      <ul class="doc-dir-list">
+        <li><a href="docs.html#bsx-integration">Integrating with BSX &amp; Lua</a></li>
+        <li><a href="docs.html#lua-first-mod">Your First Lua Mod</a> &middot; <a href="docs.html#lua-guide">Lua Guide</a></li>
+        <li><a href="docs.html#bsx-guide">BSX Loader</a> &middot; <a href="docs.html#bsx-events">Game Events</a></li>
+        <li><a href="docs.html#bsx-overlay">BSX Overlay (F10)</a> &middot; <a href="docs.html#bsx-cosave">Co-Save</a></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Reference &amp; Agents</h3>
+      <ul class="doc-dir-list">
+        <li><a href="docs.html#api-reference">C / C++ API Reference</a></li>
+        <li><a href="docs.html#porting-recipes">Porting Recipes</a> &middot; <a href="docs.html#id-finding">ID Finding</a></li>
+        <li><a href="docs.html#contributing">Contributing &amp; Patch Day</a></li>
+        <li><a href="docs.html#agents">AI Coding Agents</a> &middot; <a href="docs.html#format">Formats</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="section-head">
+    <h2>Explore by Subsystem</h2>
+    <span class="sub">Selected entry points across Lua namespaces, declarative tweak packs, and native C/C++ interfaces</span>
+  </div>
+  <section class="grid-3" aria-label="Subsystems and entry points">
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+        <h3>Data-Only Tweak Packs</h3>
+        <span class="badge ok">tweaks.json</span>
+      </div>
+      <p style="margin:0 0 10px;color:var(--muted)">Edit stack sizes, item prices, craft tools, recipes, stores, and buff multipliers declaratively in JSON (no Lua required; reverted on unload).</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn" href="lua-api.html#game.tweaks">game.tweaks API</a>
+        <a class="btn" href="examples.html#zero_code_balance_pack">Balance Pack Example</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+        <h3>ImGui Overlays, HUDs &amp; Audio</h3>
+        <span class="badge accent">BSX.Lua.UI/5</span>
+      </div>
+      <p style="margin:0 0 10px;color:var(--muted)">Themed ImGui panels (<code>set_theme</code>), live search lists, sliders, pinned HUD overlays, DX12 draw calls, WAV chimes (<code>bsx.audio</code>), easings (<code>bsx.tween</code>), and <code>CoSave</code>.</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn" href="lua-api.html#bsx.ui.panel">bsx.ui.panel API</a>
+        <a class="btn" href="examples.html#hud_overlay">HUD Overlay Example</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+        <h3>World, Weather, Camera &amp; VFX</h3>
+        <span class="badge warn">VFX Experimental Test</span>
+      </div>
+      <p style="margin:0 0 10px;color:var(--muted)">Free Cam, FOV/DOF overrides, Free Fly, sprint &amp; jump multipliers, time-of-day freeze/scale, volumetric-cloud weather presets &amp; sliders, and Experimental Test native <code>.effect</code> VFX sockets (<code>game.vfx.sockets()</code>).</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn" href="lua-api.html#game.vfx">game.vfx API</a>
+        <a class="btn" href="lua-api.html#game.camera">Camera &amp; Movement API</a>
+        <a class="btn" href="examples.html#recipe_spellcraft_enchants">VFX Cookbook Recipe</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+        <h3>Items, Inventory, Stats &amp; Hooks</h3>
+        <span class="badge">56 Namespaces</span>
+      </div>
+      <p style="margin:0 0 10px;color:var(--muted)">Bilingual item catalog search (<code>game.items.search</code>), category trees, inventory grants, player stat deltas, and composable priority hooks (<code>game.hooks</code>).</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn" href="lua-api.html#game.items">game.items API</a>
+        <a class="btn" href="examples.html#player_toolkit">Player Toolkit Example</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+        <h3>Appearance, Quests, Pets &amp; World Sim</h3>
+        <span class="badge">Lua API 6-8</span>
+      </div>
+      <p style="margin:0 0 10px;color:var(--muted)">Inspect character definitions, outfits &amp; dyes, skills, active quests, merchants, factions, fishing tables, pets, mounts, minigames, and interaction prompts.</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn" href="lua-api.html#game.appearance">Appearance &amp; World APIs</a>
+        <a class="btn" href="examples.html#api7_showcase">API 7 Showcase</a>
+        <a class="btn" href="examples.html#combat_overhaul_kit">Combat Overhaul (API 8)</a>
+        <a class="btn" href="examples.html#recipe_godmode_sandbox">God Mode &amp; Sandbox</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+        <h3>Native C++ ASIs &amp; BSX C Plugins</h3>
+        <span class="badge">C / C++23</span>
+      </div>
+      <p style="margin:0 0 10px;color:var(--muted)">Full native plugins linking <code>cdal.lib</code> with conflict-free <code>FunctionHook</code>/<code>MidHook</code>/<code>Patch</code> chains or subscribing to BSX's C ABI dispatcher (<code>bsx.h</code>).</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn" href="game-builds.html">CDAL ID Explorer</a>
+        <a class="btn" href="examples.html#shared_hooks">Shared Hooks C++</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-head">
+    <h2>Quickstart by Role</h2>
+    <span class="sub">Minimal starter snippets across CLI, JSON, INI, Lua, and C++</span>
+  </div>
+  <div class="card">
+    <div class="pill-row" role="tablist" style="margin-bottom:12px">
+      <button type="button" class="tab-pill" data-qs="players" aria-pressed="true">For Players</button>
+      <button type="button" class="tab-pill" data-qs="pack" aria-pressed="false">Data-Only Tweak Pack</button>
+      <button type="button" class="tab-pill" data-qs="lua" aria-pressed="false">Lua Mod + Overlay</button>
+      <button type="button" class="tab-pill" data-qs="cpp" aria-pressed="false">C++ ASI Mod</button>
+      <button type="button" class="tab-pill" data-qs="patch" aria-pressed="false">After a Game Patch</button>
+    </div>
+
+    <div class="qs-body active" id="qs-players">
+      <p style="margin:0 0 8px"><strong>Install CDAL once</strong> for all CDAL-based <code>.asi</code> mods. Add <strong>BSX</strong> when using Lua scripts or BSX plugins, and flip only the INI gates you want under <code>Crimson Desert\bin64\</code>.</p>
+      <div class="code-box">
+        <div class="code-top"><div class="code-top-left"><span class="lang-pill">CLI</span><span>Update CDAL addresses after a Steam patch</span></div><button type="button" onclick="cdalCopyText(this, document.getElementById('snip-player-cli').textContent)">Copy</button></div>
+        <pre id="snip-player-cli" data-lang="cli">Crimson Desert\bin64\CDAL\Update CDAL.cmd</pre>
+      </div>
+      <div class="code-box">
+        <div class="code-top"><div class="code-top-left"><span class="lang-pill">INI</span><span>Optional player settings for BSX Overlay &amp; Server Commands</span></div><button type="button" onclick="cdalCopyText(this, document.getElementById('snip-player-ini').textContent)">Copy</button></div>
+        <pre id="snip-player-ini" data-lang="ini">; BSX\plugins\BSX.Overlay.dll.ini (Experimental, off by default)
+[Overlay]
+Enabled=1 ; Press F10 in game for mod panels
+
+; BSX\plugins\BSX.Lua.dll.ini
+[Lua]
+SnapshotProvider=1 ; Read-only actor/player snapshots (default on)
+ServerCommands=1   ; Unlock gameplay/world mutations for approved mods</pre>
+      </div>
+    </div>
+
+    <div class="qs-body" id="qs-pack">
+      <p style="margin:0 0 8px">Place a <code>script.json</code> and <code>tweaks.json</code> in your mod folder to adjust stack limits, stamina cost, or parry windows without writing Lua.</p>
+      <div class="code-box">
+        <div class="code-top"><div class="code-top-left"><span class="lang-pill">JSON</span><span>Data-only balance preset in tweaks.json (schema_version 2)</span></div><button type="button" onclick="cdalCopyText(this, document.getElementById('snip-pack').textContent)">Copy</button></div>
+        <pre id="snip-pack" data-lang="json">{
+  "schema_version": 2,
+  "items": {
+    "1980": { "max_stack": 999 }
+  },
+  "gameplay": {
+    "stamina_cost_scale": 0.65,
+    "gather_multiplier": 2
+  },
+  "hooks": [
+    { "channel": "on_parry_window", "mult": 1.35, "add": 0.0, "priority": 0, "enabled": true }
+  ]
+}</pre>
+      </div>
+    </div>
+
+    <div class="qs-body" id="qs-lua">
+      <p style="margin:0 0 8px">Create themed ImGui panels with item catalog search, audio/tween helpers, and automatic cleanup on reload.</p>
+      <div class="code-box">
+        <div class="code-top"><div class="code-top-left"><span class="lang-pill">Lua</span><span>Searchable themed UI + bilingual item search (Lua API 4+ / UI 5)</span></div><button type="button" onclick="cdalCopyText(this, document.getElementById('snip-lua').textContent)">Copy</button></div>
+        <pre id="snip-lua" data-lang="lua">-- My Item Browser (BSX Lua API 4+)
+local panel = bsx.ui.panel("My Item Browser")
+panel:set_theme({ accent = "#D7263D", child_bg = "#141318" })
+
+local rows = game.items.search("sword", 50, 0)
+local labels = {}
+for _, item in ipairs(rows) do
+  labels[#labels + 1] = string.format("%d: %s", item.id, item.name)
+end
+panel:listbox("Matches", labels, function(idx, label)
+  bsx.log("Selected: " .. label)
+end)</pre>
+      </div>
+    </div>
+
+    <div class="qs-body" id="qs-cpp">
+      <p style="margin:0 0 8px">Declare a <code>cdal::Feature</code>, resolve permanent IDs with <code>require()</code>, and install hooks through <code>cdal::hooks</code> so mods never clobber each other.</p>
+      <div class="code-box">
+        <div class="code-top"><div class="code-top-left"><span class="lang-pill">C++</span><span>Feature guard + shared hook chain (cdal::hooks)</span></div><button type="button" onclick="cdalCopyText(this, document.getElementById('snip-cpp').textContent)">Copy</button></div>
+        <pre id="snip-cpp" data-lang="cpp">#include &lt;cdal/cdal.hpp&gt;
+#include &lt;cdal/hooks.hpp&gt;
+#include &lt;cdal/ids.hpp&gt;
+
+using UpdateFn = void (*)(void*);
+static cdal::hooks::FunctionHook&lt;UpdateFn&gt; g_hook;
+static cdal::Feature feat{"My Mod", "Core hook"};
+
+void on_update(void* self) { g_hook.original()(self); }
+
+void init() {
+    std::string missing, err;
+    if (!feat.require({cdal::ids::Game::Update}, &amp;missing)) return;
+    if (!g_hook.install(cdal::ids::Game::Update, &amp;on_update, {"My Mod", 0}, &amp;err)) feat.off(err);
+}</pre>
+      </div>
+    </div>
+
+    <div class="qs-body" id="qs-patch">
+      <p style="margin:0 0 8px">When Steam updates <code>CrimsonDesert.exe</code>, CDAL Studio and <code>cdal_tools</code> validate every enrolled feature and build signature automatically.</p>
+      <div class="code-box">
+        <div class="code-top"><div class="code-top-left"><span class="lang-pill">CLI</span><span>Validate build coverage and enrolled mod readiness</span></div><button type="button" onclick="cdalCopyText(this, document.getElementById('snip-patch').textContent)">Copy</button></div>
+        <pre id="snip-patch" data-lang="cli">cdal-studio check .
+python -B -m cdal_tools validate --check-generated</pre>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-head" id="tiers">
+    <h2>Lua Security Tiers &amp; INI Switches</h2>
+    <span class="sub">Scripts run read-only by default; mutations and hooks require explicit opt-in</span>
+  </div>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Tier / Setting</th><th>Where</th><th>Default</th><th>What it enables</th></tr></thead>
+      <tbody>
+        <tr><td><span class="badge ok">Safe</span></td><td><code>script.json</code> (default)</td><td>Enabled on load</td><td>Read-only game snapshots, HUDs/panels (<code>bsx.ui</code>), corner toasts, draw primitives, bus</td></tr>
+        <tr><td><span class="badge warn">Changes</span></td><td><code>BSX.Lua.dll.ini</code></td><td>Manual approve (SHA-256)</td><td>Typed mutations (inventory/stats/weather/gameplay/tweaks) guarded by declared IDs &amp; FRAME checks</td></tr>
+        <tr><td><span class="badge fail">Native</span></td><td><code>BSX.Lua.dll.ini</code></td><td>Off (SHA-256)</td><td>Full trust: <code>cdal.rule</code> mid-hooks, <code>cdal.patch</code>, raw memory &amp; FFI (interpreted only)</td></tr>
+        <tr><td><code>[Lua] SnapshotProvider=1</code></td><td><code>BSX.Lua.dll.ini</code></td><td><code>0</code></td><td>Thread-safe actor list, nearby actors, cutscene flags, WeatherController state</td></tr>
+        <tr><td><code>[Lua] ServerCommands=1</code></td><td><code>BSX.Lua.dll.ini</code></td><td><code>0</code></td><td>Allows approved Changes scripts to modify stats, weather, inventory, equipment &amp; gameplay rates</td></tr>
+        <tr><td><code>[Overlay] Enabled=1</code></td><td><code>BSX.Overlay.dll.ini</code></td><td><code>0</code></td><td>Enables opt-in F10 ImGui workspace (DX12 or ReShade) &amp; <code>BSX.Lua.UI/5</code> panels</td></tr>
+        <tr><td><code>[BSX] UncheckedBuild=1</code></td><td><code>bsx.ini</code></td><td><code>0</code></td><td>Runs BSX hooks on builds not yet marked <code>bsx_checked</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="code-box">
+    <div class="code-top"><div class="code-top-left"><span class="lang-pill">INI</span><span>Sample BSX.Lua.dll.ini and bsx.ini configuration for mod authors &amp; testing</span></div><button type="button" onclick="cdalCopyText(this, document.getElementById('snip-bsx-ini').textContent)">Copy</button></div>
+    <pre id="snip-bsx-ini" data-lang="ini">; BSX\plugins\BSX.Lua.dll.ini
+[Lua]
+DevMode=1
+SnapshotProvider=1
+ServerCommands=1
+TimeBudgetMs=50
+
+; BSX\bsx.ini
+[BSX]
+CoSave=1
+WorldReady=1
+CombatEvents=1</pre>
+  </div>
+
+  <div class="section-head">
+    <h2>Opt-In Enrolled Mods</h2>
+    <span class="sub"><a href="mods.html">See enrollment requirements &rarr;</a></span>
+  </div>
+  <div class="grid-2">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px">
+            <a href="https://www.nexusmods.com/crimsondesert/mods/3768" target="_blank" rel="noopener"><strong>Crimson FastLoad</strong></a>
+            <span class="badge ok">Requirements met on 1.0.0.3850</span>
+          </div>
+          <div class="kpi-sub">By Ratrider &middot; 2 features &middot; 32 CDAL IDs &middot; Opt-in enrolled</div>
+        </div></div>
+
+  </main>
+
+  <footer class="footer">
+    <div>CDAL 0.8.0 &middot; BSX 0.4.0 &middot; Crimson Desert Address Library &amp; Script Extender &middot; Data updated <time datetime="2026-11-30">2026-11-30</time></div>
+    <div class="footer-links">
+      <a href="docs.html">Docs</a>
+      <a href="https://github.com/cdal-dev/CDAL" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/cdal-dev/CDAL/releases" target="_blank" rel="noopener">Releases</a>
+      <a href="https://discord.gg/Ucyp39ayUX" target="_blank" rel="noopener">Discord</a>
+      <a href="mods.html">Enroll a mod</a>
+    </div>
+  </footer>
+</div>
+<script src="common.js?v=4680047ca0"></script>
+<script>
+(function () {
+  var btns = document.querySelectorAll("[data-qs]");
+  btns.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var id = b.getAttribute("data-qs");
+      btns.forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+      document.querySelectorAll(".qs-body").forEach(function (p) {
+        p.classList.toggle("active", p.id === "qs-" + id);
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1559 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Game Builds &amp; CDAL IDs - CDAL &amp; BSX Hub</title>
+<link rel="stylesheet" href="site.css?v=8bf2d178dd">
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark mark-light"><svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+<title id="title">CDAL: mark</title>
+<rect x="4" y="4" width="56" height="56" rx="5.00" fill="#0D1015"/><path fill="#FFFFFF" d="M19.91 41.66Q17.97 41.66 16.52 40.8Q15.07 39.94 14.29 38.36Q13.52 36.78 13.52 34.62Q13.52 32.39 14.32 30.79Q15.11 29.19 16.57 28.3Q18.03 27.42 20.02 27.42Q21.81 27.42 23.13 28.15Q24.44 28.88 25.21 30.21Q25.97 31.54 26.04 33.35H22.87Q22.59 32.02 21.85 31.29Q21.11 30.56 20 30.56Q18.56 30.56 17.74 31.62Q16.92 32.68 16.92 34.62Q16.92 36.47 17.72 37.49Q18.51 38.52 19.91 38.52Q20.89 38.52 21.58 37.91Q22.26 37.3 22.59 36.19H25.77Q25.64 37.87 24.87 39.1Q24.1 40.33 22.82 40.99Q21.54 41.66 19.91 41.66ZM33.34 41.59Q31.73 41.59 30.53 40.73Q29.33 39.87 28.67 38.29Q28.02 36.71 28.02 34.55Q28.02 32.37 28.67 30.79Q29.33 29.21 30.53 28.35Q31.73 27.49 33.34 27.49Q34.32 27.49 35.13 27.91Q35.94 28.34 36.33 29.1H37.14V22.75H40.67V41.25H37.14V39.98H36.33Q35.94 40.72 35.13 41.16Q34.32 41.59 33.34 41.59ZM34.39 38.45Q35.81 38.45 36.59 37.42Q37.38 36.38 37.38 34.53Q37.38 32.68 36.59 31.65Q35.81 30.63 34.39 30.63Q32.99 30.63 32.21 31.66Q31.42 32.7 31.42 34.55Q31.42 36.4 32.21 37.43Q32.99 38.45 34.39 38.45Z"/><rect x="43.94" y="22.75" width="6.54" height="18.49" fill="#D7263D"/>
+</svg></span>
+      <span class="brand-mark mark-dark"><svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+<title id="title">CDAL: mark</title>
+<rect x="4" y="4" width="56" height="56" rx="5.00" fill="#F1F2F4"/><path fill="#0D1015" d="M19.91 41.66Q17.97 41.66 16.52 40.8Q15.07 39.94 14.29 38.36Q13.52 36.78 13.52 34.62Q13.52 32.39 14.32 30.79Q15.11 29.19 16.57 28.3Q18.03 27.42 20.02 27.42Q21.81 27.42 23.13 28.15Q24.44 28.88 25.21 30.21Q25.97 31.54 26.04 33.35H22.87Q22.59 32.02 21.85 31.29Q21.11 30.56 20 30.56Q18.56 30.56 17.74 31.62Q16.92 32.68 16.92 34.62Q16.92 36.47 17.72 37.49Q18.51 38.52 19.91 38.52Q20.89 38.52 21.58 37.91Q22.26 37.3 22.59 36.19H25.77Q25.64 37.87 24.87 39.1Q24.1 40.33 22.82 40.99Q21.54 41.66 19.91 41.66ZM33.34 41.59Q31.73 41.59 30.53 40.73Q29.33 39.87 28.67 38.29Q28.02 36.71 28.02 34.55Q28.02 32.37 28.67 30.79Q29.33 29.21 30.53 28.35Q31.73 27.49 33.34 27.49Q34.32 27.49 35.13 27.91Q35.94 28.34 36.33 29.1H37.14V22.75H40.67V41.25H37.14V39.98H36.33Q35.94 40.72 35.13 41.16Q34.32 41.59 33.34 41.59ZM34.39 38.45Q35.81 38.45 36.59 37.42Q37.38 36.38 37.38 34.53Q37.38 32.68 36.59 31.65Q35.81 30.63 34.39 30.63Q32.99 30.63 32.21 31.66Q31.42 32.7 31.42 34.55Q31.42 36.4 32.21 37.43Q32.99 38.45 34.39 38.45Z"/><rect x="43.94" y="22.75" width="6.54" height="18.49" fill="#F04B60"/>
+</svg></span>
+      <span>
+        <div class="brand-title">CDAL &middot; BSX &middot; BSX Lua</div>
+        <div class="brand-sub">Build fingerprints &amp; resolved CDAL symbol addresses</div>
+      </span>
+    </a>
+    <div class="top-actions">
+      <span class="pill-stat num">Game <b>2.06.01</b> (<code>1.0.0.3850</code>)</span>
+      <span class="pill-stat num">CDAL IDs <b>4,776 / 4,776</b></span>
+      <span class="pill-stat num">Lua API <b>427</b> fn &middot; <b>48</b> ev</span>
+      <button type="button" id="theme-toggle">Theme</button>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Primary navigation">
+    <a href="index.html">Overview</a><a href="docs.html">Docs</a><a href="lua-api.html">Lua API</a><a href="examples.html">Examples &amp; Cookbook</a><a href="game-builds.html" aria-current="page">Game Builds &amp; IDs</a><a href="mods.html">Enrolled Mods</a><span class="spacer"></span><a class="ext-link" href="https://github.com/cdal-dev/CDAL" target="_blank" rel="noopener">GitHub</a><a class="ext-link" href="https://ko-fi.com/ratrider" target="_blank" rel="noopener"><span class="heart">&#9829;</span>Support on Ko-fi</a>
+  </nav>
+
+  <main>
+    
+  <div class="section-head" style="margin-top:0">
+    <h2>Known Game Builds</h2>
+    <span class="sub"><code>cdal.dll</code> detects the running exe fingerprint and loads the matching build automatically</span>
+  </div>
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Game Version</th><th>Exe Build</th><th>Steam Build</th><th>Added</th><th>PE Timestamp / Size</th><th>Exe SHA-256</th><th>CDAL IDs</th>
+        </tr>
+      </thead>
+      <tbody id="builds-tbody"><tr>
+          <td><strong>2.06.01</strong></td>
+          <td><code>1.0.0.3850</code></td>
+          <td class="num">27031466</td>
+          <td>2026-11-30</td>
+          <td><code>0x6B0D18E9</code> / <code>0x142F3000</code></td>
+          <td><code title="08d72c2b1a7c938c50ff17b328b7f6719ccf84cefd58c67ae8d0e68676a4f954">08d72c2b1a7c...</code></td>
+          <td class="num"><strong>4,776</strong> / 4,776</td>
+        </tr><tr>
+          <td><strong>2.06.00</strong></td>
+          <td><code>1.0.0.3840</code></td>
+          <td class="num">26949954</td>
+          <td>2026-11-27</td>
+          <td><code>0x6B07E5E9</code> / <code>0x13D05000</code></td>
+          <td><code title="ea2d84d947521332b002359818960ffd97765f37b447503d8a1efad4040269c8">ea2d84d94752...</code></td>
+          <td class="num"><strong>4,776</strong> / 4,776</td>
+        </tr><tr>
+          <td><strong>2.05.01</strong></td>
+          <td><code>1.0.0.3732</code></td>
+          <td class="num">26776744</td>
+          <td>2026-11-19</td>
+          <td><code>0x6AFDC0CF</code> / <code>0x13C7E000</code></td>
+          <td><code title="dfcf5c507d09aa0e09cf9766db866fd1e7cf513b9dd7fdc72a8f121ba2d9a9d5">dfcf5c507d09...</code></td>
+          <td class="num"><strong>4,897</strong> / 4,907</td>
+        </tr><tr>
+          <td><strong>2.05.00</strong></td>
+          <td><code>1.0.0.3663</code></td>
+          <td class="num">26636972</td>
+          <td>2026-11-13</td>
+          <td><code>0x6AF5D198</code> / <code>0x144E9000</code></td>
+          <td><span style="color:var(--faint)">Not recorded</span></td>
+          <td class="num"><strong>4,897</strong> / 4,908</td>
+        </tr><tr>
+          <td><strong>2.04.08</strong></td>
+          <td><code>1.0.0.3576</code></td>
+          <td class="num">26480954</td>
+          <td>2026-11-07</td>
+          <td><code>0x6AED2E85</code> / <code>0x13CC4000</code></td>
+          <td><span style="color:var(--faint)">Not recorded</span></td>
+          <td class="num"><strong>3,845</strong> / 4,963</td>
+        </tr><tr class="extra-build">
+          <td><strong>2.04.06*</strong></td>
+          <td><code>1.0.0.3527</code></td>
+          <td class="num">26423880</td>
+          <td>2026-11-07</td>
+          <td><code>0x6AEA07A6</code> / <code>0x13EB2000</code></td>
+          <td><span style="color:var(--faint)">Not recorded</span></td>
+          <td class="num"><strong>1,992</strong> / 4,963</td>
+        </tr><tr class="extra-build">
+          <td><strong>2.04.05*</strong></td>
+          <td><code>1.0.0.3479</code></td>
+          <td class="num">26361232</td>
+          <td>2026-11-01</td>
+          <td><code>0x6AE6E3E8</code> / <code>0x14073000</code></td>
+          <td><span style="color:var(--faint)">Not recorded</span></td>
+          <td class="num"><strong>1,993</strong> / 4,963</td>
+        </tr><tr class="extra-build">
+          <td><strong>2.04.04*</strong></td>
+          <td><code>1.0.0.3462</code></td>
+          <td class="num">26356046</td>
+          <td>2026-11-01</td>
+          <td><code>0x6AE5F627</code> / <code>0x13E7F000</code></td>
+          <td><span style="color:var(--faint)">Not recorded</span></td>
+          <td class="num"><strong>1,016</strong> / 4,963</td>
+        </tr><tr class="extra-build">
+          <td><strong>2.04.03*</strong></td>
+          <td><code>1.0.0.3460</code></td>
+          <td class="num">26345091</td>
+          <td>2026-10-31</td>
+          <td><code>0x6AE58024</code> / <code>0x13EE0000</code></td>
+          <td><span style="color:var(--faint)">Not recorded</span></td>
+          <td class="num"><strong>1,016</strong> / 4,963</td>
+        </tr><tr class="extra-build">
+          <td><strong>2.04.02*</strong></td>
+          <td><code>1.0.0.3446</code></td>
+          <td class="num">26329202</td>
+          <td>2026-10-31</td>
+          <td><code>0x6AE46DD0</code> / <code>0x14268000</code></td>
+          <td><span style="color:var(--faint)">Not recorded</span></td>
+          <td class="num"><strong>1,015</strong> / 4,963</td>
+        </tr><tr class="extra-build">
+          <td><strong>2.04.00*</strong></td>
+          <td><code>1.0.0.3424</code></td>
+          <td class="num">26317560</td>
+          <td>2026-10-31</td>
+          <td><code>0x6AE387F2</code> / <code>0x145B9000</code></td>
+          <td><span style="color:var(--faint)">Not recorded</span></td>
+          <td class="num"><strong>1,014</strong> / 4,963</td>
+        </tr><tr class="extra-build">
+          <td><strong>2.04.00*</strong></td>
+          <td><code>1.0.0.3392</code></td>
+          <td class="num">26308950</td>
+          <td>2026-10-29</td>
+          <td><code>0x6AE2C6A6</code> / <code>0x1435A000</code></td>
+          <td><span style="color:var(--faint)">Not recorded</span></td>
+          <td class="num"><strong>1,013</strong> / 4,963</td>
+        </tr><tr class="extra-build">
+          <td><strong>2.03.01 and 2.03.02</strong></td>
+          <td><code>1.0.0.2976</code></td>
+          <td class="num">-</td>
+          <td>-</td>
+          <td><code>0x6AB28F00</code> / <code>0x173AB000</code></td>
+          <td><code title="57da440d72f4db974f25fef047cf84c4dadd999a88cb2a3c5af4c9bd67fde1e7">57da440d72f4...</code></td>
+          <td class="num"><strong>1,131</strong> / 4,963</td>
+        </tr></tbody>
+    </table>
+  </div>
+  <div class="toolbar">
+    <button type="button" id="toggle-builds">Show all 13 builds</button>
+    <span style="font-size:12px;color:var(--muted)">* Version matched by Steam patch date when not read directly from game files.</span>
+  </div>
+
+  <div class="notice">
+    <div><strong>Staged Patch Day updates:</strong> Broken IDs stay quarantined (<code>none</code>) rather than guessed when a patch alters layouts or protected code. Remaining IDs land in follow-up updates as they are verified (<a href="docs.html#game-updates/what-to-expect-on-patch-day">what to expect on Patch Day</a> &middot; <a href="docs.html#contributing/helping-on-patch-day">help resolve IDs via PR</a>).</div>
+    <span class="badge">Patch Day</span>
+  </div>
+
+  <div class="section-head">
+    <h2>CDAL ID Explorer &middot; 4,963 Symbols Across 1,619 Namespaces</h2>
+    <span class="sub num" id="id-count-status">Loading IDs...</span>
+  </div>
+
+  <div class="notice share-banner" id="shared-watch-banner" hidden>
+    <div id="shared-watch-info"></div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap">
+      <button type="button" class="primary" id="shared-watch-save">Save to My Tracked IDs</button>
+      <button type="button" id="shared-watch-copy">Copy share link</button>
+      <button type="button" id="shared-watch-close">Close shared view</button>
+    </div>
+  </div>
+
+  <section class="card tracker-card" id="id-tracker-panel" aria-label="My Tracked IDs">
+    <div class="tracker-head">
+      <div class="tracker-title-wrap">
+        <h3>My Tracked IDs</h3>
+        <span class="badge num" id="tracker-count">0 tracked</span>
+        <div class="tracker-stats" id="tracker-health"></div>
+      </div>
+      <div class="tracker-actions">
+        <button type="button" class="tab-pill" id="id-tracked-only" aria-pressed="false">Tracked only</button>
+        <button type="button" id="tracker-import-toggle" aria-expanded="false">Import / Backup</button>
+        <button type="button" id="tracker-share-btn">Share link</button>
+        <button type="button" id="tracker-publish-toggle" aria-expanded="false">Publish / Enroll</button>
+        <button type="button" id="tracker-clear-btn">Clear</button>
+      </div>
+    </div>
+    <div class="tracker-msg" id="tracker-storage-note" hidden>Browser storage is unavailable; your tracked IDs apply to this tab only and will not persist after reload.</div>
+    <div class="tracker-mods-bar">
+      <div class="tracker-mod-input">
+        <input type="text" id="tracker-new-mod" maxlength="60" placeholder="Local mod name...">
+        <button type="button" id="tracker-add-mod">Add mod label</button>
+      </div>
+      <label class="tracker-attach-lbl">Auto-attach on track:
+        <select id="tracker-attach-mod"><option value="">(none)</option></select>
+      </label>
+      <div class="tracker-chips" id="tracker-mod-chips"></div>
+    </div>
+
+    <div class="tracker-drawer" id="tracker-import-drawer" hidden>
+      <div class="tracker-form-grid">
+        <label class="tracker-field">Paste IDs, C++ <code>require({...})</code>, <code>script.json</code>, <code>CDAL-ENROLL-1:...</code>, or backup JSON
+          <textarea class="tracker-textarea" id="tracker-import-text" placeholder="WorldSystem::sInstance&#10;Game::Update&#10;269"></textarea>
+        </label>
+        <div>
+          <label class="tracker-field" style="margin-bottom:10px">Attach imported IDs to local mod label (optional)
+            <input type="text" id="tracker-import-mod" maxlength="60" placeholder="e.g. My Combat Mod">
+          </label>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button type="button" class="primary" id="tracker-import-btn">Import IDs</button>
+            <button type="button" id="tracker-export-backup">Export Backup JSON</button>
+          </div>
+          <div class="tracker-msg" id="tracker-import-msg"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tracker-drawer" id="tracker-publish-drawer" hidden>
+      <p style="margin:0 0 10px;font-size:12.5px;color:var(--muted)">Tracked IDs and local mod labels stay private in your browser until you share a <code>#watch=</code> link or submit an opt-in enrollment with <code>public_ids: true</code>. Once accepted, visitors who tick <strong>Show public mod tags</strong> see your mod next to its declared IDs.</p>
+      <div class="tracker-form-grid">
+        <label class="tracker-field">Source IDs to publish
+          <select id="pub-source"></select>
+        </label>
+        <label class="tracker-field">Feature name (shown on status board)
+          <input type="text" id="pub-feature" maxlength="60" value="Tracked IDs">
+        </label>
+        <label class="tracker-field">Mod name (as players know it)
+          <input type="text" id="pub-name" maxlength="60" placeholder="My Mod">
+        </label>
+        <label class="tracker-field">Author (Nexus handle)
+          <input type="text" id="pub-author" maxlength="40" placeholder="yourname">
+        </label>
+        <label class="tracker-field">Nexus Mods page (optional)
+          <input type="text" id="pub-nexus" placeholder="https://www.nexusmods.com/crimsondesert/mods/1234">
+        </label>
+        <label style="display:inline-flex;align-items:center;gap:6px;font-size:12.5px;align-self:end;padding-bottom:6px">
+          <input type="checkbox" id="pub-optin" checked> Show this mod on the public ID Explorer (<code>public_ids: true</code>)
+        </label>
+      </div>
+      <div class="tracker-errors" id="pub-errors" hidden></div>
+      <div class="grid-2" style="margin-bottom:0">
+        <div class="code-box" style="margin-top:0">
+          <div class="code-top">
+            <div class="code-top-left"><span class="lang-pill">CODE</span><span>Discord <code>#mod-status</code></span></div>
+            <div style="display:flex;gap:6px;align-items:center">
+              <button type="button" id="pub-copy-code">Copy code</button>
+              <a class="btn" id="pub-discord-link" href="https://discord.gg/Ucyp39ayUX" target="_blank" rel="noopener">Discord</a>
+            </div>
+          </div>
+          <pre id="pub-code" style="white-space:pre-wrap;word-break:break-all"></pre>
+        </div>
+        <div class="code-box" style="margin-top:0">
+          <div class="code-top">
+            <div class="code-top-left"><span class="lang-pill">JSON</span><span>GitHub Enroll Form</span></div>
+            <div style="display:flex;gap:6px;align-items:center">
+              <button type="button" id="pub-copy-json">Copy JSON</button>
+              <a class="btn" id="pub-github-link" href="https://github.com/cdal-dev/CDAL/issues/new?template=enroll-mod.yml" target="_blank" rel="noopener">GitHub Form</a>
+            </div>
+          </div>
+          <pre id="pub-json"></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="kind-strip" aria-label="Filter by ID kind">
+    <button type="button" class="kind-chip" data-kindchip="" aria-pressed="true">All Kinds <b>4,963</b></button>
+    <button type="button" class="kind-chip" data-kindchip="function" aria-pressed="false">Functions <b>2,855</b></button>
+    <button type="button" class="kind-chip" data-kindchip="code" aria-pressed="false">Code Hooks <b>1,502</b></button>
+    <button type="button" class="kind-chip" data-kindchip="offset" aria-pressed="false">Struct Offsets <b>238</b></button>
+    <button type="button" class="kind-chip" data-kindchip="data" aria-pressed="false">Globals / Data <b>262</b></button>
+    <button type="button" class="kind-chip" data-kindchip="vtable" aria-pressed="false">RTTI Vtables <b>106</b></button>
+  </div>
+  <div class="toolbar">
+    <input type="search" id="id-search" class="grow" placeholder="Search ID name, number (e.g. 269), or hex address (0x...). Click any row for C++/Lua snippets">
+    <select id="id-build"><option value="1.0.0.3850">2.06.01 (1.0.0.3850)</option><option value="1.0.0.3840">2.06.00 (1.0.0.3840)</option><option value="1.0.0.3732">2.05.01 (1.0.0.3732)</option><option value="1.0.0.3663">2.05.00 (1.0.0.3663)</option><option value="1.0.0.3576">2.04.08 (1.0.0.3576)</option><option value="1.0.0.3527">2.04.06 (1.0.0.3527)</option><option value="1.0.0.3479">2.04.05 (1.0.0.3479)</option><option value="1.0.0.3462">2.04.04 (1.0.0.3462)</option><option value="1.0.0.3460">2.04.03 (1.0.0.3460)</option><option value="1.0.0.3446">2.04.02 (1.0.0.3446)</option><option value="1.0.0.3424">2.04.00 (1.0.0.3424)</option><option value="1.0.0.3392">2.04.00 (1.0.0.3392)</option><option value="1.0.0.2976">2.03.01 and 2.03.02 (1.0.0.2976)</option></select>
+    <select id="id-kind">
+      <option value="">All kinds</option>
+      <option value="function">function</option>
+      <option value="code">code</option>
+      <option value="data">data</option>
+      <option value="vtable">vtable</option>
+      <option value="offset">offset</option>
+    </select>
+    <select id="id-mod-filter" aria-label="Filter by mod"><option value="">All mods</option></select>
+    <label style="display:inline-flex;align-items:center;gap:5px;font-size:12.5px;color:var(--muted)">
+      <input type="checkbox" id="id-missing-only"> Missing / none only
+    </label>
+    <label style="display:inline-flex;align-items:center;gap:5px;font-size:12.5px;color:var(--muted)" title="Show mod names from enrolled mods that opted in (public_ids: true)">
+      <input type="checkbox" id="id-show-public"> Show public mod tags <span class="num" id="id-public-count"></span>
+    </label>
+    <button type="button" id="export-csv">Export CSV</button>
+    <button type="button" id="export-json">Export JSON</button>
+  </div>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr><th class="track-col" title="Track ID locally in this browser">Track</th><th>ID</th><th>Name</th><th>Kind</th><th>Address / Offset</th><th>Status</th></tr>
+      </thead>
+      <tbody id="ids-tbody"></tbody>
+    </table>
+  </div>
+  <div class="toolbar">
+    <button type="button" id="show-more-ids" style="display:none">Show more (+500)</button>
+  </div>
+  <style>.extra-build.hidden-row { display: none; }</style>
+
+  </main>
+
+  <footer class="footer">
+    <div>CDAL 0.8.0 &middot; BSX 0.4.0 &middot; Crimson Desert Address Library &amp; Script Extender &middot; Data updated <time datetime="2026-11-30">2026-11-30</time></div>
+    <div class="footer-links">
+      <a href="docs.html">Docs</a>
+      <a href="https://github.com/cdal-dev/CDAL" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/cdal-dev/CDAL/releases" target="_blank" rel="noopener">Releases</a>
+      <a href="https://discord.gg/Ucyp39ayUX" target="_blank" rel="noopener">Discord</a>
+      <a href="mods.html">Enroll a mod</a>
+    </div>
+  </footer>
+</div>
+<script src="common.js?v=4680047ca0"></script>
+<script src="game-builds.js?v=13765df24b"></script>
+<script>window.CDAL_EXPLORER_CFG={"discordUrl": "https://discord.gg/Ucyp39ayUX", "enrollFormUrl": "https://github.com/cdal-dev/CDAL/issues/new?template=enroll-mod.yml"};</script>
+<script>
+(function () {
+  var data = window.CDAL_GAME_BUILDS || window.GAME_BUILDS || { ids: [], builds: [], public_mods: [] };
+  var cfg = window.CDAL_EXPLORER_CFG || {};
+  var STORAGE_KEY = "cdal-id-tracker-v1";
+
+  var extraRows = document.querySelectorAll(".extra-build");
+  extraRows.forEach(function (r) { r.classList.add("hidden-row"); });
+  var tbtn = document.getElementById("toggle-builds");
+  if (tbtn) {
+    var shown = false;
+    tbtn.addEventListener("click", function () {
+      shown = !shown;
+      extraRows.forEach(function (r) { r.classList.toggle("hidden-row", !shown); });
+      tbtn.textContent = shown ? "Show newest 5 builds" : "Show all " + data.builds.length + " builds";
+    });
+  }
+
+  var qEl = document.getElementById("id-search");
+  var bEl = document.getElementById("id-build");
+  var kEl = document.getElementById("id-kind");
+  var mEl = document.getElementById("id-missing-only");
+  var modEl = document.getElementById("id-mod-filter");
+  var pubToggleEl = document.getElementById("id-show-public");
+  var pubCountEl = document.getElementById("id-public-count");
+  var tbody = document.getElementById("ids-tbody");
+  var statusEl = document.getElementById("id-count-status");
+  var moreBtn = document.getElementById("show-more-ids");
+  var chips = document.querySelectorAll("[data-kindchip]");
+
+  var trackedOnlyBtn = document.getElementById("id-tracked-only");
+  var trackerCountEl = document.getElementById("tracker-count");
+  var trackerHealthEl = document.getElementById("tracker-health");
+  var storageNoteEl = document.getElementById("tracker-storage-note");
+  var newModEl = document.getElementById("tracker-new-mod");
+  var addModBtn = document.getElementById("tracker-add-mod");
+  var attachModEl = document.getElementById("tracker-attach-mod");
+  var modChipsEl = document.getElementById("tracker-mod-chips");
+
+  var importToggleBtn = document.getElementById("tracker-import-toggle");
+  var importDrawerEl = document.getElementById("tracker-import-drawer");
+  var importTextEl = document.getElementById("tracker-import-text");
+  var importModEl = document.getElementById("tracker-import-mod");
+  var importBtn = document.getElementById("tracker-import-btn");
+  var exportBackupBtn = document.getElementById("tracker-export-backup");
+  var importMsgEl = document.getElementById("tracker-import-msg");
+
+  var shareBtn = document.getElementById("tracker-share-btn");
+  var clearBtn = document.getElementById("tracker-clear-btn");
+  var shareBannerEl = document.getElementById("shared-watch-banner");
+  var shareInfoEl = document.getElementById("shared-watch-info");
+  var shareSaveBtn = document.getElementById("shared-watch-save");
+  var shareCopyBtn = document.getElementById("shared-watch-copy");
+  var shareCloseBtn = document.getElementById("shared-watch-close");
+
+  var pubToggleBtn = document.getElementById("tracker-publish-toggle");
+  var pubDrawerEl = document.getElementById("tracker-publish-drawer");
+  var pubSourceEl = document.getElementById("pub-source");
+  var pubFeatureEl = document.getElementById("pub-feature");
+  var pubNameEl = document.getElementById("pub-name");
+  var pubAuthorEl = document.getElementById("pub-author");
+  var pubNexusEl = document.getElementById("pub-nexus");
+  var pubOptinEl = document.getElementById("pub-optin");
+  var pubErrorsEl = document.getElementById("pub-errors");
+  var pubCodeEl = document.getElementById("pub-code");
+  var pubJsonEl = document.getElementById("pub-json");
+  var pubCopyCodeBtn = document.getElementById("pub-copy-code");
+  var pubCopyJsonBtn = document.getElementById("pub-copy-json");
+  var pubGithubLink = document.getElementById("pub-github-link");
+  var pubDiscordLink = document.getElementById("pub-discord-link");
+
+  if (cfg.discordUrl && pubDiscordLink) pubDiscordLink.href = cfg.discordUrl;
+
+  var limit = 200;
+  var expandedId = null;
+  var trackedOnly = false;
+  var storageOk = true;
+  var sharedWatch = null;
+
+  var idIndexByNum = {};
+  var idIndexByName = {};
+  var idIndexByLower = {};
+  for (var idx = 0; idx < data.ids.length; idx++) {
+    var rowMeta = data.ids[idx];
+    idIndexByNum[rowMeta[0]] = idx;
+    idIndexByName[rowMeta[1]] = idx;
+    idIndexByLower[rowMeta[1].toLowerCase()] = idx;
+  }
+
+  var publicMods = Array.isArray(data.public_mods) ? data.public_mods : [];
+  var publicModByKey = {};
+  var publicModsById = {};
+  for (var pm = 0; pm < publicMods.length; pm++) {
+    var pmod = publicMods[pm];
+    if (!pmod || !pmod.key) continue;
+    var pSet = {};
+    var pIds = Array.isArray(pmod.ids) ? pmod.ids : [];
+    for (var pi = 0; pi < pIds.length; pi++) {
+      var idNum = Number(pIds[pi]);
+      pSet[idNum] = true;
+      if (!publicModsById[idNum]) publicModsById[idNum] = [];
+      publicModsById[idNum].push(pmod);
+    }
+    publicModByKey[pmod.key] = { mod: pmod, idSet: pSet };
+  }
+  if (pubCountEl) pubCountEl.textContent = "(" + publicMods.length + " opted-in)";
+
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#x27;");
+  }
+
+  function safeNexusUrl(url) {
+    var u = String(url || "").trim();
+    return /^https:\/\/www\.nexusmods\.com\/[^\s<>"']+$/i.test(u) ? u : "";
+  }
+
+  function cleanLabel(s) {
+    return String(s == null ? "" : s).trim().replace(/\s+/g, " ").slice(0, 60);
+  }
+
+  function normalizeState(raw) {
+    var out = { v: 1, items: {}, mods: [], showPublic: false };
+    if (!raw || typeof raw !== "object") return out;
+    out.showPublic = raw.showPublic === true;
+    var seenMods = {};
+    if (Array.isArray(raw.mods)) {
+      for (var i = 0; i < raw.mods.length && out.mods.length < 100; i++) {
+        var m = cleanLabel(raw.mods[i]);
+        if (m && !seenMods[m]) { seenMods[m] = true; out.mods.push(m); }
+      }
+    }
+    if (raw.items && typeof raw.items === "object") {
+      Object.keys(raw.items).forEach(function (k) {
+        var name = cleanLabel(k);
+        if (!name) return;
+        var entry = raw.items[k];
+        var mods = [];
+        var mSeen = {};
+        var rawMods = entry && Array.isArray(entry.mods) ? entry.mods : [];
+        for (var j = 0; j < rawMods.length && mods.length < 50; j++) {
+          var mn = cleanLabel(rawMods[j]);
+          if (mn && !mSeen[mn]) {
+            mSeen[mn] = true;
+            mods.push(mn);
+            if (!seenMods[mn] && out.mods.length < 100) { seenMods[mn] = true; out.mods.push(mn); }
+          }
+        }
+        out.items[name] = { mods: mods };
+      });
+    }
+    return out;
+  }
+
+  function loadState() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      storageOk = true;
+      return raw ? normalizeState(JSON.parse(raw)) : normalizeState(null);
+    } catch (_) {
+      storageOk = false;
+      return normalizeState(null);
+    }
+  }
+
+  var state = loadState();
+  if (!storageOk && storageNoteEl) storageNoteEl.hidden = false;
+  if (pubToggleEl) pubToggleEl.checked = Boolean(state.showPublic);
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      storageOk = true;
+    } catch (_) {
+      storageOk = false;
+    }
+    if (storageNoteEl) storageNoteEl.hidden = storageOk;
+  }
+
+  function encodeB64Url(str) {
+    var bin = "";
+    if (typeof TextEncoder !== "undefined") {
+      var bytes = new TextEncoder().encode(str);
+      for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    } else {
+      bin = unescape(encodeURIComponent(str));
+    }
+    return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  }
+
+  function decodeB64Url(b64) {
+    var norm = b64.replace(/-/g, "+").replace(/_/g, "/");
+    while (norm.length % 4) norm += "=";
+    var bin = atob(norm);
+    if (typeof TextDecoder !== "undefined") {
+      var bytes = new Uint8Array(bin.length);
+      for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return new TextDecoder().decode(bytes);
+    }
+    return decodeURIComponent(escape(bin));
+  }
+
+  function resolveIdToken(tok) {
+    if (typeof tok === "number" && isFinite(tok)) {
+      var idxN = idIndexByNum[tok];
+      return idxN !== undefined ? data.ids[idxN][1] : null;
+    }
+    var s = String(tok == null ? "" : tok).trim();
+    if (!s) return null;
+    if (/^\d+$/.test(s)) {
+      var idxD = idIndexByNum[Number(s)];
+      return idxD !== undefined ? data.ids[idxD][1] : null;
+    }
+    var idxE = idIndexByName[s];
+    if (idxE !== undefined) return data.ids[idxE][1];
+    var idxL = idIndexByLower[s.toLowerCase()];
+    return idxL !== undefined ? data.ids[idxL][1] : null;
+  }
+
+  function parseWatchHash() {
+    var h = window.location.hash || "";
+    if (h.indexOf("#watch=") !== 0) return null;
+    var payload = h.slice(7);
+    if (!payload || payload.length > 12000) return null;
+    try {
+      var obj = JSON.parse(decodeB64Url(payload));
+      if (!obj || typeof obj !== "object") return null;
+      var names = [];
+      var nameSet = {};
+      var tags = {};
+      function addName(nm, modLabel) {
+        if (!nm) return;
+        if (!nameSet[nm]) {
+          if (names.length >= 1000) return;
+          nameSet[nm] = true;
+          names.push(nm);
+        }
+        if (modLabel) {
+          if (!tags[nm]) tags[nm] = [];
+          if (tags[nm].indexOf(modLabel) === -1) tags[nm].push(modLabel);
+        }
+      }
+      var singleMod = cleanLabel(obj.m || "");
+      if (Array.isArray(obj.ids)) {
+        for (var i = 0; i < obj.ids.length && names.length < 1000; i++) {
+          var r = resolveIdToken(obj.ids[i]);
+          if (r) addName(r, singleMod);
+        }
+      }
+      if (obj.tags && typeof obj.tags === "object") {
+        var modKeys = Object.keys(obj.tags).slice(0, 50);
+        for (var k = 0; k < modKeys.length; k++) {
+          var lbl = cleanLabel(modKeys[k]);
+          var arr = obj.tags[modKeys[k]];
+          if (!lbl || !Array.isArray(arr)) continue;
+          for (var j = 0; j < arr.length && names.length < 1000; j++) {
+            var rn = resolveIdToken(arr[j]);
+            if (rn) addName(rn, lbl);
+          }
+        }
+      }
+      if (!names.length) return null;
+      return {
+        label: singleMod || "Shared watchlist",
+        names: names,
+        nameSet: nameSet,
+        tags: tags
+      };
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function activeBuildIndex() {
+    var bv = bEl.value;
+    for (var i = 0; i < data.builds.length; i++) if (data.builds[i].build === bv) return i;
+    return 0;
+  }
+
+  function activeBuild() {
+    return data.builds[activeBuildIndex()] || { build: "", values: [] };
+  }
+
+  function previousBuild() {
+    var i = activeBuildIndex();
+    return i + 1 < data.builds.length ? data.builds[i + 1] : null;
+  }
+
+  function summarizeNames(names, build, prevBuild) {
+    var vals = build ? (build.values || []) : [];
+    var prevVals = prevBuild ? (prevBuild.values || []) : null;
+    var s = { total: names.length, resolved: 0, quarantined: 0, changed: 0, missing: 0, unknown: 0, lostVsPrev: 0, recoveredVsPrev: 0 };
+    for (var i = 0; i < names.length; i++) {
+      var idx = idIndexByName[names[i]];
+      if (idx === undefined) { s.unknown++; continue; }
+      var v = vals[idx] || [null, "not-found"];
+      if (v[0] !== null) {
+        s.resolved++;
+        if (prevVals && (!prevVals[idx] || prevVals[idx][0] === null)) s.recoveredVsPrev++;
+      } else {
+        if (v[1] === "quarantined") s.quarantined++;
+        else if (v[1] === "changed-meaning") s.changed++;
+        else s.missing++;
+        if (prevVals && prevVals[idx] && prevVals[idx][0] !== null) s.lostVsPrev++;
+      }
+    }
+    return s;
+  }
+
+  function isTracked(name) {
+    return Object.prototype.hasOwnProperty.call(state.items, name);
+  }
+
+  function ensureLocalMod(modName) {
+    var lbl = cleanLabel(modName);
+    if (!lbl) return "";
+    if (state.mods.indexOf(lbl) === -1 && state.mods.length < 100) state.mods.push(lbl);
+    return lbl;
+  }
+
+  function toggleTrack(name) {
+    if (isTracked(name)) {
+      delete state.items[name];
+    } else {
+      var mods = [];
+      var attach = attachModEl ? cleanLabel(attachModEl.value) : "";
+      if (attach) {
+        ensureLocalMod(attach);
+        mods.push(attach);
+      }
+      state.items[name] = { mods: mods };
+    }
+    saveState();
+  }
+
+  function toggleIdMod(name, modName) {
+    var lbl = ensureLocalMod(modName);
+    if (!lbl) return;
+    if (!isTracked(name)) state.items[name] = { mods: [lbl] };
+    else {
+      var arr = state.items[name].mods;
+      var pos = arr.indexOf(lbl);
+      if (pos === -1) arr.push(lbl);
+      else arr.splice(pos, 1);
+    }
+    saveState();
+  }
+
+  function removeLocalMod(modName) {
+    state.mods = state.mods.filter(function (m) { return m !== modName; });
+    Object.keys(state.items).forEach(function (nm) {
+      state.items[nm].mods = state.items[nm].mods.filter(function (m) { return m !== modName; });
+    });
+    if (modEl.value === "local:" + modName) modEl.value = "";
+    saveState();
+  }
+
+  function idsForLocalMod(modName) {
+    var out = [];
+    Object.keys(state.items).forEach(function (nm) {
+      if (state.items[nm].mods.indexOf(modName) !== -1) out.push(nm);
+    });
+    return out;
+  }
+
+  function renderTrackerPanel() {
+    var trackedNames = Object.keys(state.items);
+    var build = activeBuild();
+    var prev = previousBuild();
+    var st = summarizeNames(trackedNames, build, prev);
+
+    trackerCountEl.textContent = st.total + " tracked";
+    var pills = [];
+    if (st.total > 0) {
+      pills.push('<span class="badge ok">' + st.resolved + ' resolved</span>');
+      if (st.quarantined) pills.push('<button type="button" class="badge warn tracker-stat-btn" data-jump-miss="1">' + st.quarantined + ' quarantined</button>');
+      if (st.changed) pills.push('<button type="button" class="badge fail tracker-stat-btn" data-jump-miss="1">' + st.changed + ' changed meaning</button>');
+      if (st.missing) pills.push('<button type="button" class="badge warn tracker-stat-btn" data-jump-miss="1">' + st.missing + ' missing</button>');
+      if (st.unknown) pills.push('<span class="badge">' + st.unknown + ' retired/unknown</span>');
+      if (st.lostVsPrev) pills.push('<button type="button" class="badge fail tracker-stat-btn" data-jump-miss="1">-' + st.lostVsPrev + ' vs ' + esc(prev.build) + '</button>');
+      if (st.recoveredVsPrev) pills.push('<span class="badge ok">+' + st.recoveredVsPrev + ' vs ' + esc(prev.build) + '</span>');
+    } else {
+      pills.push('<span style="font-size:12px;color:var(--muted)">Star any ID row below or import a list to track it across patches.</span>');
+    }
+    trackerHealthEl.innerHTML = pills.join("");
+    trackerHealthEl.querySelectorAll("[data-jump-miss]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        trackedOnly = true;
+        trackedOnlyBtn.setAttribute("aria-pressed", "true");
+        mEl.checked = true;
+        render(true);
+      });
+    });
+
+    if (trackedOnlyBtn) trackedOnlyBtn.setAttribute("aria-pressed", trackedOnly ? "true" : "false");
+
+    var prevAttach = attachModEl.value;
+    var attachOpts = ['<option value="">(none)</option>'];
+    state.mods.forEach(function (m) {
+      attachOpts.push('<option value="' + esc(m) + '">' + esc(m) + '</option>');
+    });
+    attachModEl.innerHTML = attachOpts.join("");
+    if (state.mods.indexOf(prevAttach) !== -1) attachModEl.value = prevAttach;
+
+    var prevModFilter = modEl.value;
+    var modOpts = ['<option value="">All mods</option>'];
+    if (sharedWatch) {
+      modOpts.push('<option value="__shared__">Shared link: ' + esc(sharedWatch.label) + ' (' + sharedWatch.names.length + ')</option>');
+    }
+    if (state.mods.length) {
+      modOpts.push('<optgroup label="My local mods">');
+      state.mods.forEach(function (m) {
+        var cnt = idsForLocalMod(m).length;
+        modOpts.push('<option value="local:' + esc(m) + '">' + esc(m) + ' (' + cnt + ')</option>');
+      });
+      modOpts.push('</optgroup>');
+    }
+    if (pubToggleEl && pubToggleEl.checked && publicMods.length) {
+      modOpts.push('<optgroup label="Public opted-in mods">');
+      publicMods.forEach(function (pm) {
+        modOpts.push('<option value="pub:' + esc(pm.key) + '">' + esc(pm.name) + ' (' + (pm.ids ? pm.ids.length : 0) + ')</option>');
+      });
+      modOpts.push('</optgroup>');
+    }
+    modEl.innerHTML = modOpts.join("");
+    if ([].slice.call(modEl.options).some(function (o) { return o.value === prevModFilter; })) {
+      modEl.value = prevModFilter;
+    } else if (sharedWatch && prevModFilter === "__shared__") {
+      modEl.value = "__shared__";
+    } else {
+      modEl.value = "";
+    }
+
+    if (!state.mods.length) {
+      modChipsEl.innerHTML = '<span style="font-size:12px;color:var(--faint)">No local mod labels yet.</span>';
+    } else {
+      modChipsEl.innerHTML = state.mods.map(function (m) {
+        var ids = idsForLocalMod(m);
+        var ms = summarizeNames(ids, build, null);
+        var dotCls = !ids.length ? "" : (ms.changed > 0 || (ms.resolved === 0 && ms.total > 0) ? "fail" : (ms.resolved === ms.total ? "ok" : "warn"));
+        var pressed = modEl.value === "local:" + m ? "true" : "false";
+        return '<span class="mod-chip" role="button" tabindex="0" data-modchip="' + esc(m) + '" aria-pressed="' + pressed + '" title="' +
+          esc(ms.resolved + ' / ' + ms.total + ' resolved on ' + (build.build || 'build')) + '">' +
+          '<span class="mod-dot ' + dotCls + '"></span>' +
+          '<span>' + esc(m) + '</span>' +
+          '<span class="num" style="color:var(--muted)">' + ms.resolved + '/' + ms.total + '</span>' +
+          '<button type="button" class="mod-chip-del" data-delmod="' + esc(m) + '" title="Remove local mod label" aria-label="Remove ' + esc(m) + '">&times;</button>' +
+        '</span>';
+      }).join("");
+      modChipsEl.querySelectorAll("[data-modchip]").forEach(function (chip) {
+        function toggleModFilter(ev) {
+          if (ev.target && ev.target.closest && ev.target.closest("[data-delmod]")) return;
+          var mn = chip.getAttribute("data-modchip");
+          var targetVal = "local:" + mn;
+          modEl.value = modEl.value === targetVal ? "" : targetVal;
+          refreshAll(true);
+        }
+        chip.addEventListener("click", toggleModFilter);
+        chip.addEventListener("keydown", function (ev) {
+          if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); toggleModFilter(ev); }
+        });
+      });
+      modChipsEl.querySelectorAll("[data-delmod]").forEach(function (delBtn) {
+        delBtn.addEventListener("click", function (ev) {
+          ev.stopPropagation();
+          removeLocalMod(delBtn.getAttribute("data-delmod"));
+          refreshAll();
+        });
+      });
+    }
+
+    if (sharedWatch && shareBannerEl && shareInfoEl) {
+      var sws = summarizeNames(sharedWatch.names, build, prev);
+      shareInfoEl.innerHTML = '<strong>Shared watchlist: ' + esc(sharedWatch.label) + '</strong> &middot; ' +
+        '<span class="num">' + sws.resolved + ' / ' + sws.total + '</span> resolved on <code>' + esc(build.build) + '</code>' +
+        (sws.quarantined ? ' &middot; ' + sws.quarantined + ' quarantined' : '') +
+        (sws.changed ? ' &middot; ' + sws.changed + ' changed meaning' : '') +
+        (sws.missing ? ' &middot; ' + sws.missing + ' missing' : '');
+      shareBannerEl.hidden = false;
+    } else if (shareBannerEl) {
+      shareBannerEl.hidden = true;
+    }
+
+    if (!pubDrawerEl.hidden) renderPublishPreview();
+  }
+
+  function syncPublishSources(preferActiveMod) {
+    var prev = pubSourceEl.value;
+    var opts = ['<option value="__all__">All tracked IDs (' + Object.keys(state.items).length + ')</option>'];
+    state.mods.forEach(function (m) {
+      opts.push('<option value="local:' + esc(m) + '">Local mod: ' + esc(m) + ' (' + idsForLocalMod(m).length + ')</option>');
+    });
+    pubSourceEl.innerHTML = opts.join("");
+    if (preferActiveMod && modEl.value.indexOf("local:") === 0 &&
+        [].slice.call(pubSourceEl.options).some(function (o) { return o.value === modEl.value; })) {
+      pubSourceEl.value = modEl.value;
+    } else if (prev && [].slice.call(pubSourceEl.options).some(function (o) { return o.value === prev; })) {
+      pubSourceEl.value = prev;
+    } else if (modEl.value.indexOf("local:") === 0) {
+      pubSourceEl.value = modEl.value;
+    }
+  }
+
+  function slugify(name) {
+    return String(name || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40).replace(/^-+|-+$/g, "");
+  }
+
+  function buildEnrollment() {
+    var srcVal = pubSourceEl.value || "__all__";
+    var names = srcVal.indexOf("local:") === 0 ? idsForLocalMod(srcVal.slice(6)) : Object.keys(state.items);
+    var resolvedNames = [];
+    var resolvedNums = [];
+    var seen = {};
+    for (var i = 0; i < names.length; i++) {
+      var idx = idIndexByName[names[i]];
+      if (idx === undefined) continue;
+      var meta = data.ids[idx];
+      if (seen[meta[1]]) continue;
+      seen[meta[1]] = true;
+      resolvedNames.push(meta[1]);
+      resolvedNums.push(meta[0]);
+    }
+    var name = (pubNameEl.value || "").trim();
+    var author = (pubAuthorEl.value || "").trim();
+    var nexus = (pubNexusEl.value || "").trim();
+    var feat = (pubFeatureEl.value || "").trim() || "Tracked IDs";
+    var optIn = Boolean(pubOptinEl.checked);
+    var forbidden = /[*_`~|\[\]<>@#\\\n\r\t]/;
+    var errors = [];
+    var key = slugify(name);
+
+    function checkText(lbl, val, maxLen) {
+      if (!val) errors.push(lbl + " is empty");
+      else if (val.length > maxLen) errors.push(lbl + " is longer than " + maxLen + " characters");
+      else if (forbidden.test(val)) errors.push(lbl + " contains forbidden Markdown characters (* _ ` ~ | [ ] < > @ # \\)");
+    }
+    checkText("Mod name", name, 60);
+    if (name && !/^[a-z0-9][a-z0-9-]{0,39}$/.test(key)) errors.push("Mod name must produce a valid key (a-z, 0-9, -)");
+    checkText("Author", author, 40);
+    checkText("Feature name", feat, 60);
+    if (nexus && !/^https:\/\/www\.nexusmods\.com\/crimsondesert\/mods\/\d+$/.test(nexus)) {
+      errors.push("Nexus URL must look like https://www.nexusmods.com/crimsondesert/mods/1234");
+    }
+    if (!resolvedNames.length) errors.push("Select or track at least one live CDAL ID first");
+
+    var docPretty = { name: name || "My Mod", author: author || "author" };
+    if (nexus) docPretty.nexus = nexus;
+    if (optIn) docPretty.public_ids = true;
+    docPretty.features = [{ name: feat, core: true, ids: resolvedNames }];
+
+    var docCode = { key: key || "my-mod", name: name || "My Mod", author: author || "author" };
+    if (nexus) docCode.nexus = nexus;
+    if (optIn) docCode.public_ids = true;
+    docCode.features = [{ name: feat, core: true, ids: resolvedNums }];
+
+    var codeStr = "CDAL-ENROLL-1:" + JSON.stringify(docCode);
+    var jsonStr = JSON.stringify(docPretty, null, 2);
+    var tooLong = codeStr.length > 4000;
+    if (tooLong) errors.push("Enrollment code is " + codeStr.length + " chars (Discord max is 4,000); use the JSON + GitHub Form instead.");
+    return { errors: errors, code: tooLong ? "" : codeStr, json: jsonStr, name: name, nexus: nexus };
+  }
+
+  function renderPublishPreview() {
+    syncPublishSources();
+    var res = buildEnrollment();
+    if (res.errors.length) {
+      pubErrorsEl.hidden = false;
+      pubErrorsEl.innerHTML = "<strong>Fix before submitting:</strong><ul>" + res.errors.map(function (e) { return "<li>" + esc(e) + "</li>"; }).join("") + "</ul>";
+    } else {
+      pubErrorsEl.hidden = true;
+      pubErrorsEl.innerHTML = "";
+    }
+    pubCodeEl.textContent = res.code || "(Too long for Discord; copy JSON for GitHub Form)";
+    pubJsonEl.textContent = res.json;
+    pubCopyCodeBtn.disabled = !res.code || res.errors.length > 0;
+    pubCopyJsonBtn.disabled = res.errors.length > 0;
+    var baseForm = cfg.enrollFormUrl || "https://github.com/cdal-dev/CDAL/issues/new?template=enroll-mod.yml";
+    var url = baseForm +
+      (res.name ? "&title=" + encodeURIComponent("Enroll: " + res.name) : "") +
+      (res.nexus ? "&nexus=" + encodeURIComponent(res.nexus) : "") +
+      "&file=" + encodeURIComponent(res.code || res.json);
+    if (url.length > 6000) {
+      url = baseForm + (res.name ? "&title=" + encodeURIComponent("Enroll: " + res.name) : "") +
+        (res.nexus ? "&nexus=" + encodeURIComponent(res.nexus) : "");
+    }
+    pubGithubLink.href = url;
+  }
+
+  function parseImportText(raw) {
+    var text = String(raw || "").trim();
+    var matched = [];
+    var seen = {};
+    var unknown = [];
+    var inferredMod = "";
+    var importedTagMap = null;
+
+    function addMatched(nm, modLbl) {
+      if (!nm) return false;
+      if (!seen[nm]) { seen[nm] = true; matched.push(nm); }
+      if (modLbl) {
+        if (!importedTagMap) importedTagMap = {};
+        if (!importedTagMap[nm]) importedTagMap[nm] = [];
+        if (importedTagMap[nm].indexOf(modLbl) === -1) importedTagMap[nm].push(modLbl);
+      }
+      return true;
+    }
+
+    function fromDocObj(obj) {
+      if (!obj || typeof obj !== "object") return false;
+      if (obj.cdal_tracker && obj.items && typeof obj.items === "object") {
+        Object.keys(obj.items).forEach(function (k) {
+          var rn = resolveIdToken(k);
+          var mods = obj.items[k] && Array.isArray(obj.items[k].mods) ? obj.items[k].mods : [];
+          if (rn) {
+            addMatched(rn, "");
+            mods.forEach(function (m) { addMatched(rn, cleanLabel(m)); });
+          } else {
+            unknown.push(k);
+          }
+        });
+        return true;
+      }
+      if (typeof obj.name === "string" && obj.name.trim()) inferredMod = cleanLabel(obj.name);
+      if (Array.isArray(obj.needs_ids)) {
+        obj.needs_ids.forEach(function (x) {
+          var rn = resolveIdToken(x);
+          if (rn) addMatched(rn, ""); else unknown.push(String(x));
+        });
+        return true;
+      }
+      if (Array.isArray(obj.features)) {
+        obj.features.forEach(function (f) {
+          if (f && Array.isArray(f.ids)) {
+            f.ids.forEach(function (x) {
+              var rn = resolveIdToken(x);
+              if (rn) addMatched(rn, ""); else unknown.push(String(x));
+            });
+          }
+        });
+        return true;
+      }
+      if (Array.isArray(obj.ids)) {
+        obj.ids.forEach(function (x) {
+          var tok = x && typeof x === "object" ? (x.name || x.id) : x;
+          var rn = resolveIdToken(tok);
+          if (rn) addMatched(rn, ""); else if (tok != null) unknown.push(String(tok));
+        });
+        return true;
+      }
+      if (Array.isArray(obj)) {
+        obj.forEach(function (x) {
+          var rn = resolveIdToken(x);
+          if (rn) addMatched(rn, ""); else unknown.push(String(x));
+        });
+        return true;
+      }
+      return false;
+    }
+
+    var parsedJson = false;
+    var codeAt = text.indexOf("CDAL-ENROLL-1:");
+    if (codeAt >= 0) {
+      try {
+        parsedJson = fromDocObj(JSON.parse(text.slice(codeAt + 14).trim()));
+      } catch (_) {}
+    } else if (text.charAt(0) === "{" || text.charAt(0) === "[") {
+      try {
+        parsedJson = fromDocObj(JSON.parse(text));
+      } catch (_) {}
+    }
+
+    if (!parsedJson) {
+      var cppRe = /cdal::ids::([A-Za-z_]\w*(?:::[A-Za-z_]\w*)*)/g;
+      var m;
+      while ((m = cppRe.exec(text)) !== null) {
+        var r = resolveIdToken(m[1]);
+        if (r) addMatched(r, ""); else unknown.push(m[1]);
+      }
+      var parts = text.split(/[\s,;{}()\[\]"']+/);
+      for (var i = 0; i < parts.length; i++) {
+        var tok = parts[i].trim();
+        if (!tok) continue;
+        if (tok.indexOf("cdal::ids::") === 0) tok = tok.slice(11);
+        var rn = resolveIdToken(tok);
+        if (rn) addMatched(rn, "");
+        else if (/^\d+$/.test(tok) || tok.indexOf("::") !== -1) unknown.push(tok);
+      }
+    }
+
+    return { matched: matched, unknown: unknown, inferredMod: inferredMod, tagMap: importedTagMap };
+  }
+
+  function syncChips() {
+    var kv = kEl.value;
+    chips.forEach(function (c) { c.setAttribute("aria-pressed", c.getAttribute("data-kindchip") === kv ? "true" : "false"); });
+  }
+
+  function filteredRows() {
+    var build = activeBuild();
+    var vals = build.values || [];
+    var q = (qEl.value || "").trim().toLowerCase();
+    var qHex = q.indexOf("0x") === 0 ? q.slice(2) : q;
+    var kind = kEl.value;
+    var miss = mEl.checked;
+    var modVal = modEl.value;
+    var pubSpec = modVal.indexOf("pub:") === 0 ? publicModByKey[modVal.slice(4)] : null;
+    var localModName = modVal.indexOf("local:") === 0 ? modVal.slice(6) : "";
+    var out = [];
+    for (var i = 0; i < data.ids.length; i++) {
+      var idInfo = data.ids[i];
+      var idNum = idInfo[0], idName = idInfo[1], idKind = idInfo[2];
+      var v = vals[i] || [null, "not-found"];
+      var addr = v[0], st = v[1];
+      if (kind && idKind !== kind) continue;
+      if (miss && addr !== null) continue;
+      if (trackedOnly && !isTracked(idName)) continue;
+      if (modVal === "__shared__") {
+        if (!sharedWatch || !sharedWatch.nameSet[idName]) continue;
+      } else if (localModName) {
+        if (!isTracked(idName) || state.items[idName].mods.indexOf(localModName) === -1) continue;
+      } else if (pubSpec) {
+        if (!pubSpec.idSet[idNum]) continue;
+      }
+      if (q) {
+        var hit = String(idNum) === q ||
+                  idName.toLowerCase().indexOf(q) !== -1 ||
+                  (addr && addr.toLowerCase() === qHex);
+        if (!hit) continue;
+      }
+      out.push([idNum, idName, idKind, addr, st, i]);
+    }
+    return { build: build, rows: out };
+  }
+
+  function makeSnippets(r) {
+    var idNum = r[0], name = r[1], kind = r[2];
+    var cppSym = "cdal::ids::" + name;
+    var cpp;
+    if (kind === "offset") {
+      cpp = 'static cdal::Feature feat{"My Mod", "Feature"};\n' +
+            'if (!feat.require({' + cppSym + '})) return;\n' +
+            'auto off = *cdal::value(' + cppSym + ');';
+    } else if (kind === "function") {
+      cpp = 'static cdal::hooks::FunctionHook<FnType> g_hook;\n' +
+            'static cdal::Feature feat{"My Mod", "Feature"};\n' +
+            'std::string err;\n' +
+            'if (!feat.require({' + cppSym + '})) return;\n' +
+            'if (!g_hook.install(' + cppSym + ', &my_detour, {"My Mod", 0}, &err)) feat.off(err);';
+    } else if (kind === "code") {
+      cpp = 'static cdal::hooks::MidHook g_mid;\n' +
+            'static cdal::Feature feat{"My Mod", "Feature"};\n' +
+            'std::string err;\n' +
+            'if (!feat.require({' + cppSym + '})) return;\n' +
+            'g_mid = cdal::hooks::MidHook::create(' + cppSym + ', [](cdal_context& ctx) {}, {"My Mod", 0}, &err);\n' +
+            'if (!g_mid) feat.off(err);';
+    } else {
+      cpp = 'static cdal::Feature feat{"My Mod", "Feature"};\n' +
+            'if (!feat.require({' + cppSym + '})) return;\n' +
+            'uintptr_t addr = cdal::address(' + cppSym + '); // ID ' + idNum;
+    }
+    var lua = kind === "offset"
+      ? 'local off = cdal.value("' + name + '")\nbsx.log(string.format("%s = 0x%X", "' + name + '", off or 0))'
+      : 'local addr, reason = cdal.address("' + name + '")\nif not addr then bsx.log("Unavailable: " .. tostring(reason)) end';
+    return { cpp: cpp, lua: lua };
+  }
+
+  function renderDrawer(r, rowIndex) {
+    var idNum = r[0], name = r[1], dataIdx = r[5];
+    var tracked = isTracked(name);
+    var localTags = tracked ? state.items[name].mods : [];
+    var showPub = Boolean(pubToggleEl && pubToggleEl.checked);
+    var pubList = showPub ? (publicModsById[idNum] || []) : [];
+
+    var modToggles = state.mods.map(function (m) {
+      var on = localTags.indexOf(m) !== -1;
+      return '<button type="button" class="tab-pill drawer-mod-toggle" data-idname="' + esc(name) + '" data-mod="' + esc(m) + '" aria-pressed="' + (on ? "true" : "false") + '">' + esc(m) + '</button>';
+    }).join("");
+
+    var pubHtml = "";
+    if (pubList.length) {
+      pubHtml = '<div class="drawer-pub-list"><span>Publicly declared by:</span>' + pubList.map(function (pm) {
+        var safeUrl = safeNexusUrl(pm.nexus);
+        var label = esc(pm.name) + (pm.author ? ' <span style="color:var(--faint)">by ' + esc(pm.author) + '</span>' : '');
+        return safeUrl
+          ? '<a class="badge" href="' + esc(safeUrl) + '" target="_blank" rel="noopener">' + label + '</a>'
+          : '<span class="badge">' + label + '</span>';
+      }).join("") + '</div>';
+    }
+
+    var histHtml = data.builds.slice(0, 5).map(function (b) {
+      var bv = (b.values && b.values[dataIdx]) ? b.values[dataIdx] : [null, "not-found"];
+      var cls = bv[0] !== null ? "ok" : (bv[1] === "changed-meaning" ? "fail" : "warn");
+      var stText = bv[0] !== null ? ("0x" + bv[0]) : bv[1];
+      return '<span class="build-hist-pill"><strong>' + esc(b.game_version || b.build) + '</strong><code>' + esc(b.build) + '</code><span class="badge ' + cls + '">' + esc(stText) + '</span></span>';
+    }).join("");
+
+    var snips = makeSnippets(r);
+    return "<tr class='id-drawer'><td colspan='6'>" +
+      "<div class='drawer-track-bar'>" +
+        "<button type='button' class='tab-pill drawer-track-btn' data-idname='" + esc(name) + "' aria-pressed='" + (tracked ? "true" : "false") + "'>" + (tracked ? "&#9733; Tracked" : "&#9734; Track ID") + "</button>" +
+        modToggles +
+        "<form class='tracker-mod-input drawer-new-mod-form' data-idname='" + esc(name) + "' style='margin-left:auto'>" +
+          "<input type='text' class='drawer-new-mod-input' maxlength='60' placeholder='Attach new mod label...'>" +
+          "<button type='submit'>+ Tag</button>" +
+        "</form>" +
+      "</div>" +
+      pubHtml +
+      "<div class='build-hist-strip'>" + histHtml + "</div>" +
+      "<div class='grid-2' style='margin-bottom:0'>" +
+        "<div class='code-box' style='margin-top:0'><div class='code-top'><div class='code-top-left'><span class='lang-pill'>C++</span><span>Feature guard &amp; hook</span></div><button type='button' class='cp-snip' data-lang='cpp' data-idx='" + rowIndex + "'>Copy</button></div><pre>" + window.cdalHighlight(snips.cpp, "cpp") + "</pre></div>" +
+        "<div class='code-box' style='margin-top:0'><div class='code-top'><div class='code-top-left'><span class='lang-pill'>Lua</span><span>Runtime lookup</span></div><button type='button' class='cp-snip' data-lang='lua' data-idx='" + rowIndex + "'>Copy</button></div><pre>" + window.cdalHighlight(snips.lua, "lua") + "</pre></div>" +
+      "</div></td></tr>";
+  }
+
+  function render(resetLimit) {
+    if (resetLimit) limit = 200;
+    var res = filteredRows();
+    var rows = res.rows;
+    var show = rows.slice(0, limit);
+    var showPub = Boolean(pubToggleEl && pubToggleEl.checked);
+    var html = [];
+    for (var i = 0; i < show.length; i++) {
+      var r = show[i];
+      var idNum = r[0], idName = r[1], idKind = r[2], addr = r[3], st = r[4];
+      var tracked = isTracked(idName);
+      var localMods = tracked ? state.items[idName].mods : [];
+      var pubList = showPub ? (publicModsById[idNum] || []) : [];
+
+      var tagsHtml = "";
+      if (localMods.length || pubList.length) {
+        tagsHtml = '<div class="id-tags">' +
+          localMods.map(function (m) {
+            return '<button type="button" class="id-tag-local" data-filter-local="' + esc(m) + '" title="Filter by local mod">' + esc(m) + '</button>';
+          }).join("") +
+          pubList.map(function (pm) {
+            return '<button type="button" class="id-tag-pub" data-filter-pub="' + esc(pm.key) + '" title="Public mod by ' + esc(pm.author || "author") + '">' + esc(pm.name) + '</button>';
+          }).join("") +
+        '</div>';
+      }
+
+      var badgeCls = st === "verified" || st === "found" ? "ok" : (st === "changed-meaning" ? "fail" : "warn");
+      var addrCell = addr !== null ? "<code>0x" + esc(addr) + "</code>" : '<span style="color:var(--faint)">none</span>';
+      html.push(
+        "<tr class='clickable-row' data-idrow='" + idNum + "'>" +
+          "<td class='track-col'><button type='button' class='track-btn' data-track='" + esc(idName) + "' aria-pressed='" + (tracked ? "true" : "false") + "' aria-label='" + (tracked ? "Untrack " : "Track ") + esc(idName) + "' title='" + (tracked ? "Untrack ID" : "Track ID locally") + "'>" + (tracked ? "&#9733;" : "&#9734;") + "</button></td>" +
+          "<td class='num'>" + idNum + "</td>" +
+          "<td><code>" + esc(idName) + "</code>" + tagsHtml + "</td>" +
+          "<td>" + esc(idKind) + "</td>" +
+          "<td>" + addrCell + "</td>" +
+          "<td><span class='badge " + badgeCls + "'>" + esc(st === "quarantined" ? "quarantined (under review)" : st) + "</span></td>" +
+        "</tr>"
+      );
+      if (expandedId === idNum) html.push(renderDrawer(r, i));
+    }
+    tbody.innerHTML = html.join("") || "<tr><td colspan='6' style='color:var(--muted)'>No matching IDs.</td></tr>";
+
+    tbody.querySelectorAll("[data-idrow]").forEach(function (tr) {
+      tr.addEventListener("click", function () {
+        var idn = Number(tr.getAttribute("data-idrow"));
+        expandedId = expandedId === idn ? null : idn;
+        render(false);
+      });
+    });
+    tbody.querySelectorAll("[data-track]").forEach(function (btn) {
+      btn.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        toggleTrack(btn.getAttribute("data-track"));
+        refreshAll(false);
+      });
+    });
+    tbody.querySelectorAll("[data-filter-local]").forEach(function (btn) {
+      btn.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        modEl.value = "local:" + btn.getAttribute("data-filter-local");
+        refreshAll(true);
+      });
+    });
+    tbody.querySelectorAll("[data-filter-pub]").forEach(function (btn) {
+      btn.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        modEl.value = "pub:" + btn.getAttribute("data-filter-pub");
+        refreshAll(true);
+      });
+    });
+    tbody.querySelectorAll(".drawer-track-btn").forEach(function (btn) {
+      btn.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        toggleTrack(btn.getAttribute("data-idname"));
+        refreshAll(false);
+      });
+    });
+    tbody.querySelectorAll(".drawer-mod-toggle").forEach(function (btn) {
+      btn.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        toggleIdMod(btn.getAttribute("data-idname"), btn.getAttribute("data-mod"));
+        refreshAll(false);
+      });
+    });
+    tbody.querySelectorAll(".drawer-new-mod-form").forEach(function (form) {
+      form.addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        ev.stopPropagation();
+        var inp = form.querySelector(".drawer-new-mod-input");
+        var lbl = cleanLabel(inp ? inp.value : "");
+        if (!lbl) return;
+        toggleIdMod(form.getAttribute("data-idname"), lbl);
+        refreshAll(false);
+      });
+      form.addEventListener("click", function (ev) { ev.stopPropagation(); });
+    });
+    tbody.querySelectorAll(".cp-snip").forEach(function (btn) {
+      btn.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        var r = show[Number(btn.getAttribute("data-idx"))];
+        if (!r) return;
+        var snips = makeSnippets(r);
+        window.cdalCopyText(btn, btn.getAttribute("data-lang") === "cpp" ? snips.cpp : snips.lua);
+      });
+    });
+    statusEl.textContent = "Showing " + show.length.toLocaleString() + " of " + rows.length.toLocaleString() +
+      " matching IDs" + (res.build.build ? " on " + res.build.build : "") + " (click any row for code)";
+    moreBtn.style.display = rows.length > limit ? "" : "none";
+  }
+
+  function refreshAll(resetLimit) {
+    renderTrackerPanel();
+    render(resetLimit);
+  }
+
+  function addNewLocalMod() {
+    var lbl = cleanLabel(newModEl.value);
+    if (!lbl) return;
+    ensureLocalMod(lbl);
+    if (attachModEl) attachModEl.value = lbl;
+    newModEl.value = "";
+    saveState();
+    refreshAll(false);
+    if (attachModEl) attachModEl.value = lbl;
+  }
+
+  if (addModBtn) addModBtn.addEventListener("click", addNewLocalMod);
+  if (newModEl) newModEl.addEventListener("keydown", function (ev) {
+    if (ev.key === "Enter") { ev.preventDefault(); addNewLocalMod(); }
+  });
+
+  if (trackedOnlyBtn) {
+    trackedOnlyBtn.addEventListener("click", function () {
+      trackedOnly = !trackedOnly;
+      refreshAll(true);
+    });
+  }
+
+  if (importToggleBtn) {
+    importToggleBtn.addEventListener("click", function () {
+      var open = importDrawerEl.hidden;
+      importDrawerEl.hidden = !open;
+      importToggleBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+
+  function prefillPubName() {
+    var srcVal = pubSourceEl ? pubSourceEl.value : "";
+    if (pubNameEl && !pubNameEl.value.trim() && srcVal.indexOf("local:") === 0) {
+      pubNameEl.value = srcVal.slice(6);
+    }
+  }
+
+  if (pubToggleBtn) {
+    pubToggleBtn.addEventListener("click", function () {
+      var open = pubDrawerEl.hidden;
+      pubDrawerEl.hidden = !open;
+      pubToggleBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      if (open) {
+        syncPublishSources(true);
+        prefillPubName();
+        renderPublishPreview();
+      }
+    });
+  }
+
+  if (importBtn) {
+    importBtn.addEventListener("click", function () {
+      var parsed = parseImportText(importTextEl.value);
+      if (!parsed.matched.length) {
+        importMsgEl.textContent = "No matching live CDAL IDs found in the pasted text.";
+        return;
+      }
+      var targetMod = cleanLabel(importModEl.value) || parsed.inferredMod;
+      if (targetMod) ensureLocalMod(targetMod);
+      var added = 0;
+      parsed.matched.forEach(function (nm) {
+        if (!isTracked(nm)) { state.items[nm] = { mods: [] }; added++; }
+        if (targetMod && state.items[nm].mods.indexOf(targetMod) === -1) state.items[nm].mods.push(targetMod);
+        if (parsed.tagMap && parsed.tagMap[nm]) {
+          parsed.tagMap[nm].forEach(function (lbl) {
+            ensureLocalMod(lbl);
+            if (state.items[nm].mods.indexOf(lbl) === -1) state.items[nm].mods.push(lbl);
+          });
+        }
+      });
+      saveState();
+      var note = "Imported " + parsed.matched.length + " IDs (" + added + " newly tracked).";
+      if (parsed.unknown.length) note += " Ignored " + parsed.unknown.length + " unrecognized entries.";
+      importMsgEl.textContent = note;
+      refreshAll(true);
+    });
+  }
+
+  function currentSharePayload() {
+    var modVal = modEl.value;
+    var payload;
+    if (modVal.indexOf("local:") === 0) {
+      var m = modVal.slice(6);
+      var ids = [];
+      idsForLocalMod(m).forEach(function (nm) {
+        var idx = idIndexByName[nm];
+        if (idx !== undefined) ids.push(data.ids[idx][0]);
+      });
+      payload = { v: 1, m: m, ids: ids };
+    } else {
+      var allNames = Object.keys(state.items);
+      var idsAll = [];
+      var tags = {};
+      allNames.forEach(function (nm) {
+        var idx = idIndexByName[nm];
+        if (idx === undefined) return;
+        var num = data.ids[idx][0];
+        idsAll.push(num);
+        state.items[nm].mods.forEach(function (m) {
+          if (!tags[m]) tags[m] = [];
+          tags[m].push(num);
+        });
+      });
+      payload = { v: 1, ids: idsAll };
+      if (Object.keys(tags).length) payload.tags = tags;
+    }
+    return payload;
+  }
+
+  if (shareBtn) {
+    shareBtn.addEventListener("click", function () {
+      var payload = currentSharePayload();
+      if (!payload.ids.length) {
+        shareBtn.textContent = "Track live IDs first";
+        setTimeout(function () { shareBtn.textContent = "Share link"; }, 1400);
+        return;
+      }
+      var base = window.location.href.split("#")[0];
+      var url = base + "#watch=" + encodeB64Url(JSON.stringify(payload));
+      window.cdalCopyText(shareBtn, url);
+    });
+  }
+
+  var clearArmed = false;
+  var clearTimer = null;
+  if (clearBtn) {
+    clearBtn.addEventListener("click", function () {
+      if (!Object.keys(state.items).length && !state.mods.length) return;
+      if (!clearArmed) {
+        clearArmed = true;
+        clearBtn.textContent = "Confirm clear?";
+        if (clearTimer) clearTimeout(clearTimer);
+        clearTimer = setTimeout(function () {
+          clearArmed = false;
+          clearBtn.textContent = "Clear";
+        }, 3000);
+        return;
+      }
+      clearArmed = false;
+      if (clearTimer) clearTimeout(clearTimer);
+      clearBtn.textContent = "Clear";
+      state.items = {};
+      state.mods = [];
+      trackedOnly = false;
+      if (modEl.value.indexOf("local:") === 0) modEl.value = "";
+      saveState();
+      refreshAll(true);
+    });
+  }
+
+  if (shareSaveBtn) {
+    shareSaveBtn.addEventListener("click", function () {
+      if (!sharedWatch) return;
+      sharedWatch.names.forEach(function (nm) {
+        if (!isTracked(nm)) state.items[nm] = { mods: [] };
+        var lbls = sharedWatch.tags[nm] || [];
+        lbls.forEach(function (lbl) {
+          ensureLocalMod(lbl);
+          if (state.items[nm].mods.indexOf(lbl) === -1) state.items[nm].mods.push(lbl);
+        });
+      });
+      saveState();
+      sharedWatch = null;
+      if (modEl.value === "__shared__") modEl.value = "";
+      if (history.replaceState) history.replaceState(null, "", window.location.pathname + window.location.search);
+      else window.location.hash = "";
+      refreshAll(true);
+    });
+  }
+
+  if (shareCopyBtn) {
+    shareCopyBtn.addEventListener("click", function () {
+      window.cdalCopyText(shareCopyBtn, window.location.href);
+    });
+  }
+
+  if (shareCloseBtn) {
+    shareCloseBtn.addEventListener("click", function () {
+      sharedWatch = null;
+      if (modEl.value === "__shared__") modEl.value = "";
+      if (history.replaceState) history.replaceState(null, "", window.location.pathname + window.location.search);
+      else window.location.hash = "";
+      refreshAll(true);
+    });
+  }
+
+  if (pubSourceEl) {
+    pubSourceEl.addEventListener("change", function () {
+      prefillPubName();
+      renderPublishPreview();
+    });
+  }
+  [pubFeatureEl, pubNameEl, pubAuthorEl, pubNexusEl, pubOptinEl].forEach(function (el) {
+    if (!el) return;
+    el.addEventListener("input", renderPublishPreview);
+    el.addEventListener("change", renderPublishPreview);
+  });
+  if (pubCopyCodeBtn) pubCopyCodeBtn.addEventListener("click", function () {
+    var res = buildEnrollment();
+    if (res.code) window.cdalCopyText(pubCopyCodeBtn, res.code);
+  });
+  if (pubCopyJsonBtn) pubCopyJsonBtn.addEventListener("click", function () {
+    var res = buildEnrollment();
+    window.cdalCopyText(pubCopyJsonBtn, res.json);
+  });
+
+  chips.forEach(function (c) {
+    c.addEventListener("click", function () {
+      kEl.value = c.getAttribute("data-kindchip");
+      syncChips();
+      render(true);
+    });
+  });
+  qEl.addEventListener("input", function () { render(true); });
+  bEl.addEventListener("change", function () { refreshAll(true); });
+  kEl.addEventListener("change", function () { syncChips(); render(true); });
+  mEl.addEventListener("change", function () { render(true); });
+  modEl.addEventListener("change", function () { refreshAll(true); });
+  if (pubToggleEl) {
+    pubToggleEl.addEventListener("change", function () {
+      state.showPublic = Boolean(pubToggleEl.checked);
+      if (!state.showPublic && modEl.value.indexOf("pub:") === 0) modEl.value = "";
+      saveState();
+      refreshAll(true);
+    });
+  }
+  moreBtn.addEventListener("click", function () { limit += 500; render(false); });
+
+  function download(name, mime, text) {
+    var blob = new Blob([text], { type: mime });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); document.body.removeChild(a); }, 500);
+  }
+
+  if (exportBackupBtn) {
+    exportBackupBtn.addEventListener("click", function () {
+      var backup = { cdal_tracker: 1, exported_at: new Date().toISOString(), mods: state.mods, items: state.items };
+      download("cdal-tracked-ids.json", "application/json", JSON.stringify(backup, null, 2));
+    });
+  }
+
+  document.getElementById("export-csv").addEventListener("click", function () {
+    var res = filteredRows();
+    var lines = ["id,name,kind,address,status"];
+    for (var i = 0; i < res.rows.length; i++) {
+      var r = res.rows[i];
+      lines.push([r[0], '"' + r[1].replace(/"/g, '""') + '"', r[2], r[3] ? "0x" + r[3] : "", r[4]].join(","));
+    }
+    download("cdal-ids-" + (res.build.build || "empty") + ".csv", "text/csv;charset=utf-8", lines.join("\n"));
+  });
+
+  document.getElementById("export-json").addEventListener("click", function () {
+    var res = filteredRows();
+    var payload = {
+      build: res.build.build,
+      game_version: res.build.game_version,
+      pe_timestamp: res.build.pe_timestamp,
+      size_of_image: res.build.size_of_image,
+      exe_sha256: res.build.exe_sha256,
+      ids: res.rows.map(function (r) {
+        return { id: r[0], name: r[1], kind: r[2], address: r[3] ? "0x" + r[3] : null, status: r[4] };
+      })
+    };
+    download("cdal-ids-" + (res.build.build || "empty") + ".json", "application/json", JSON.stringify(payload, null, 2));
+  });
+
+  function applyWatchHash() {
+    sharedWatch = parseWatchHash();
+    renderTrackerPanel();
+    if (sharedWatch) modEl.value = "__shared__";
+    render(true);
+  }
+
+  window.addEventListener("hashchange", applyWatchHash);
+  window.addEventListener("storage", function (ev) {
+    if (ev.key === STORAGE_KEY) {
+      state = loadState();
+      if (pubToggleEl) pubToggleEl.checked = Boolean(state.showPublic);
+      refreshAll(false);
+    }
+  });
+
+  applyWatchHash();
+})();
+</script>
+</body>
+</html>

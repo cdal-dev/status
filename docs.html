@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Docs - CDAL &amp; BSX Hub</title>
+<link rel="stylesheet" href="site.css?v=8bf2d178dd">
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark mark-light"><svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+<title id="title">CDAL: mark</title>
+<rect x="4" y="4" width="56" height="56" rx="5.00" fill="#0D1015"/><path fill="#FFFFFF" d="M19.91 41.66Q17.97 41.66 16.52 40.8Q15.07 39.94 14.29 38.36Q13.52 36.78 13.52 34.62Q13.52 32.39 14.32 30.79Q15.11 29.19 16.57 28.3Q18.03 27.42 20.02 27.42Q21.81 27.42 23.13 28.15Q24.44 28.88 25.21 30.21Q25.97 31.54 26.04 33.35H22.87Q22.59 32.02 21.85 31.29Q21.11 30.56 20 30.56Q18.56 30.56 17.74 31.62Q16.92 32.68 16.92 34.62Q16.92 36.47 17.72 37.49Q18.51 38.52 19.91 38.52Q20.89 38.52 21.58 37.91Q22.26 37.3 22.59 36.19H25.77Q25.64 37.87 24.87 39.1Q24.1 40.33 22.82 40.99Q21.54 41.66 19.91 41.66ZM33.34 41.59Q31.73 41.59 30.53 40.73Q29.33 39.87 28.67 38.29Q28.02 36.71 28.02 34.55Q28.02 32.37 28.67 30.79Q29.33 29.21 30.53 28.35Q31.73 27.49 33.34 27.49Q34.32 27.49 35.13 27.91Q35.94 28.34 36.33 29.1H37.14V22.75H40.67V41.25H37.14V39.98H36.33Q35.94 40.72 35.13 41.16Q34.32 41.59 33.34 41.59ZM34.39 38.45Q35.81 38.45 36.59 37.42Q37.38 36.38 37.38 34.53Q37.38 32.68 36.59 31.65Q35.81 30.63 34.39 30.63Q32.99 30.63 32.21 31.66Q31.42 32.7 31.42 34.55Q31.42 36.4 32.21 37.43Q32.99 38.45 34.39 38.45Z"/><rect x="43.94" y="22.75" width="6.54" height="18.49" fill="#D7263D"/>
+</svg></span>
+      <span class="brand-mark mark-dark"><svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+<title id="title">CDAL: mark</title>
+<rect x="4" y="4" width="56" height="56" rx="5.00" fill="#F1F2F4"/><path fill="#0D1015" d="M19.91 41.66Q17.97 41.66 16.52 40.8Q15.07 39.94 14.29 38.36Q13.52 36.78 13.52 34.62Q13.52 32.39 14.32 30.79Q15.11 29.19 16.57 28.3Q18.03 27.42 20.02 27.42Q21.81 27.42 23.13 28.15Q24.44 28.88 25.21 30.21Q25.97 31.54 26.04 33.35H22.87Q22.59 32.02 21.85 31.29Q21.11 30.56 20 30.56Q18.56 30.56 17.74 31.62Q16.92 32.68 16.92 34.62Q16.92 36.47 17.72 37.49Q18.51 38.52 19.91 38.52Q20.89 38.52 21.58 37.91Q22.26 37.3 22.59 36.19H25.77Q25.64 37.87 24.87 39.1Q24.1 40.33 22.82 40.99Q21.54 41.66 19.91 41.66ZM33.34 41.59Q31.73 41.59 30.53 40.73Q29.33 39.87 28.67 38.29Q28.02 36.71 28.02 34.55Q28.02 32.37 28.67 30.79Q29.33 29.21 30.53 28.35Q31.73 27.49 33.34 27.49Q34.32 27.49 35.13 27.91Q35.94 28.34 36.33 29.1H37.14V22.75H40.67V41.25H37.14V39.98H36.33Q35.94 40.72 35.13 41.16Q34.32 41.59 33.34 41.59ZM34.39 38.45Q35.81 38.45 36.59 37.42Q37.38 36.38 37.38 34.53Q37.38 32.68 36.59 31.65Q35.81 30.63 34.39 30.63Q32.99 30.63 32.21 31.66Q31.42 32.7 31.42 34.55Q31.42 36.4 32.21 37.43Q32.99 38.45 34.39 38.45Z"/><rect x="43.94" y="22.75" width="6.54" height="18.49" fill="#F04B60"/>
+</svg></span>
+      <span>
+        <div class="brand-title">CDAL &middot; BSX &middot; BSX Lua</div>
+        <div class="brand-sub">Guides, porting recipes, BSX documentation, and format references</div>
+      </span>
+    </a>
+    <div class="top-actions">
+      <span class="pill-stat num">Game <b>2.06.01</b> (<code>1.0.0.3850</code>)</span>
+      <span class="pill-stat num">CDAL IDs <b>4,776 / 4,776</b></span>
+      <span class="pill-stat num">Lua API <b>427</b> fn &middot; <b>48</b> ev</span>
+      <button type="button" id="theme-toggle">Theme</button>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Primary navigation">
+    <a href="index.html">Overview</a><a href="docs.html" aria-current="page">Docs</a><a href="lua-api.html">Lua API</a><a href="examples.html">Examples &amp; Cookbook</a><a href="game-builds.html">Game Builds &amp; IDs</a><a href="mods.html">Enrolled Mods</a><span class="spacer"></span><a class="ext-link" href="https://github.com/cdal-dev/CDAL" target="_blank" rel="noopener">GitHub</a><a class="ext-link" href="https://ko-fi.com/ratrider" target="_blank" rel="noopener"><span class="heart">&#9829;</span>Support on Ko-fi</a>
+  </nav>
+
+  <main>
+    
+  <div class="notice" id="docs-missing-notice" hidden></div>
+  <div class="docs-layout">
+    <aside class="docs-side" aria-label="Documentation navigation">
+      <div class="docs-search-wrap">
+        <input type="search" id="docs-search" placeholder="Search docs... (/)" aria-label="Search documentation">
+        <button type="button" class="docs-mobile-toggle" id="docs-nav-toggle" aria-expanded="false">
+          <span>Guides</span>
+          <span id="docs-nav-toggle-label">Show</span>
+        </button>
+      </div>
+      <div class="docs-results" id="docs-results" hidden></div>
+      <nav class="docs-nav-list" id="docs-nav"></nav>
+    </aside>
+
+    <section class="docs-article" id="docs-article" aria-live="polite">
+      <noscript>
+        <p>JavaScript is required to browse guides inline. Read them directly in the <a href="https://github.com/cdal-dev/CDAL/tree/main/docs" target="_blank" rel="noopener">CDAL repository on GitHub</a>.</p>
+      </noscript>
+    </section>
+
+    <aside class="docs-toc" id="docs-toc" aria-label="On this page"></aside>
+  </div>
+
+  </main>
+
+  <footer class="footer">
+    <div>CDAL 0.8.0 &middot; BSX 0.4.0 &middot; Crimson Desert Address Library &amp; Script Extender &middot; Data updated <time datetime="2026-11-30">2026-11-30</time></div>
+    <div class="footer-links">
+      <a href="docs.html">Docs</a>
+      <a href="https://github.com/cdal-dev/CDAL" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/cdal-dev/CDAL/releases" target="_blank" rel="noopener">Releases</a>
+      <a href="https://discord.gg/Ucyp39ayUX" target="_blank" rel="noopener">Discord</a>
+      <a href="mods.html">Enroll a mod</a>
+    </div>
+  </footer>
+</div>
+<script src="common.js?v=4680047ca0"></script>
+<script src="docs.js?v=edf57b3549"></script>
+<script>
+(function () {
+  var DOCS = window.CDAL_DOCS || [];
+  var byId = {};
+  DOCS.forEach(function (d) { byId[d.id] = d; });
+
+  var navEl = document.getElementById("docs-nav");
+  var resEl = document.getElementById("docs-results");
+  var searchEl = document.getElementById("docs-search");
+  var articleEl = document.getElementById("docs-article");
+  var tocEl = document.getElementById("docs-toc");
+  var missingEl = document.getElementById("docs-missing-notice");
+  var toggleBtn = document.getElementById("docs-nav-toggle");
+  var toggleLbl = document.getElementById("docs-nav-toggle-label");
+  var activeId = "";
+  var navBuilt = false;
+
+  function clearMissingNotice() {
+    if (missingEl) {
+      missingEl.hidden = true;
+      missingEl.innerHTML = "";
+    }
+  }
+
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function highlightTerms(text, terms) {
+    var safe = esc(text);
+    if (!terms.length) return safe;
+    var parts = terms.map(function (t) { return esc(t).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }).filter(Boolean);
+    if (!parts.length) return safe;
+    return safe.replace(new RegExp("(" + parts.join("|") + ")", "gi"), "<mark>$1</mark>");
+  }
+
+  function makeSnippet(text, terms) {
+    var src = String(text || "");
+    if (!src) return "";
+    var low = src.toLowerCase();
+    var hit = -1;
+    for (var i = 0; i < terms.length; i++) {
+      var idx = low.indexOf(terms[i]);
+      if (idx !== -1 && (hit === -1 || idx < hit)) hit = idx;
+    }
+    var start = hit > 48 ? hit - 48 : 0;
+    var end = Math.min(src.length, start + 150);
+    var slice = (start > 0 ? "..." : "") + src.slice(start, end).trim() + (end < src.length ? "..." : "");
+    return highlightTerms(slice, terms);
+  }
+
+  function buildNav() {
+    if (navBuilt) return;
+    navBuilt = true;
+    var html = [];
+    var lastGroup = null;
+    DOCS.forEach(function (d) {
+      if (d.group !== lastGroup) {
+        lastGroup = d.group;
+        html.push('<div class="docs-group">' + esc(lastGroup) + "</div>");
+      }
+      html.push(
+        '<button type="button" class="docs-nav-btn" data-doc="' + esc(d.id) + '" aria-current="false">' +
+          esc(d.title) +
+        "</button>"
+      );
+    });
+    navEl.innerHTML = html.join("");
+    navEl.querySelectorAll(".docs-nav-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-doc");
+        navigate(id, "", true, "top");
+        setMobileNav(false);
+      });
+    });
+  }
+
+  function setMobileNav(open) {
+    navEl.classList.toggle("is-open", open);
+    if (toggleBtn) toggleBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    if (toggleLbl) toggleLbl.textContent = open ? "Hide" : "Show";
+  }
+
+  if (toggleBtn) {
+    toggleBtn.addEventListener("click", function () {
+      setMobileNav(!navEl.classList.contains("is-open"));
+    });
+  }
+
+  function updateTocActive() {
+    if (!tocEl) return;
+    var headings = articleEl.querySelectorAll(".md-prose h2[id], .md-prose h3[id]");
+    var current = "";
+    for (var i = 0; i < headings.length; i++) {
+      if (headings[i].getBoundingClientRect().top <= 100) current = headings[i].id;
+    }
+    if (!current && headings.length) current = headings[0].id;
+    tocEl.querySelectorAll("a[data-tid]").forEach(function (a) {
+      a.classList.toggle("active", a.getAttribute("data-tid") === current);
+    });
+  }
+
+  var scrollTick = false;
+  window.addEventListener("scroll", function () {
+    if (scrollTick) return;
+    scrollTick = true;
+    window.requestAnimationFrame(function () {
+      scrollTick = false;
+      updateTocActive();
+    });
+  }, { passive: true });
+
+  function scrollToAnchor(anchor, scrollMode) {
+    if (anchor) {
+      var target = document.getElementById(anchor);
+      if (target && articleEl.contains(target)) {
+        target.scrollIntoView({ block: "start" });
+        updateTocActive();
+        return;
+      }
+    }
+    if (scrollMode === "top") window.scrollTo(0, 0);
+    updateTocActive();
+  }
+
+  function renderDoc(doc, anchor, scrollMode) {
+    if (!doc) {
+      articleEl.innerHTML = '<div style="color:var(--muted)">No guides bundled.</div>';
+      tocEl.innerHTML = "";
+      return;
+    }
+    buildNav();
+    if (activeId !== doc.id) {
+      activeId = doc.id;
+      navEl.querySelectorAll(".docs-nav-btn").forEach(function (b) {
+        b.setAttribute("aria-current", b.getAttribute("data-doc") === doc.id ? "true" : "false");
+      });
+
+      var idx = DOCS.indexOf(doc);
+      var prevDoc = idx > 0 ? DOCS[idx - 1] : null;
+      var nextDoc = idx >= 0 && idx + 1 < DOCS.length ? DOCS[idx + 1] : null;
+
+      var langsHtml = "";
+      if (doc.translations && doc.translations.length) {
+        langsHtml = '<div class="docs-langs"><span>Languages:</span>' +
+          doc.translations.map(function (t) {
+            return '<a href="' + esc(t.url) + '" target="_blank" rel="noopener">' + esc(t.label) + "</a>";
+          }).join("") + "</div>";
+      }
+
+      var tocItems = (doc.toc || []).map(function (t) {
+        var cls = t.level >= 3 ? "toc-l3 doc-int-link" : "doc-int-link";
+        return '<li><a class="' + cls + '" data-tid="' + esc(t.id) + '" href="#' + esc(doc.id + "/" + t.id) + '">' + esc(t.text) + "</a></li>";
+      }).join("");
+
+      var inlineToc = doc.toc && doc.toc.length > 1
+        ? '<details class="docs-toc-inline"><summary>On this page (' + doc.toc.length + ')</summary><ul>' + tocItems + "</ul></details>"
+        : "";
+
+      var pagerHtml = '<div class="docs-pager">' +
+        (prevDoc
+          ? '<a class="docs-pager-btn doc-int-link" href="#' + esc(prevDoc.id) + '"><div class="docs-pager-lbl">&larr; Previous</div><div class="docs-pager-name">' + esc(prevDoc.title) + "</div></a>"
+          : "<div></div>") +
+        (nextDoc
+          ? '<a class="docs-pager-btn next doc-int-link" href="#' + esc(nextDoc.id) + '"><div class="docs-pager-lbl">Next &rarr;</div><div class="docs-pager-name">' + esc(nextDoc.title) + "</div></a>"
+          : "<div></div>") +
+        "</div>";
+
+      var metaExtra = (doc.toc && doc.toc.length ? " &middot; " + doc.toc.length + " sections" : "") +
+        (doc.read_min && doc.read_min > 1 ? " &middot; ~" + doc.read_min + " min read" : "");
+
+      articleEl.innerHTML =
+        '<div class="docs-meta">' +
+          '<div class="docs-meta-left"><span class="badge">' + esc(doc.group) + "</span><code>" + esc(doc.path) + "</code><span>" + metaExtra + "</span></div>" +
+          '<a href="' + esc(doc.github_url) + '" target="_blank" rel="noopener">View on GitHub &rarr;</a>' +
+        "</div>" +
+        langsHtml +
+        inlineToc +
+        '<article class="md-prose">' + doc.html + "</article>" +
+        pagerHtml;
+
+      if (tocItems) {
+        tocEl.innerHTML = '<div class="docs-toc-title">On this page</div><ul>' + tocItems + '</ul><div class="docs-toc-top"><a href="#" id="docs-back-top">Back to top &uarr;</a></div>';
+        var topLink = document.getElementById("docs-back-top");
+        if (topLink) topLink.addEventListener("click", function (ev) { ev.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+      } else {
+        tocEl.innerHTML = '<div class="docs-toc-title">On this page</div><div style="font-size:12px;color:var(--faint)">Single section</div>';
+      }
+
+      if (window.cdalHighlightAll) window.cdalHighlightAll(articleEl);
+    }
+
+    scrollToAnchor(anchor, scrollMode);
+  }
+
+  function navigate(slug, anchor, push, scrollMode) {
+    if (push) clearMissingNotice();
+    var doc = byId[slug] || DOCS[0];
+    if (!doc) { renderDoc(null, "", "none"); return; }
+    var targetHash = "#" + doc.id + (anchor ? "/" + anchor : "");
+    if (push && window.location.hash !== targetHash) {
+      if (history.pushState) history.pushState(null, "", targetHash);
+      else window.location.hash = targetHash;
+    }
+    renderDoc(doc, anchor, scrollMode || (anchor ? "anchor" : "top"));
+  }
+
+  function applyHash(scrollMode) {
+    var raw = (window.location.hash || "").replace(/^#/, "");
+    if (!raw) { navigate(DOCS[0] ? DOCS[0].id : "", "", false, "none"); return; }
+    var slash = raw.indexOf("/");
+    var slug = slash === -1 ? raw : raw.slice(0, slash);
+    var anchor = slash === -1 ? "" : raw.slice(slash + 1);
+    if (!byId[slug]) {
+      var first = DOCS[0];
+      if (first && missingEl) {
+        missingEl.innerHTML =
+          '<div><strong>Page not in public docs:</strong> <code>#' + esc(raw) + '</code> is not published here (internal status, QA, and development logs stay in the private work repository). Showing <strong>' + esc(first.title) + '</strong> instead.</div>' +
+          '<button type="button" id="docs-missing-close">Dismiss</button>';
+        missingEl.hidden = false;
+        var closeBtn = document.getElementById("docs-missing-close");
+        if (closeBtn) closeBtn.addEventListener("click", clearMissingNotice);
+      }
+      if (first && history.replaceState) history.replaceState(null, "", "#" + first.id);
+      navigate(first ? first.id : "", "", false, "none");
+      return;
+    }
+    navigate(slug, anchor, false, scrollMode || (anchor ? "anchor" : "top"));
+  }
+
+  function docSearchText(d) {
+    if (d._search == null) {
+      d._search = String(d.html || "")
+        .replace(/<div class="code-top">[\s\S]*?<\/button><\/div>/g, " ")
+        .replace(/<[^>]+>/g, " ")
+        .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+        .replace(/&quot;/g, '"').replace(/&#x27;/g, "'")
+        .replace(/\s+/g, " ").trim();
+    }
+    return d._search;
+  }
+
+  function renderSearch() {
+    var raw = (searchEl.value || "").trim();
+    if (!raw) {
+      resEl.hidden = true;
+      resEl.innerHTML = "";
+      navEl.hidden = false;
+      return;
+    }
+    var terms = raw.toLowerCase().split(/\s+/).filter(Boolean);
+    var hits = [];
+    DOCS.forEach(function (d, order) {
+      var titleL = d.title.toLowerCase();
+      var sumL = (d.summary || "").toLowerCase();
+      var bodyText = docSearchText(d);
+      var hay = (d.title + " " + (d.summary || "") + " " + d.group + " " + d.path + " " + bodyText).toLowerCase();
+      for (var i = 0; i < terms.length; i++) {
+        if (hay.indexOf(terms[i]) === -1) return;
+      }
+      var score = 1;
+      var matchedTocs = [];
+      for (var t = 0; t < terms.length; t++) {
+        if (titleL.indexOf(terms[t]) !== -1) score += 10;
+        if (sumL.indexOf(terms[t]) !== -1) score += 3;
+      }
+      (d.toc || []).forEach(function (entry) {
+        var tl = entry.text.toLowerCase();
+        var ok = terms.every(function (term) { return tl.indexOf(term) !== -1; });
+        if (ok && matchedTocs.length < 3) matchedTocs.push(entry);
+      });
+      if (matchedTocs.length) score += 5;
+      hits.push({ doc: d, score: score, order: order, tocs: matchedTocs, body: bodyText });
+    });
+
+    hits.sort(function (a, b) { return b.score - a.score || a.order - b.order; });
+    var top = hits.slice(0, 15);
+    navEl.hidden = true;
+    resEl.hidden = false;
+
+    if (!top.length) {
+      resEl.innerHTML = '<div style="padding:8px;color:var(--muted);font-size:12.5px">No matching guides.</div>';
+      return;
+    }
+    resEl.innerHTML = top.map(function (h) {
+      var secLinks = h.tocs.map(function (t) {
+        return '<a class="docs-hit-sec doc-int-link" href="#' + esc(h.doc.id + "/" + t.id) + '">' + highlightTerms(t.text, terms) + "</a>";
+      }).join("");
+      return '<div class="docs-hit" role="button" tabindex="0" data-hit="' + esc(h.doc.id) + '">' +
+        '<div class="docs-hit-group">' + esc(h.doc.group) + "</div>" +
+        '<div class="docs-hit-title">' + highlightTerms(h.doc.title, terms) + "</div>" +
+        '<div class="docs-hit-snip">' + makeSnippet(h.body || h.doc.summary, terms) + "</div>" +
+        (secLinks ? '<div class="docs-hit-secs">' + secLinks + "</div>" : "") +
+      "</div>";
+    }).join("");
+  }
+
+  document.addEventListener("click", function (e) {
+    var copyBtn = e.target.closest ? e.target.closest(".doc-copy-btn") : null;
+    if (copyBtn && articleEl.contains(copyBtn)) {
+      var box = copyBtn.closest(".code-box");
+      var pre = box ? box.querySelector("pre") : null;
+      if (pre && window.cdalCopyText) window.cdalCopyText(copyBtn, pre.textContent);
+      return;
+    }
+    var intLink = e.target.closest ? e.target.closest("a.doc-int-link") : null;
+    if (intLink) {
+      var href = intLink.getAttribute("href") || "";
+      if (href.charAt(0) === "#") {
+        e.preventDefault();
+        var raw = href.slice(1);
+        var slash = raw.indexOf("/");
+        var slug = slash === -1 ? raw : raw.slice(0, slash);
+        var anchor = slash === -1 ? "" : raw.slice(slash + 1);
+        navigate(slug, anchor, true, anchor ? "anchor" : "top");
+        setMobileNav(false);
+        return;
+      }
+    }
+    var hitEl = e.target.closest ? e.target.closest(".docs-hit") : null;
+    if (hitEl && resEl.contains(hitEl)) {
+      var id = hitEl.getAttribute("data-hit");
+      if (id) { navigate(id, "", true, "top"); setMobileNav(false); }
+    }
+  });
+
+  resEl.addEventListener("keydown", function (e) {
+    if (e.key === "Enter") {
+      var hitEl = e.target.closest ? e.target.closest(".docs-hit") : null;
+      if (hitEl) {
+        var id = hitEl.getAttribute("data-hit");
+        if (id) { e.preventDefault(); navigate(id, "", true, "top"); }
+      }
+    }
+  });
+
+  searchEl.addEventListener("input", renderSearch);
+  searchEl.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") {
+      searchEl.value = "";
+      renderSearch();
+      searchEl.blur();
+    } else if (e.key === "Enter") {
+      var first = resEl.querySelector(".docs-hit");
+      if (first) {
+        e.preventDefault();
+        navigate(first.getAttribute("data-hit"), "", true, "top");
+      }
+    }
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "/" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      var tag = (document.activeElement && document.activeElement.tagName || "").toLowerCase();
+      if (tag !== "input" && tag !== "textarea" && tag !== "select") {
+        e.preventDefault();
+        searchEl.focus();
+      }
+    }
+  });
+
+  window.addEventListener("hashchange", function () { applyHash("anchor"); });
+  applyHash("none");
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Report API Issue - CDAL &amp; BSX Hub</title>
+<link rel="stylesheet" href="site.css?v=8bf2d178dd">
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark mark-light"><svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+<title id="title">CDAL: mark</title>
+<rect x="4" y="4" width="56" height="56" rx="5.00" fill="#0D1015"/><path fill="#FFFFFF" d="M19.91 41.66Q17.97 41.66 16.52 40.8Q15.07 39.94 14.29 38.36Q13.52 36.78 13.52 34.62Q13.52 32.39 14.32 30.79Q15.11 29.19 16.57 28.3Q18.03 27.42 20.02 27.42Q21.81 27.42 23.13 28.15Q24.44 28.88 25.21 30.21Q25.97 31.54 26.04 33.35H22.87Q22.59 32.02 21.85 31.29Q21.11 30.56 20 30.56Q18.56 30.56 17.74 31.62Q16.92 32.68 16.92 34.62Q16.92 36.47 17.72 37.49Q18.51 38.52 19.91 38.52Q20.89 38.52 21.58 37.91Q22.26 37.3 22.59 36.19H25.77Q25.64 37.87 24.87 39.1Q24.1 40.33 22.82 40.99Q21.54 41.66 19.91 41.66ZM33.34 41.59Q31.73 41.59 30.53 40.73Q29.33 39.87 28.67 38.29Q28.02 36.71 28.02 34.55Q28.02 32.37 28.67 30.79Q29.33 29.21 30.53 28.35Q31.73 27.49 33.34 27.49Q34.32 27.49 35.13 27.91Q35.94 28.34 36.33 29.1H37.14V22.75H40.67V41.25H37.14V39.98H36.33Q35.94 40.72 35.13 41.16Q34.32 41.59 33.34 41.59ZM34.39 38.45Q35.81 38.45 36.59 37.42Q37.38 36.38 37.38 34.53Q37.38 32.68 36.59 31.65Q35.81 30.63 34.39 30.63Q32.99 30.63 32.21 31.66Q31.42 32.7 31.42 34.55Q31.42 36.4 32.21 37.43Q32.99 38.45 34.39 38.45Z"/><rect x="43.94" y="22.75" width="6.54" height="18.49" fill="#D7263D"/>
+</svg></span>
+      <span class="brand-mark mark-dark"><svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+<title id="title">CDAL: mark</title>
+<rect x="4" y="4" width="56" height="56" rx="5.00" fill="#F1F2F4"/><path fill="#0D1015" d="M19.91 41.66Q17.97 41.66 16.52 40.8Q15.07 39.94 14.29 38.36Q13.52 36.78 13.52 34.62Q13.52 32.39 14.32 30.79Q15.11 29.19 16.57 28.3Q18.03 27.42 20.02 27.42Q21.81 27.42 23.13 28.15Q24.44 28.88 25.21 30.21Q25.97 31.54 26.04 33.35H22.87Q22.59 32.02 21.85 31.29Q21.11 30.56 20 30.56Q18.56 30.56 17.74 31.62Q16.92 32.68 16.92 34.62Q16.92 36.47 17.72 37.49Q18.51 38.52 19.91 38.52Q20.89 38.52 21.58 37.91Q22.26 37.3 22.59 36.19H25.77Q25.64 37.87 24.87 39.1Q24.1 40.33 22.82 40.99Q21.54 41.66 19.91 41.66ZM33.34 41.59Q31.73 41.59 30.53 40.73Q29.33 39.87 28.67 38.29Q28.02 36.71 28.02 34.55Q28.02 32.37 28.67 30.79Q29.33 29.21 30.53 28.35Q31.73 27.49 33.34 27.49Q34.32 27.49 35.13 27.91Q35.94 28.34 36.33 29.1H37.14V22.75H40.67V41.25H37.14V39.98H36.33Q35.94 40.72 35.13 41.16Q34.32 41.59 33.34 41.59ZM34.39 38.45Q35.81 38.45 36.59 37.42Q37.38 36.38 37.38 34.53Q37.38 32.68 36.59 31.65Q35.81 30.63 34.39 30.63Q32.99 30.63 32.21 31.66Q31.42 32.7 31.42 34.55Q31.42 36.4 32.21 37.43Q32.99 38.45 34.39 38.45Z"/><rect x="43.94" y="22.75" width="6.54" height="18.49" fill="#F04B60"/>
+</svg></span>
+      <span>
+        <div class="brand-title">CDAL &middot; BSX &middot; BSX Lua</div>
+        <div class="brand-sub">Report an issue with a specific BSX Lua function, event, class, or alias</div>
+      </span>
+    </a>
+    <div class="top-actions">
+      <span class="pill-stat num">Game <b>2.06.01</b> (<code>1.0.0.3850</code>)</span>
+      <span class="pill-stat num">CDAL IDs <b>4,776 / 4,776</b></span>
+      <span class="pill-stat num">Lua API <b>427</b> fn &middot; <b>48</b> ev</span>
+      <button type="button" id="theme-toggle">Theme</button>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Primary navigation">
+    <a href="index.html">Overview</a><a href="docs.html">Docs</a><a href="lua-api.html">Lua API</a><a href="examples.html">Examples &amp; Cookbook</a><a href="game-builds.html">Game Builds &amp; IDs</a><a href="mods.html">Enrolled Mods</a><span class="spacer"></span><a class="ext-link" href="https://github.com/cdal-dev/CDAL" target="_blank" rel="noopener">GitHub</a><a class="ext-link" href="https://ko-fi.com/ratrider" target="_blank" rel="noopener"><span class="heart">&#9829;</span>Support on Ko-fi</a>
+  </nav>
+
+  <main>
+    
+  <div class="notice">
+    <div><strong>Report an API, Event, Class, or Alias Issue:</strong> Choose a BSX Lua symbol to open a pre-filled GitHub issue or copy a structured summary for Discord. For crashes or hook conflicts, run <code>Collect report.cmd</code> too (<a href="docs.html#reporting">Reporting guide</a>).</div>
+    <a class="btn" href="lua-api.html" style="font-size:12px;padding:4px 10px">Back to Lua API</a>
+  </div>
+
+  <div class="report-grid">
+    <section class="card report-form" aria-label="API issue details">
+      <div class="report-row-2">
+        <div class="report-field">
+          <label for="rep-kind">API kind</label>
+          <select id="rep-kind">
+            <option value="function">Function</option>
+            <option value="event">Event</option>
+            <option value="class">Class / Payload</option>
+            <option value="alias">Alias</option>
+          </select>
+        </div>
+        <div class="report-field">
+          <label for="rep-symbol">Symbol or event name</label>
+          <input type="text" id="rep-symbol" list="rep-symbols" placeholder="e.g. game.vfx.spawn or weapon_draw">
+          <datalist id="rep-symbols"></datalist>
+        </div>
+      </div>
+
+      <div class="report-row-2">
+        <div class="report-field">
+          <label for="rep-game">Game version</label>
+          <input type="text" id="rep-game" value="2.06.01 (1.0.0.3850)" placeholder="e.g. 2.06.00 (1.0.0.3850)">
+        </div>
+        <div class="report-field">
+          <label for="rep-cdal">CDAL / BSX release</label>
+          <input type="text" id="rep-cdal" value="CDAL 0.8.0 / BSX 0.4.0" placeholder="e.g. CDAL 0.8.0 / BSX 0.4.0">
+        </div>
+      </div>
+
+      <div class="report-field">
+        <label for="rep-what">What happened</label>
+        <textarea id="rep-what" placeholder="What you expected, what happened instead, and any error or status line from BSX/bsx.log..."></textarea>
+      </div>
+
+      <div class="report-field">
+        <label for="rep-repro">Minimal script snippet &amp; steps (optional)</label>
+        <textarea id="rep-repro" class="mono" placeholder="Minimal Lua snippet, manifest tier/uses, and steps to reproduce..."></textarea>
+      </div>
+
+      <div class="report-actions">
+        <a class="btn primary" id="rep-gh" href="https://github.com/cdal-dev/CDAL/issues/new?template=lua-api-issue.yml" target="_blank" rel="noopener">Open GitHub Issue</a>
+        <button type="button" id="rep-copy">Copy for Discord</button>
+        <a class="btn" id="rep-back" href="lua-api.html">View in Lua API</a>
+      </div>
+    </section>
+
+    <aside class="card-side report-ctx" id="rep-ctx" aria-label="Selected symbol reference">
+      <div class="kpi-label">Selected symbol</div>
+      <div class="muted" style="font-size:13px">Pick an API kind and symbol name on the left, or click <strong>Report issue</strong> on any card in the <a href="lua-api.html">Lua API</a> tab.</div>
+    </aside>
+  </div>
+
+  </main>
+
+  <footer class="footer">
+    <div>CDAL 0.8.0 &middot; BSX 0.4.0 &middot; Crimson Desert Address Library &amp; Script Extender &middot; Data updated <time datetime="2026-11-30">2026-11-30</time></div>
+    <div class="footer-links">
+      <a href="docs.html">Docs</a>
+      <a href="https://github.com/cdal-dev/CDAL" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/cdal-dev/CDAL/releases" target="_blank" rel="noopener">Releases</a>
+      <a href="https://discord.gg/Ucyp39ayUX" target="_blank" rel="noopener">Discord</a>
+      <a href="mods.html">Enroll a mod</a>
+    </div>
+  </footer>
+</div>
+<script src="common.js?v=4680047ca0"></script>
+<script src="lua-api.js?v=06ab4776e3"></script>
+<script>
+(function () {
+  var FORM_BASE = "https://github.com/cdal-dev/CDAL/issues/new?template=lua-api-issue.yml";
+  var API = window.CDAL_LUA_API || window.BSX_LUA_API || { functions: [], events: [], classes: [], aliases: {} };
+  var fns = API.functions || [];
+  var evs = API.events || [];
+  var clss = API.classes || [];
+  var als = Object.keys(API.aliases || {}).sort().map(function (k) { return { name: k, def: API.aliases[k] }; });
+
+  var KIND_LABEL = { function: "Function", event: "Event", class: "Class / Payload", alias: "Alias" };
+  var KIND_HASH = { function: "", event: "#events", class: "#classes", alias: "#aliases" };
+
+  var kindEl = document.getElementById("rep-kind");
+  var symEl = document.getElementById("rep-symbol");
+  var listEl = document.getElementById("rep-symbols");
+  var gameEl = document.getElementById("rep-game");
+  var cdalEl = document.getElementById("rep-cdal");
+  var whatEl = document.getElementById("rep-what");
+  var reproEl = document.getElementById("rep-repro");
+  var ghEl = document.getElementById("rep-gh");
+  var copyEl = document.getElementById("rep-copy");
+  var backEl = document.getElementById("rep-back");
+  var ctxEl = document.getElementById("rep-ctx");
+
+  function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+
+  function normKind(raw) {
+    var s = String(raw || "").toLowerCase();
+    if (s === "events" || s === "event") return "event";
+    if (s === "classes" || s === "class") return "class";
+    if (s === "aliases" || s === "alias") return "alias";
+    return "function";
+  }
+
+  function itemsFor(k) {
+    if (k === "event") return evs;
+    if (k === "class") return clss;
+    if (k === "alias") return als;
+    return fns;
+  }
+
+  function populateDatalist() {
+    var list = itemsFor(kindEl.value);
+    listEl.innerHTML = list.map(function (item) {
+      return '<option value="' + esc(item.name) + '"></option>';
+    }).join("");
+  }
+
+  function findSymbol(k, name) {
+    var target = String(name || "").trim();
+    if (!target) return null;
+    var list = itemsFor(k);
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].name === target) return list[i];
+    }
+    return null;
+  }
+
+  function renderContext() {
+    var k = kindEl.value;
+    var name = symEl.value.trim();
+    var item = findSymbol(k, name);
+    var hash = KIND_HASH[k] || "";
+    if (!hash && item && item.category) hash = "#" + encodeURIComponent(item.category);
+    backEl.href = "lua-api.html" + hash;
+
+    if (!item) {
+      ctxEl.innerHTML = '<div class="kpi-label">Selected symbol</div>' +
+        (name ? '<div><code>' + esc(name) + '</code> was not matched in the current <code>' + esc(KIND_LABEL[k]) + '</code> list. You can still submit the issue below.</div>'
+              : '<div class="muted" style="font-size:13px">Pick an API kind and symbol name on the left, or click <strong>Report issue</strong> on any card in the <a href="lua-api.html">Lua API</a> tab.</div>');
+      return;
+    }
+
+    var meta = ['<span class="badge">' + esc(KIND_LABEL[k]) + '</span>'];
+    if (item.tier) meta.push('<span class="badge">' + esc(item.tier) + '</span>');
+    if (item.minApi || item.min_api) meta.push('<span class="badge">lua_api ' + esc(item.minApi || item.min_api) + '+</span>');
+    if (item.payload) meta.push('<span class="badge">' + esc(item.payload) + '</span>');
+
+    var sig = item.signature || item.name;
+    var note = item.statusNote || item.status_note;
+    var cav = (item.status === "known_issue" && note)
+      ? '<div class="api-caveat" style="margin:0"><strong>Known limitation:</strong> ' + esc(note) + '</div>' : "";
+    var extra = item.def
+      ? '<pre class="mini-code" style="margin:0">' + window.cdalHighlight(item.def, "sig") + '</pre>'
+      : (item.doc ? '<p class="api-doc">' + esc(item.doc) + '</p>' : "");
+    ctxEl.innerHTML =
+      '<div class="kpi-label">Selected ' + esc(KIND_LABEL[k]) + '</div>' +
+      '<div class="api-sig">' + window.cdalHighlight(sig, "sig") + '</div>' +
+      '<div class="api-badges">' + meta.join("") + '</div>' +
+      extra + cav;
+  }
+
+  function buildLinks() {
+    var k = kindEl.value;
+    var kLabel = KIND_LABEL[k] || "Function";
+    var sym = symEl.value.trim();
+    var game = gameEl.value.trim();
+    var cdal = cdalEl.value.trim();
+    var what = whatEl.value.trim();
+    var repro = reproEl.value.trim();
+    var title = "API issue: " + (sym ? sym : kLabel);
+
+    var params = [
+      "title=" + encodeURIComponent(title.slice(0, 120)),
+      "kind=" + encodeURIComponent(kLabel),
+      "symbol=" + encodeURIComponent(sym),
+      "game=" + encodeURIComponent(game),
+      "cdal=" + encodeURIComponent(cdal),
+      "what=" + encodeURIComponent(what.slice(0, 2400)),
+      "repro=" + encodeURIComponent(repro.slice(0, 2400))
+    ];
+    ghEl.href = FORM_BASE + "&" + params.join("&");
+  }
+
+  function buildDiscordText() {
+    var kLabel = KIND_LABEL[kindEl.value] || "Function";
+    var lines = [
+      "**API issue:** `" + (symEl.value.trim() || "<symbol>") + "` (" + kLabel + ")",
+      "**Game:** " + (gameEl.value.trim() || "<unknown>") + " | **CDAL / BSX:** " + (cdalEl.value.trim() || "<unknown>")
+    ];
+    if (whatEl.value.trim()) lines.push("**What happened:** " + whatEl.value.trim());
+    if (reproEl.value.trim()) lines.push("**Snippet / steps:**\n```lua\n" + reproEl.value.trim() + "\n```");
+    return lines.join("\n");
+  }
+
+  function refresh() {
+    renderContext();
+    buildLinks();
+  }
+
+  var q = new URLSearchParams(window.location.search || "");
+  if (q.has("kind")) kindEl.value = normKind(q.get("kind"));
+  if (q.has("symbol")) symEl.value = q.get("symbol") || "";
+
+  kindEl.addEventListener("change", function () { populateDatalist(); refresh(); });
+  [symEl, gameEl, cdalEl, whatEl, reproEl].forEach(function (el) {
+    el.addEventListener("input", refresh);
+  });
+  copyEl.addEventListener("click", function () {
+    window.cdalCopyText(copyEl, buildDiscordText());
+  });
+
+  populateDatalist();
+  refresh();
+})();
+</script>
+</body>
+</html>

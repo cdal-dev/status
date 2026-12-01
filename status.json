@@ -1,0 +1,333 @@
+{
+  "builds": [
+    {
+      "build": "1.0.0.3850",
+      "date": "2026-11-30"
+    },
+    {
+      "build": "1.0.0.3840",
+      "date": "2026-11-28"
+    }
+  ],
+  "game_builds": [
+    {
+      "added": "2026-11-30",
+      "build": "1.0.0.3850",
+      "exe_sha256": "08d72c2b1a7c938c50ff17b328b7f6719ccf84cefd58c67ae8d0e68676a4f954",
+      "exe_size": 333369752,
+      "game_version": "2.06.01",
+      "game_version_from": "game files",
+      "ids": {
+        "found": 4776,
+        "gone": 181,
+        "held": 6,
+        "total": 4776
+      },
+      "pe_timestamp": "0x6B0D18E9",
+      "size_of_image": "0x142F3000",
+      "steam_build_id": "27031466"
+    },
+    {
+      "added": "2026-11-27",
+      "build": "1.0.0.3840",
+      "exe_sha256": "ea2d84d947521332b002359818960ffd97765f37b447503d8a1efad4040269c8",
+      "exe_size": 327148952,
+      "game_version": "2.06.00",
+      "game_version_from": "game files",
+      "ids": {
+        "found": 4776,
+        "gone": 181,
+        "held": 6,
+        "total": 4776
+      },
+      "pe_timestamp": "0x6B07E5E9",
+      "size_of_image": "0x13D05000",
+      "steam_build_id": "26949954"
+    },
+    {
+      "added": "2026-11-19",
+      "build": "1.0.0.3732",
+      "exe_sha256": "dfcf5c507d09aa0e09cf9766db866fd1e7cf513b9dd7fdc72a8f121ba2d9a9d5",
+      "exe_size": 326610840,
+      "game_version": "2.05.01",
+      "game_version_from": "game files",
+      "ids": {
+        "found": 4897,
+        "gone": 56,
+        "held": 0,
+        "total": 4907
+      },
+      "pe_timestamp": "0x6AFDC0CF",
+      "size_of_image": "0x13C7E000",
+      "steam_build_id": "26776744"
+    },
+    {
+      "added": "2026-11-13",
+      "build": "1.0.0.3663",
+      "exe_sha256": "",
+      "exe_size": null,
+      "game_version": "2.05.00",
+      "game_version_from": "",
+      "ids": {
+        "found": 4897,
+        "gone": 55,
+        "held": 0,
+        "total": 4908
+      },
+      "pe_timestamp": "0x6AF5D198",
+      "size_of_image": "0x144E9000",
+      "steam_build_id": "26636972"
+    },
+    {
+      "added": "2026-11-07",
+      "build": "1.0.0.3576",
+      "exe_sha256": "",
+      "exe_size": null,
+      "game_version": "2.04.08",
+      "game_version_from": "",
+      "ids": {
+        "found": 3845,
+        "gone": 0,
+        "held": 0,
+        "total": 4963
+      },
+      "pe_timestamp": "0x6AED2E85",
+      "size_of_image": "0x13CC4000",
+      "steam_build_id": "26480954"
+    },
+    {
+      "added": "2026-11-07",
+      "build": "1.0.0.3527",
+      "exe_sha256": "",
+      "exe_size": null,
+      "game_version": "2.04.06",
+      "game_version_from": "patch notes date",
+      "ids": {
+        "found": 1992,
+        "gone": 0,
+        "held": 0,
+        "total": 4963
+      },
+      "pe_timestamp": "0x6AEA07A6",
+      "size_of_image": "0x13EB2000",
+      "steam_build_id": "26423880"
+    },
+    {
+      "added": "2026-11-01",
+      "build": "1.0.0.3479",
+      "exe_sha256": "",
+      "exe_size": null,
+      "game_version": "2.04.05",
+      "game_version_from": "patch notes date",
+      "ids": {
+        "found": 1993,
+        "gone": 0,
+        "held": 0,
+        "total": 4963
+      },
+      "pe_timestamp": "0x6AE6E3E8",
+      "size_of_image": "0x14073000",
+      "steam_build_id": "26361232"
+    },
+    {
+      "added": "2026-11-01",
+      "build": "1.0.0.3462",
+      "exe_sha256": "",
+      "exe_size": null,
+      "game_version": "2.04.04",
+      "game_version_from": "patch notes date",
+      "ids": {
+        "found": 1016,
+        "gone": 0,
+        "held": 0,
+        "total": 4963
+      },
+      "pe_timestamp": "0x6AE5F627",
+      "size_of_image": "0x13E7F000",
+      "steam_build_id": "26356046"
+    },
+    {
+      "added": "2026-10-31",
+      "build": "1.0.0.3460",
+      "exe_sha256": "",
+      "exe_size": null,
+      "game_version": "2.04.03",
+      "game_version_from": "patch notes date",
+      "ids": {
+        "found": 1016,
+        "gone": 0,
+        "held": 0,
+        "total": 4963
+      },
+      "pe_timestamp": "0x6AE58024",
+      "size_of_image": "0x13EE0000",
+      "steam_build_id": "26345091"
+    },
+    {
+      "added": "2026-10-31",
+      "build": "1.0.0.3446",
+      "exe_sha256": "",
+      "exe_size": null,
+      "game_version": "2.04.02",
+      "game_version_from": "patch notes date",
+      "ids": {
+        "found": 1015,
+        "gone": 0,
+        "held": 0,
+        "total": 4963
+      },
+      "pe_timestamp": "0x6AE46DD0",
+      "size_of_image": "0x14268000",
+      "steam_build_id": "26329202"
+    },
+    {
+      "added": "2026-10-31",
+      "build": "1.0.0.3424",
+      "exe_sha256": "",
+      "exe_size": null,
+      "game_version": "2.04.00",
+      "game_version_from": "patch notes date",
+      "ids": {
+        "found": 1014,
+        "gone": 0,
+        "held": 0,
+        "total": 4963
+      },
+      "pe_timestamp": "0x6AE387F2",
+      "size_of_image": "0x145B9000",
+      "steam_build_id": "26317560"
+    },
+    {
+      "added": "2026-10-29",
+      "build": "1.0.0.3392",
+      "exe_sha256": "",
+      "exe_size": null,
+      "game_version": "2.04.00",
+      "game_version_from": "patch notes date",
+      "ids": {
+        "found": 1013,
+        "gone": 0,
+        "held": 0,
+        "total": 4963
+      },
+      "pe_timestamp": "0x6AE2C6A6",
+      "size_of_image": "0x1435A000",
+      "steam_build_id": "26308950"
+    },
+    {
+      "added": "",
+      "build": "1.0.0.2976",
+      "exe_sha256": "57da440d72f4db974f25fef047cf84c4dadd999a88cb2a3c5af4c9bd67fde1e7",
+      "exe_size": null,
+      "game_version": "2.03.01 and 2.03.02",
+      "game_version_from": "",
+      "ids": {
+        "found": 1131,
+        "gone": 0,
+        "held": 0,
+        "total": 4963
+      },
+      "pe_timestamp": "0x6AB28F00",
+      "size_of_image": "0x173AB000",
+      "steam_build_id": ""
+    }
+  ],
+  "latest_game": {
+    "cdal_update_pending": false,
+    "patch_day": null,
+    "repairs_in_progress": false,
+    "version": "1.0.0.3850"
+  },
+  "mods": [
+    {
+      "author": "Ratrider",
+      "builds": {
+        "1.0.0.3840": {
+          "features": {
+            "available": 2,
+            "total": 2
+          },
+          "ids": {
+            "found": 32,
+            "total": 32
+          },
+          "status": "ok"
+        },
+        "1.0.0.3850": {
+          "features": {
+            "available": 2,
+            "total": 2
+          },
+          "ids": {
+            "found": 32,
+            "total": 32
+          },
+          "status": "ok"
+        }
+      },
+      "coverage": {
+        "features": true,
+        "have": 2,
+        "level": "full",
+        "missing": 0,
+        "total": 2,
+        "use": "everything"
+      },
+      "group": "enrolled",
+      "key": "crimson-fastload",
+      "lab": {
+        "verdict": "untested"
+      },
+      "name": "Crimson FastLoad",
+      "newest_code_upload": "2026-10-22T11:01:30Z",
+      "newest_main_file_upload": "2026-11-25T11:22:44Z",
+      "nexus": "https://www.nexusmods.com/crimsondesert/mods/3768",
+      "nexus_checked": "2026-11-25T20:50:52Z",
+      "nexus_updated": "2026-11-25T11:22:44Z",
+      "supported": {
+        "verdict": "unchecked"
+      }
+    }
+  ],
+  "patch": {
+    "background_under_review": 0,
+    "build": "1.0.0.3850",
+    "date": "2026-11-30",
+    "game_version": "2.06.01",
+    "ids": {
+      "found": 4776,
+      "gone": 181,
+      "held": 6,
+      "lost": 0,
+      "total": 4776
+    },
+    "lost_why": {
+      "changed_meaning": 0,
+      "held": 0,
+      "not_found": 0,
+      "quarantined": 0,
+      "removed": 0
+    },
+    "previous": "1.0.0.3840",
+    "previous_game_version": "2.06.00",
+    "repairs_open": false,
+    "rescue": {
+      "fixable": 0,
+      "needs_ids": 0,
+      "other": 0
+    },
+    "tier0_under_review": 0,
+    "under_review": 0
+  },
+  "summary": {
+    "enrolled": {
+      "broken": 0,
+      "none": 0,
+      "nopatterns": 0,
+      "ok": 1,
+      "outdated": 0,
+      "partly": 0,
+      "unchecked": 0
+    }
+  }
+}
