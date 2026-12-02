@@ -18,10 +18,10 @@
       "game_version": "2.06.01",
       "game_version_from": "game files",
       "ids": {
-        "found": 4780,
+        "found": 4796,
         "gone": 181,
         "held": 6,
-        "total": 4780
+        "total": 4796
       },
       "pe_timestamp": "0x6B0D18E9",
       "size_of_image": "0x142F3000",
@@ -35,10 +35,10 @@
       "game_version": "2.06.00",
       "game_version_from": "game files",
       "ids": {
-        "found": 4780,
+        "found": 4787,
         "gone": 181,
         "held": 6,
-        "total": 4780
+        "total": 4796
       },
       "pe_timestamp": "0x6B07E5E9",
       "size_of_image": "0x13D05000",
@@ -52,10 +52,10 @@
       "game_version": "2.05.01",
       "game_version_from": "game files",
       "ids": {
-        "found": 4897,
+        "found": 4904,
         "gone": 56,
         "held": 0,
-        "total": 4911
+        "total": 4927
       },
       "pe_timestamp": "0x6AFDC0CF",
       "size_of_image": "0x13C7E000",
@@ -69,10 +69,10 @@
       "game_version": "2.05.00",
       "game_version_from": "",
       "ids": {
-        "found": 4897,
+        "found": 4904,
         "gone": 55,
         "held": 0,
-        "total": 4912
+        "total": 4928
       },
       "pe_timestamp": "0x6AF5D198",
       "size_of_image": "0x144E9000",
@@ -86,10 +86,10 @@
       "game_version": "2.04.08",
       "game_version_from": "",
       "ids": {
-        "found": 3845,
+        "found": 3852,
         "gone": 0,
         "held": 0,
-        "total": 4967
+        "total": 4983
       },
       "pe_timestamp": "0x6AED2E85",
       "size_of_image": "0x13CC4000",
@@ -103,10 +103,10 @@
       "game_version": "2.04.06",
       "game_version_from": "patch notes date",
       "ids": {
-        "found": 1992,
+        "found": 1999,
         "gone": 0,
         "held": 0,
-        "total": 4967
+        "total": 4983
       },
       "pe_timestamp": "0x6AEA07A6",
       "size_of_image": "0x13EB2000",
@@ -120,10 +120,10 @@
       "game_version": "2.04.05",
       "game_version_from": "patch notes date",
       "ids": {
-        "found": 1993,
+        "found": 2000,
         "gone": 0,
         "held": 0,
-        "total": 4967
+        "total": 4983
       },
       "pe_timestamp": "0x6AE6E3E8",
       "size_of_image": "0x14073000",
@@ -137,10 +137,10 @@
       "game_version": "2.04.04",
       "game_version_from": "patch notes date",
       "ids": {
-        "found": 1016,
+        "found": 1023,
         "gone": 0,
         "held": 0,
-        "total": 4967
+        "total": 4983
       },
       "pe_timestamp": "0x6AE5F627",
       "size_of_image": "0x13E7F000",
@@ -154,10 +154,10 @@
       "game_version": "2.04.03",
       "game_version_from": "patch notes date",
       "ids": {
-        "found": 1016,
+        "found": 1023,
         "gone": 0,
         "held": 0,
-        "total": 4967
+        "total": 4983
       },
       "pe_timestamp": "0x6AE58024",
       "size_of_image": "0x13EE0000",
@@ -171,10 +171,10 @@
       "game_version": "2.04.02",
       "game_version_from": "patch notes date",
       "ids": {
-        "found": 1015,
+        "found": 1022,
         "gone": 0,
         "held": 0,
-        "total": 4967
+        "total": 4983
       },
       "pe_timestamp": "0x6AE46DD0",
       "size_of_image": "0x14268000",
@@ -188,10 +188,10 @@
       "game_version": "2.04.00",
       "game_version_from": "patch notes date",
       "ids": {
-        "found": 1014,
+        "found": 1021,
         "gone": 0,
         "held": 0,
-        "total": 4967
+        "total": 4983
       },
       "pe_timestamp": "0x6AE387F2",
       "size_of_image": "0x145B9000",
@@ -205,10 +205,10 @@
       "game_version": "2.04.00",
       "game_version_from": "patch notes date",
       "ids": {
-        "found": 1013,
+        "found": 1020,
         "gone": 0,
         "held": 0,
-        "total": 4967
+        "total": 4983
       },
       "pe_timestamp": "0x6AE2C6A6",
       "size_of_image": "0x1435A000",
@@ -222,10 +222,10 @@
       "game_version": "2.03.01 and 2.03.02",
       "game_version_from": "",
       "ids": {
-        "found": 1131,
+        "found": 1138,
         "gone": 0,
         "held": 0,
-        "total": 4967
+        "total": 4983
       },
       "pe_timestamp": "0x6AB28F00",
       "size_of_image": "0x173AB000",
@@ -344,11 +344,11 @@
     "date": "2026-12-02",
     "game_version": "2.06.01",
     "ids": {
-      "found": 4780,
+      "found": 4796,
       "gone": 181,
       "held": 6,
       "lost": 0,
-      "total": 4780
+      "total": 4796
     },
     "lost_why": {
       "changed_meaning": 0,
