@@ -287,6 +287,55 @@
       "supported": {
         "verdict": "unchecked"
       }
+    },
+    {
+      "author": "Naesia",
+      "builds": {
+        "1.0.0.3840": {
+          "features": {
+            "available": 4,
+            "total": 4
+          },
+          "ids": {
+            "found": 10,
+            "total": 10
+          },
+          "status": "ok"
+        },
+        "1.0.0.3850": {
+          "features": {
+            "available": 4,
+            "total": 4
+          },
+          "ids": {
+            "found": 10,
+            "total": 10
+          },
+          "status": "ok"
+        }
+      },
+      "coverage": {
+        "features": true,
+        "have": 4,
+        "level": "full",
+        "missing": 0,
+        "total": 4,
+        "use": "everything"
+      },
+      "group": "enrolled",
+      "key": "kc-start-menu-changer",
+      "lab": {
+        "verdict": "untested"
+      },
+      "name": "KC - Start Menu Changer",
+      "newest_code_upload": "",
+      "newest_main_file_upload": "",
+      "nexus": "https://www.nexusmods.com/crimsondesert/mods/4606",
+      "nexus_checked": "",
+      "nexus_updated": "",
+      "supported": {
+        "verdict": "unchecked"
+      }
     }
   ],
   "patch": {
@@ -324,7 +373,7 @@
       "broken": 0,
       "none": 0,
       "nopatterns": 0,
-      "ok": 1,
+      "ok": 2,
       "outdated": 0,
       "partly": 0,
       "unchecked": 0
