@@ -336,6 +336,55 @@
       "supported": {
         "verdict": "unchecked"
       }
+    },
+    {
+      "author": "sreerajjay",
+      "builds": {
+        "1.0.0.3840": {
+          "features": {
+            "available": 23,
+            "total": 24
+          },
+          "ids": {
+            "found": 73,
+            "total": 74
+          },
+          "status": "partly"
+        },
+        "1.0.0.3850": {
+          "features": {
+            "available": 24,
+            "total": 24
+          },
+          "ids": {
+            "found": 74,
+            "total": 74
+          },
+          "status": "ok"
+        }
+      },
+      "coverage": {
+        "features": true,
+        "have": 24,
+        "level": "full",
+        "missing": 0,
+        "total": 24,
+        "use": "everything"
+      },
+      "group": "enrolled",
+      "key": "player-status-modifier-updated",
+      "lab": {
+        "verdict": "untested"
+      },
+      "name": "Player Status Modifier (Updated)",
+      "newest_code_upload": "2026-11-21T19:34:16Z",
+      "newest_main_file_upload": "2026-11-21T19:34:16Z",
+      "nexus": "https://www.nexusmods.com/crimsondesert/mods/2356",
+      "nexus_checked": "2026-11-21T20:50:49Z",
+      "nexus_updated": "2026-11-21T19:34:16Z",
+      "supported": {
+        "verdict": "unchecked"
+      }
     }
   ],
   "patch": {
@@ -373,7 +422,7 @@
       "broken": 0,
       "none": 0,
       "nopatterns": 0,
-      "ok": 2,
+      "ok": 3,
       "outdated": 0,
       "partly": 0,
       "unchecked": 0
