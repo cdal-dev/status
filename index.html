@@ -26,8 +26,8 @@
     </a>
     <div class="top-actions">
       <span class="pill-stat num">Game <b>2.06.01</b> (<code>1.0.0.3850</code>)</span>
-      <span class="pill-stat num">CDAL IDs <b>4,813 / 4,813</b></span>
-      <span class="pill-stat num">Lua API <b>427</b> fn &middot; <b>48</b> ev</span>
+      <span class="pill-stat num">CDAL IDs <b>4,918 / 4,918</b></span>
+      <span class="pill-stat num">Lua API <b>604</b> fn &middot; <b>48</b> ev</span>
       <button type="button" id="theme-toggle">Theme</button>
     </div>
   </header>
@@ -46,19 +46,19 @@
     </div>
     <div class="card">
       <div class="kpi-label">CDAL Engine Database</div>
-      <div class="kpi-val">4,813 <span style="font-size:13px;color:var(--muted);font-weight:400">/ 4,813 IDs</span></div>
-      <div class="kpi-sub">2,882 fn &middot; 1,504 hooks &middot; 238 offsets &middot; 266 data &middot; 106 vtables</div>
-      <div class="kpi-sub" id="ids-breakdown">183 replaced or removed on 2.06.01 (4,996 cataloged across all builds)</div>
+      <div class="kpi-val">4,918 <span style="font-size:13px;color:var(--muted);font-weight:400">/ 4,918 IDs</span></div>
+      <div class="kpi-sub">2,950 fn &middot; 1,505 hooks &middot; 239 offsets &middot; 298 data &middot; 109 vtables</div>
+      <div class="kpi-sub" id="ids-breakdown">183 replaced or removed on 2.06.01 (5,101 cataloged across all builds)</div>
     </div>
     <div class="card">
       <div class="kpi-label">BSX Lua API (1-8)</div>
-      <div class="kpi-val">427 <span style="font-size:13px;color:var(--muted);font-weight:400">functions</span></div>
-      <div class="kpi-sub">48 events &middot; 176 types &middot; 56 namespaces &middot; <a href="lua-api.html">API docs &rarr;</a></div>
+      <div class="kpi-val">604 <span style="font-size:13px;color:var(--muted);font-weight:400">functions</span></div>
+      <div class="kpi-sub">48 events &middot; 204 types &middot; 58 namespaces &middot; <a href="lua-api.html">API docs &rarr;</a></div>
     </div>
     <div class="card">
       <div class="kpi-label">Cookbook &amp; Examples</div>
-      <div class="kpi-val">125 <span style="font-size:13px;color:var(--muted);font-weight:400">entries</span></div>
-      <div class="kpi-sub">37 Cookbook recipes + 82 Lua + 6 C/C++ &middot; <a href="examples.html">Browse source &rarr;</a></div>
+      <div class="kpi-val">131 <span style="font-size:13px;color:var(--muted);font-weight:400">entries</span></div>
+      <div class="kpi-sub">37 Cookbook recipes + 88 Lua + 6 C/C++ &middot; <a href="examples.html">Browse source &rarr;</a></div>
     </div>
   </section>
 
@@ -66,11 +66,11 @@
     <div class="card">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
         <h3>1. CDAL (Core Foundation)</h3>
-        <span class="badge ok">v0.8.1 &middot; Public Beta</span>
+        <span class="badge ok">v0.8.2 &middot; Public Beta</span>
       </div>
-      <p style="margin:0 0 10px;color:var(--muted)">Permanent numeric IDs for 4,996 targets across 1,635 BlackSpace namespaces in <code>CrimsonDesert.exe</code> plus a shared hook chain manager (<code>cdal::hooks</code>).</p>
+      <p style="margin:0 0 10px;color:var(--muted)">Permanent numeric IDs for 5,101 targets across 1,674 BlackSpace namespaces in <code>CrimsonDesert.exe</code> plus a shared hook chain manager (<code>cdal::hooks</code>).</p>
       <div style="display:flex;gap:8px;flex-wrap:wrap">
-        <a class="btn primary" href="game-builds.html">Browse 4,996 IDs</a>
+        <a class="btn primary" href="game-builds.html">Browse 5,101 IDs</a>
         <a class="btn" href="docs.html#quickstart">Quickstart</a>
         <a class="btn" href="mods.html">Enroll a Mod</a>
       </div>
@@ -79,7 +79,7 @@
     <div class="card">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
         <h3>2. BSX &amp; BSX Lua (Script Extender)</h3>
-        <span class="badge accent">v0.4.0 &middot; Public Alpha</span>
+        <span class="badge accent">v0.5.0 &middot; Public Alpha</span>
       </div>
       <p style="margin:0 0 10px;color:var(--muted)">Event dispatcher, per-slot <code>CoSave</code>, tiered Lua runtime (<code>Safe</code> / <code>Changes</code> / <code>Native</code>), <code>tweaks.json</code> packs, and Experimental default-off F10 ImGui overlay (<code>BSX.Lua.UI/5</code>).</p>
       <div style="display:flex;gap:8px;flex-wrap:wrap">
@@ -95,7 +95,7 @@
         <h3>3. CDAL Studio &amp; Cookbook</h3>
         <span class="badge">Public Beta &middot; Desktop + CLI</span>
       </div>
-      <p style="margin:0 0 10px;color:var(--muted)">Integrated workbench for C++ ASI porting and BSX Lua authoring: offline runner (<code>bsx-lua-run</code>), Flow Builder, Tweak Pack editor, Live Game Inspector, and 125 recipes &amp; examples.</p>
+      <p style="margin:0 0 10px;color:var(--muted)">Integrated workbench for C++ ASI porting and BSX Lua authoring: offline runner (<code>bsx-lua-run</code>), Flow Builder, Tweak Pack editor, Live Game Inspector, and 131 recipes &amp; examples.</p>
       <div style="display:flex;gap:8px;flex-wrap:wrap">
         <a class="btn primary" href="examples.html">Open Cookbook</a>
         <a class="btn" href="docs.html#studio">Studio Guide</a>
@@ -191,7 +191,7 @@
     <div class="card">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
         <h3>Items, Inventory, Stats &amp; Hooks</h3>
-        <span class="badge">56 Namespaces</span>
+        <span class="badge">58 Namespaces</span>
       </div>
       <p style="margin:0 0 10px;color:var(--muted)">Bilingual item catalog search (<code>game.items.search</code>), category trees, inventory grants, player stat deltas, and composable priority hooks (<code>game.hooks</code>).</p>
       <div style="display:flex;gap:8px;flex-wrap:wrap">
@@ -387,7 +387,7 @@ CombatEvents=1</pre>
   </main>
 
   <footer class="footer">
-    <div>CDAL 0.8.1 &middot; BSX 0.4.0 &middot; Crimson Desert Address Library &amp; Script Extender &middot; Data updated <time datetime="2026-12-06">2026-12-06</time></div>
+    <div>CDAL 0.8.2 &middot; BSX 0.5.0 &middot; Crimson Desert Address Library &amp; Script Extender &middot; Data updated <time datetime="2026-12-07">2026-12-07</time></div>
     <div class="footer-links">
       <a href="docs.html">Docs</a>
       <a href="https://github.com/cdal-dev/CDAL" target="_blank" rel="noopener">GitHub</a>
