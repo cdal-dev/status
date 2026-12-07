@@ -289,6 +289,55 @@
       }
     },
     {
+      "author": "Ratrider",
+      "builds": {
+        "1.0.0.3840": {
+          "features": {
+            "available": 1,
+            "total": 6
+          },
+          "ids": {
+            "found": 93,
+            "total": 196
+          },
+          "status": "broken"
+        },
+        "1.0.0.3850": {
+          "features": {
+            "available": 6,
+            "total": 6
+          },
+          "ids": {
+            "found": 196,
+            "total": 196
+          },
+          "status": "ok"
+        }
+      },
+      "coverage": {
+        "features": true,
+        "have": 6,
+        "level": "full",
+        "missing": 0,
+        "total": 6,
+        "use": "everything"
+      },
+      "group": "enrolled",
+      "key": "havok-physics-ragdoll-blood",
+      "lab": {
+        "verdict": "untested"
+      },
+      "name": "Havok Physics - Ragdoll - Destruction and Blood Control",
+      "newest_code_upload": "",
+      "newest_main_file_upload": "",
+      "nexus": "https://www.nexusmods.com/crimsondesert/mods/4799",
+      "nexus_checked": "",
+      "nexus_updated": "",
+      "supported": {
+        "verdict": "unchecked"
+      }
+    },
+    {
       "author": "Naesia",
       "builds": {
         "1.0.0.3840": {
@@ -422,7 +471,7 @@
       "broken": 0,
       "none": 0,
       "nopatterns": 0,
-      "ok": 3,
+      "ok": 4,
       "outdated": 0,
       "partly": 0,
       "unchecked": 0
