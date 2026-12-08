@@ -434,6 +434,55 @@
       "supported": {
         "verdict": "unchecked"
       }
+    },
+    {
+      "author": "sreerajjay",
+      "builds": {
+        "1.0.0.3840": {
+          "features": {
+            "available": 7,
+            "total": 7
+          },
+          "ids": {
+            "found": 59,
+            "total": 59
+          },
+          "status": "ok"
+        },
+        "1.0.0.3850": {
+          "features": {
+            "available": 7,
+            "total": 7
+          },
+          "ids": {
+            "found": 59,
+            "total": 59
+          },
+          "status": "ok"
+        }
+      },
+      "coverage": {
+        "features": true,
+        "have": 7,
+        "level": "full",
+        "missing": 0,
+        "total": 7,
+        "use": "everything"
+      },
+      "group": "enrolled",
+      "key": "super-axiom-force-cdal",
+      "lab": {
+        "verdict": "untested"
+      },
+      "name": "Super Axiom Force (Updated)",
+      "newest_code_upload": "2026-11-21T08:19:35Z",
+      "newest_main_file_upload": "2026-11-21T08:19:35Z",
+      "nexus": "https://www.nexusmods.com/crimsondesert/mods/2852",
+      "nexus_checked": "2026-11-21T08:50:45Z",
+      "nexus_updated": "2026-11-21T08:19:35Z",
+      "supported": {
+        "verdict": "unchecked"
+      }
     }
   ],
   "patch": {
@@ -471,7 +520,7 @@
       "broken": 0,
       "none": 0,
       "nopatterns": 0,
-      "ok": 4,
+      "ok": 5,
       "outdated": 0,
       "partly": 0,
       "unchecked": 0
