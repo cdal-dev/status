@@ -2,11 +2,11 @@
   "builds": [
     {
       "build": "1.0.0.3850",
-      "date": "2026-12-08"
+      "date": "2026-12-09"
     },
     {
       "build": "1.0.0.3840",
-      "date": "2026-12-08"
+      "date": "2026-12-09"
     }
   ],
   "game_builds": [
@@ -18,10 +18,10 @@
       "game_version": "2.06.01",
       "game_version_from": "game files",
       "ids": {
-        "found": 4924,
+        "found": 4955,
         "gone": 183,
         "held": 0,
-        "total": 4924
+        "total": 4955
       },
       "pe_timestamp": "0x6B0D18E9",
       "size_of_image": "0x142F3000",
@@ -35,10 +35,10 @@
       "game_version": "2.06.00",
       "game_version_from": "game files",
       "ids": {
-        "found": 4807,
+        "found": 4838,
         "gone": 183,
         "held": 0,
-        "total": 4924
+        "total": 4955
       },
       "pe_timestamp": "0x6B07E5E9",
       "size_of_image": "0x13D05000",
@@ -55,7 +55,7 @@
         "found": 4905,
         "gone": 56,
         "held": 0,
-        "total": 5051
+        "total": 5082
       },
       "pe_timestamp": "0x6AFDC0CF",
       "size_of_image": "0x13C7E000",
@@ -72,7 +72,7 @@
         "found": 4905,
         "gone": 55,
         "held": 0,
-        "total": 5052
+        "total": 5083
       },
       "pe_timestamp": "0x6AF5D198",
       "size_of_image": "0x144E9000",
@@ -89,7 +89,7 @@
         "found": 3856,
         "gone": 0,
         "held": 0,
-        "total": 5107
+        "total": 5138
       },
       "pe_timestamp": "0x6AED2E85",
       "size_of_image": "0x13CC4000",
@@ -106,7 +106,7 @@
         "found": 2003,
         "gone": 0,
         "held": 0,
-        "total": 5107
+        "total": 5138
       },
       "pe_timestamp": "0x6AEA07A6",
       "size_of_image": "0x13EB2000",
@@ -123,7 +123,7 @@
         "found": 2004,
         "gone": 0,
         "held": 0,
-        "total": 5107
+        "total": 5138
       },
       "pe_timestamp": "0x6AE6E3E8",
       "size_of_image": "0x14073000",
@@ -140,7 +140,7 @@
         "found": 1026,
         "gone": 0,
         "held": 0,
-        "total": 5107
+        "total": 5138
       },
       "pe_timestamp": "0x6AE5F627",
       "size_of_image": "0x13E7F000",
@@ -157,7 +157,7 @@
         "found": 1026,
         "gone": 0,
         "held": 0,
-        "total": 5107
+        "total": 5138
       },
       "pe_timestamp": "0x6AE58024",
       "size_of_image": "0x13EE0000",
@@ -174,7 +174,7 @@
         "found": 1025,
         "gone": 0,
         "held": 0,
-        "total": 5107
+        "total": 5138
       },
       "pe_timestamp": "0x6AE46DD0",
       "size_of_image": "0x14268000",
@@ -191,7 +191,7 @@
         "found": 1024,
         "gone": 0,
         "held": 0,
-        "total": 5107
+        "total": 5138
       },
       "pe_timestamp": "0x6AE387F2",
       "size_of_image": "0x145B9000",
@@ -208,7 +208,7 @@
         "found": 1023,
         "gone": 0,
         "held": 0,
-        "total": 5107
+        "total": 5138
       },
       "pe_timestamp": "0x6AE2C6A6",
       "size_of_image": "0x1435A000",
@@ -225,7 +225,7 @@
         "found": 1138,
         "gone": 0,
         "held": 0,
-        "total": 5107
+        "total": 5138
       },
       "pe_timestamp": "0x6AB28F00",
       "size_of_image": "0x173AB000",
@@ -297,8 +297,8 @@
             "total": 6
           },
           "ids": {
-            "found": 93,
-            "total": 196
+            "found": 89,
+            "total": 192
           },
           "status": "broken"
         },
@@ -308,8 +308,8 @@
             "total": 6
           },
           "ids": {
-            "found": 196,
-            "total": 196
+            "found": 192,
+            "total": 192
           },
           "status": "ok"
         }
@@ -537,14 +537,14 @@
   "patch": {
     "background_under_review": 0,
     "build": "1.0.0.3850",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "game_version": "2.06.01",
     "ids": {
-      "found": 4924,
+      "found": 4955,
       "gone": 183,
       "held": 0,
       "lost": 0,
-      "total": 4924
+      "total": 4955
     },
     "lost_why": {
       "changed_meaning": 0,
