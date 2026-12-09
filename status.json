@@ -387,6 +387,55 @@
       }
     },
     {
+      "author": "Mikael0",
+      "builds": {
+        "1.0.0.3840": {
+          "features": {
+            "available": 2,
+            "total": 2
+          },
+          "ids": {
+            "found": 34,
+            "total": 34
+          },
+          "status": "ok"
+        },
+        "1.0.0.3850": {
+          "features": {
+            "available": 2,
+            "total": 2
+          },
+          "ids": {
+            "found": 34,
+            "total": 34
+          },
+          "status": "ok"
+        }
+      },
+      "coverage": {
+        "features": true,
+        "have": 2,
+        "level": "full",
+        "missing": 0,
+        "total": 2,
+        "use": "everything"
+      },
+      "group": "enrolled",
+      "key": "parley",
+      "lab": {
+        "verdict": "untested"
+      },
+      "name": "Parley - NPC Dialogue Framework",
+      "newest_code_upload": "",
+      "newest_main_file_upload": "",
+      "nexus": "",
+      "nexus_checked": "",
+      "nexus_updated": "",
+      "supported": {
+        "verdict": "unchecked"
+      }
+    },
+    {
       "author": "sreerajjay",
       "builds": {
         "1.0.0.3840": {
@@ -520,7 +569,7 @@
       "broken": 0,
       "none": 0,
       "nopatterns": 0,
-      "ok": 5,
+      "ok": 6,
       "outdated": 0,
       "partly": 0,
       "unchecked": 0
