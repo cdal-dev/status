@@ -18,7 +18,7 @@
       "game_version": "2.07.00",
       "game_version_from": "game files",
       "ids": {
-        "found": 4991,
+        "found": 5003,
         "gone": 204,
         "held": 1,
         "total": 5003
@@ -252,7 +252,7 @@
   "latest_game": {
     "cdal_update_pending": false,
     "patch_day": null,
-    "repairs_in_progress": true,
+    "repairs_in_progress": false,
     "version": "1.0.0.3999"
   },
   "mods": [
@@ -564,34 +564,34 @@
     }
   ],
   "patch": {
-    "background_under_review": 12,
+    "background_under_review": 0,
     "build": "1.0.0.3999",
     "date": "2026-12-10",
     "game_version": "2.07.00",
     "ids": {
-      "found": 4991,
+      "found": 5003,
       "gone": 204,
       "held": 1,
-      "lost": 35,
+      "lost": 23,
       "total": 5003
     },
     "lost_why": {
       "changed_meaning": 22,
       "held": 1,
       "not_found": 0,
-      "quarantined": 12,
+      "quarantined": 0,
       "removed": 0
     },
     "previous": "1.0.0.3850",
     "previous_game_version": "2.06.01",
-    "repairs_open": true,
+    "repairs_open": false,
     "rescue": {
       "fixable": 0,
       "needs_ids": 0,
       "other": 0
     },
     "tier0_under_review": 0,
-    "under_review": 12
+    "under_review": 0
   },
   "summary": {
     "enrolled": {
