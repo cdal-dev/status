@@ -52,7 +52,7 @@
       "game_version": "2.06.00",
       "game_version_from": "game files",
       "ids": {
-        "found": 4903,
+        "found": 4912,
         "gone": 183,
         "held": 0,
         "total": 5024
@@ -467,33 +467,33 @@
       "builds": {
         "1.0.0.3850": {
           "features": {
-            "available": 24,
-            "total": 24
+            "available": 30,
+            "total": 30
           },
           "ids": {
-            "found": 74,
-            "total": 74
+            "found": 133,
+            "total": 133
           },
           "status": "ok"
         },
         "1.0.0.3999": {
           "features": {
-            "available": 24,
-            "total": 24
+            "available": 30,
+            "total": 30
           },
           "ids": {
-            "found": 74,
-            "total": 74
+            "found": 133,
+            "total": 133
           },
           "status": "ok"
         }
       },
       "coverage": {
         "features": true,
-        "have": 24,
+        "have": 30,
         "level": "full",
         "missing": 0,
-        "total": 24,
+        "total": 30,
         "use": "everything"
       },
       "group": "enrolled",
@@ -507,10 +507,7 @@
       "nexus": "https://www.nexusmods.com/crimsondesert/mods/2356",
       "nexus_checked": "2026-11-21T20:50:49Z",
       "nexus_updated": "2026-11-21T19:34:16Z",
-      "site_pack": {
-        "signed": 99,
-        "sites": 99
-      },
+      "site_pack": null,
       "supported": {
         "verdict": "unchecked"
       }
@@ -524,8 +521,8 @@
             "total": 7
           },
           "ids": {
-            "found": 59,
-            "total": 59
+            "found": 80,
+            "total": 80
           },
           "status": "ok"
         },
@@ -535,8 +532,8 @@
             "total": 7
           },
           "ids": {
-            "found": 59,
-            "total": 59
+            "found": 80,
+            "total": 80
           },
           "status": "ok"
         }
@@ -560,10 +557,7 @@
       "nexus": "https://www.nexusmods.com/crimsondesert/mods/2852",
       "nexus_checked": "2026-11-21T08:50:45Z",
       "nexus_updated": "2026-11-21T08:19:35Z",
-      "site_pack": {
-        "signed": 23,
-        "sites": 23
-      },
+      "site_pack": null,
       "supported": {
         "verdict": "unchecked"
       }
