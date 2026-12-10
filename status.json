@@ -233,10 +233,10 @@
     }
   ],
   "latest_game": {
-    "cdal_update_pending": false,
-    "patch_day": null,
+    "cdal_update_pending": true,
+    "patch_day": "running",
     "repairs_in_progress": false,
-    "version": "1.0.0.3850"
+    "version": "1.0.0.3999"
   },
   "mods": [
     {
