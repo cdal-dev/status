@@ -18,10 +18,10 @@
       "game_version": "2.07.00",
       "game_version_from": "game files",
       "ids": {
-        "found": 4121,
-        "gone": 185,
+        "found": 4130,
+        "gone": 186,
         "held": 0,
-        "total": 4958
+        "total": 4957
       },
       "pe_timestamp": "0x6B196C20",
       "size_of_image": "0x13BA7000",
@@ -261,35 +261,33 @@
       "builds": {
         "1.0.0.3850": {
           "features": {
-            "available": 2,
-            "total": 2
+            "available": 11,
+            "total": 11
           },
           "ids": {
-            "found": 32,
-            "total": 32
+            "found": 50,
+            "total": 52
           },
           "status": "ok"
         },
         "1.0.0.3999": {
           "features": {
-            "available": 1,
-            "total": 2
+            "available": 10,
+            "total": 11
           },
           "ids": {
-            "found": 30,
-            "total": 32
+            "found": 49,
+            "total": 52
           },
-          "mod_update": true,
-          "replaced": 2,
-          "status": "broken"
+          "status": "partly"
         }
       },
       "coverage": {
         "features": true,
-        "have": 1,
+        "have": 10,
         "level": "some",
         "missing": 0,
-        "total": 2,
+        "total": 11,
         "use": "ids_pack"
       },
       "group": "enrolled",
@@ -571,22 +569,22 @@
     }
   ],
   "patch": {
-    "background_under_review": 770,
+    "background_under_review": 762,
     "build": "1.0.0.3999",
     "date": "2026-12-10",
     "game_version": "2.07.00",
     "ids": {
-      "found": 4121,
-      "gone": 185,
+      "found": 4130,
+      "gone": 186,
       "held": 0,
-      "lost": 841,
-      "total": 4958
+      "lost": 832,
+      "total": 4957
     },
     "lost_why": {
-      "changed_meaning": 4,
+      "changed_meaning": 5,
       "held": 0,
       "not_found": 0,
-      "quarantined": 837,
+      "quarantined": 827,
       "removed": 0
     },
     "previous": "1.0.0.3850",
@@ -597,17 +595,17 @@
       "needs_ids": 0,
       "other": 0
     },
-    "tier0_under_review": 67,
-    "under_review": 837
+    "tier0_under_review": 65,
+    "under_review": 827
   },
   "summary": {
     "enrolled": {
-      "broken": 2,
+      "broken": 1,
       "none": 0,
       "nopatterns": 0,
       "ok": 4,
       "outdated": 0,
-      "partly": 0,
+      "partly": 1,
       "unchecked": 0
     }
   }
