@@ -6,7 +6,7 @@
     },
     {
       "build": "1.0.0.3850",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     }
   ],
   "game_builds": [
@@ -18,10 +18,10 @@
       "game_version": "2.07.00",
       "game_version_from": "game files",
       "ids": {
-        "found": 4120,
+        "found": 4121,
         "gone": 185,
         "held": 0,
-        "total": 4957
+        "total": 4958
       },
       "pe_timestamp": "0x6B196C20",
       "size_of_image": "0x13BA7000",
@@ -35,10 +35,10 @@
       "game_version": "2.06.01",
       "game_version_from": "game files",
       "ids": {
-        "found": 4955,
+        "found": 4956,
         "gone": 183,
         "held": 0,
-        "total": 4959
+        "total": 4960
       },
       "pe_timestamp": "0x6B0D18E9",
       "size_of_image": "0x142F3000",
@@ -55,7 +55,7 @@
         "found": 4838,
         "gone": 183,
         "held": 0,
-        "total": 4959
+        "total": 4960
       },
       "pe_timestamp": "0x6B07E5E9",
       "size_of_image": "0x13D05000",
@@ -72,7 +72,7 @@
         "found": 4905,
         "gone": 56,
         "held": 0,
-        "total": 5086
+        "total": 5087
       },
       "pe_timestamp": "0x6AFDC0CF",
       "size_of_image": "0x13C7E000",
@@ -89,7 +89,7 @@
         "found": 4905,
         "gone": 55,
         "held": 0,
-        "total": 5087
+        "total": 5088
       },
       "pe_timestamp": "0x6AF5D198",
       "size_of_image": "0x144E9000",
@@ -106,7 +106,7 @@
         "found": 3856,
         "gone": 0,
         "held": 0,
-        "total": 5142
+        "total": 5143
       },
       "pe_timestamp": "0x6AED2E85",
       "size_of_image": "0x13CC4000",
@@ -123,7 +123,7 @@
         "found": 2003,
         "gone": 0,
         "held": 0,
-        "total": 5142
+        "total": 5143
       },
       "pe_timestamp": "0x6AEA07A6",
       "size_of_image": "0x13EB2000",
@@ -140,7 +140,7 @@
         "found": 2004,
         "gone": 0,
         "held": 0,
-        "total": 5142
+        "total": 5143
       },
       "pe_timestamp": "0x6AE6E3E8",
       "size_of_image": "0x14073000",
@@ -157,7 +157,7 @@
         "found": 1026,
         "gone": 0,
         "held": 0,
-        "total": 5142
+        "total": 5143
       },
       "pe_timestamp": "0x6AE5F627",
       "size_of_image": "0x13E7F000",
@@ -174,7 +174,7 @@
         "found": 1026,
         "gone": 0,
         "held": 0,
-        "total": 5142
+        "total": 5143
       },
       "pe_timestamp": "0x6AE58024",
       "size_of_image": "0x13EE0000",
@@ -191,7 +191,7 @@
         "found": 1025,
         "gone": 0,
         "held": 0,
-        "total": 5142
+        "total": 5143
       },
       "pe_timestamp": "0x6AE46DD0",
       "size_of_image": "0x14268000",
@@ -208,7 +208,7 @@
         "found": 1024,
         "gone": 0,
         "held": 0,
-        "total": 5142
+        "total": 5143
       },
       "pe_timestamp": "0x6AE387F2",
       "size_of_image": "0x145B9000",
@@ -225,7 +225,7 @@
         "found": 1023,
         "gone": 0,
         "held": 0,
-        "total": 5142
+        "total": 5143
       },
       "pe_timestamp": "0x6AE2C6A6",
       "size_of_image": "0x1435A000",
@@ -242,7 +242,7 @@
         "found": 1138,
         "gone": 0,
         "held": 0,
-        "total": 5142
+        "total": 5143
       },
       "pe_timestamp": "0x6AB28F00",
       "size_of_image": "0x173AB000",
@@ -318,31 +318,29 @@
           },
           "ids": {
             "found": 192,
-            "total": 192
+            "total": 193
           },
           "status": "ok"
         },
         "1.0.0.3999": {
           "features": {
-            "available": 3,
+            "available": 6,
             "total": 6
           },
           "ids": {
-            "found": 191,
-            "total": 192
+            "found": 192,
+            "total": 193
           },
-          "mod_update": true,
-          "replaced": 1,
-          "status": "broken"
+          "status": "ok"
         }
       },
       "coverage": {
         "features": true,
-        "have": 3,
-        "level": "some",
+        "have": 6,
+        "level": "full",
         "missing": 0,
         "total": 6,
-        "use": "ids_pack"
+        "use": "everything"
       },
       "group": "enrolled",
       "key": "havok-physics-ragdoll-blood",
@@ -578,11 +576,11 @@
     "date": "2026-12-10",
     "game_version": "2.07.00",
     "ids": {
-      "found": 4120,
+      "found": 4121,
       "gone": 185,
       "held": 0,
       "lost": 841,
-      "total": 4957
+      "total": 4958
     },
     "lost_why": {
       "changed_meaning": 4,
@@ -604,10 +602,10 @@
   },
   "summary": {
     "enrolled": {
-      "broken": 3,
+      "broken": 2,
       "none": 0,
       "nopatterns": 0,
-      "ok": 3,
+      "ok": 4,
       "outdated": 0,
       "partly": 0,
       "unchecked": 0
