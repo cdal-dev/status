@@ -316,8 +316,8 @@
             "total": 6
           },
           "ids": {
-            "found": 192,
-            "total": 193
+            "found": 194,
+            "total": 195
           },
           "status": "ok"
         },
@@ -327,8 +327,8 @@
             "total": 6
           },
           "ids": {
-            "found": 192,
-            "total": 193
+            "found": 194,
+            "total": 195
           },
           "status": "ok"
         }
@@ -423,25 +423,23 @@
         },
         "1.0.0.3999": {
           "features": {
-            "available": 1,
+            "available": 2,
             "total": 2
           },
           "ids": {
             "found": 33,
             "total": 34
           },
-          "mod_update": true,
-          "replaced": 1,
-          "status": "broken"
+          "status": "ok"
         }
       },
       "coverage": {
         "features": true,
-        "have": 1,
-        "level": "some",
+        "have": 2,
+        "level": "full",
         "missing": 0,
         "total": 2,
-        "use": "ids_pack"
+        "use": "everything"
       },
       "group": "enrolled",
       "key": "parley",
@@ -595,10 +593,10 @@
   },
   "summary": {
     "enrolled": {
-      "broken": 1,
+      "broken": 0,
       "none": 0,
       "nopatterns": 0,
-      "ok": 5,
+      "ok": 6,
       "outdated": 0,
       "partly": 0,
       "unchecked": 0
