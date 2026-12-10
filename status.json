@@ -18,10 +18,10 @@
       "game_version": "2.07.00",
       "game_version_from": "game files",
       "ids": {
-        "found": 4254,
-        "gone": 186,
+        "found": 4317,
+        "gone": 187,
         "held": 0,
-        "total": 4957
+        "total": 4956
       },
       "pe_timestamp": "0x6B196C20",
       "size_of_image": "0x13BA7000",
@@ -261,16 +261,17 @@
       "builds": {
         "1.0.0.3850": {
           "features": {
-            "available": 11,
+            "available": 10,
             "total": 11
           },
           "ids": {
             "found": 50,
             "total": 52
           },
-          "status": "ok"
+          "status": "broken"
         },
         "1.0.0.3999": {
+          "adapted": 2,
           "features": {
             "available": 10,
             "total": 11
@@ -574,17 +575,17 @@
     "date": "2026-12-10",
     "game_version": "2.07.00",
     "ids": {
-      "found": 4254,
-      "gone": 186,
+      "found": 4317,
+      "gone": 187,
       "held": 0,
-      "lost": 708,
-      "total": 4957
+      "lost": 645,
+      "total": 4956
     },
     "lost_why": {
-      "changed_meaning": 5,
+      "changed_meaning": 6,
       "held": 0,
       "not_found": 0,
-      "quarantined": 703,
+      "quarantined": 639,
       "removed": 0
     },
     "previous": "1.0.0.3850",
@@ -595,8 +596,8 @@
       "needs_ids": 0,
       "other": 0
     },
-    "tier0_under_review": 65,
-    "under_review": 703
+    "tier0_under_review": 1,
+    "under_review": 639
   },
   "summary": {
     "enrolled": {
