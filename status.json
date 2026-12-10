@@ -261,14 +261,14 @@
       "builds": {
         "1.0.0.3850": {
           "features": {
-            "available": 10,
+            "available": 11,
             "total": 11
           },
           "ids": {
             "found": 50,
             "total": 52
           },
-          "status": "broken"
+          "status": "ok"
         },
         "1.0.0.3999": {
           "adapted": 2,
