@@ -18,10 +18,10 @@
       "game_version": "2.07.00",
       "game_version_from": "game files",
       "ids": {
-        "found": 4317,
-        "gone": 187,
-        "held": 0,
-        "total": 4956
+        "found": 4470,
+        "gone": 197,
+        "held": 1,
+        "total": 4945
       },
       "pe_timestamp": "0x6B196C20",
       "size_of_image": "0x13BA7000",
@@ -570,22 +570,22 @@
     }
   ],
   "patch": {
-    "background_under_review": 638,
+    "background_under_review": 474,
     "build": "1.0.0.3999",
     "date": "2026-12-10",
     "game_version": "2.07.00",
     "ids": {
-      "found": 4317,
-      "gone": 187,
-      "held": 0,
-      "lost": 645,
-      "total": 4956
+      "found": 4470,
+      "gone": 197,
+      "held": 1,
+      "lost": 491,
+      "total": 4945
     },
     "lost_why": {
-      "changed_meaning": 6,
-      "held": 0,
+      "changed_meaning": 15,
+      "held": 1,
       "not_found": 0,
-      "quarantined": 639,
+      "quarantined": 475,
       "removed": 0
     },
     "previous": "1.0.0.3850",
@@ -597,7 +597,7 @@
       "other": 0
     },
     "tier0_under_review": 1,
-    "under_review": 639
+    "under_review": 475
   },
   "summary": {
     "enrolled": {
