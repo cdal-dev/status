@@ -18,7 +18,7 @@
       "game_version": "2.07.01",
       "game_version_from": "game files",
       "ids": {
-        "found": 5105,
+        "found": 5108,
         "gone": 197,
         "held": 1,
         "total": 5130
@@ -295,7 +295,7 @@
             "total": 11
           },
           "ids": {
-            "found": 48,
+            "found": 49,
             "total": 53
           },
           "status": "broken"
@@ -345,7 +345,7 @@
             "total": 6
           },
           "ids": {
-            "found": 192,
+            "found": 193,
             "total": 195
           },
           "status": "partly"
@@ -585,17 +585,17 @@
     "date": "2026-12-11",
     "game_version": "2.07.01",
     "ids": {
-      "found": 5105,
+      "found": 5108,
       "gone": 197,
       "held": 1,
-      "lost": 25,
+      "lost": 22,
       "total": 5130
     },
     "lost_why": {
       "changed_meaning": 0,
       "held": 0,
       "not_found": 0,
-      "quarantined": 25,
+      "quarantined": 22,
       "removed": 0
     },
     "previous": "1.0.0.3999",
@@ -606,8 +606,8 @@
       "needs_ids": 0,
       "other": 0
     },
-    "tier0_under_review": 5,
-    "under_review": 25
+    "tier0_under_review": 2,
+    "under_review": 22
   },
   "summary": {
     "enrolled": {
