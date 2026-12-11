@@ -18,7 +18,7 @@
       "game_version": "2.07.01",
       "game_version_from": "game files",
       "ids": {
-        "found": 5104,
+        "found": 5105,
         "gone": 197,
         "held": 1,
         "total": 5130
@@ -494,23 +494,23 @@
         },
         "1.0.0.4014": {
           "features": {
-            "available": 28,
+            "available": 30,
             "total": 30
           },
           "ids": {
-            "found": 199,
+            "found": 200,
             "total": 200
           },
-          "status": "partly"
+          "status": "ok"
         }
       },
       "coverage": {
         "features": true,
-        "have": 28,
-        "level": "some",
+        "have": 30,
+        "level": "full",
         "missing": 0,
         "total": 30,
-        "use": "ids_pack"
+        "use": "everything"
       },
       "group": "enrolled",
       "key": "player-status-modifier-updated",
@@ -585,17 +585,17 @@
     "date": "2026-12-11",
     "game_version": "2.07.01",
     "ids": {
-      "found": 5104,
+      "found": 5105,
       "gone": 197,
       "held": 1,
-      "lost": 26,
+      "lost": 25,
       "total": 5130
     },
     "lost_why": {
       "changed_meaning": 0,
       "held": 0,
       "not_found": 0,
-      "quarantined": 26,
+      "quarantined": 25,
       "removed": 0
     },
     "previous": "1.0.0.3999",
@@ -606,17 +606,17 @@
       "needs_ids": 0,
       "other": 0
     },
-    "tier0_under_review": 6,
-    "under_review": 26
+    "tier0_under_review": 5,
+    "under_review": 25
   },
   "summary": {
     "enrolled": {
       "broken": 1,
       "none": 0,
       "nopatterns": 0,
-      "ok": 3,
+      "ok": 4,
       "outdated": 0,
-      "partly": 2,
+      "partly": 1,
       "unchecked": 0
     }
   }
