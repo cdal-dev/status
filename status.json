@@ -487,8 +487,8 @@
             "total": 30
           },
           "ids": {
-            "found": 133,
-            "total": 133
+            "found": 200,
+            "total": 200
           },
           "status": "ok"
         },
@@ -498,8 +498,8 @@
             "total": 30
           },
           "ids": {
-            "found": 132,
-            "total": 133
+            "found": 199,
+            "total": 200
           },
           "status": "partly"
         }
@@ -537,8 +537,8 @@
             "total": 7
           },
           "ids": {
-            "found": 80,
-            "total": 80
+            "found": 119,
+            "total": 119
           },
           "status": "ok"
         },
@@ -548,8 +548,8 @@
             "total": 7
           },
           "ids": {
-            "found": 80,
-            "total": 80
+            "found": 119,
+            "total": 119
           },
           "status": "ok"
         }
