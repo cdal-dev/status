@@ -66,7 +66,7 @@
     },
     {
       "added": "2026-11-27",
-      "bsx_checked": false,
+      "bsx_checked": true,
       "build": "1.0.0.3840",
       "exe_sha256": "ea2d84d947521332b002359818960ffd97765f37b447503d8a1efad4040269c8",
       "exe_size": 327148952,
@@ -84,7 +84,7 @@
     },
     {
       "added": "2026-11-19",
-      "bsx_checked": false,
+      "bsx_checked": true,
       "build": "1.0.0.3732",
       "exe_sha256": "dfcf5c507d09aa0e09cf9766db866fd1e7cf513b9dd7fdc72a8f121ba2d9a9d5",
       "exe_size": 326610840,
@@ -102,7 +102,7 @@
     },
     {
       "added": "2026-11-13",
-      "bsx_checked": false,
+      "bsx_checked": true,
       "build": "1.0.0.3663",
       "exe_sha256": "",
       "exe_size": null,
