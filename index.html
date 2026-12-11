@@ -25,8 +25,8 @@
       </span>
     </a>
     <div class="top-actions">
-      <span class="pill-stat num">Game <b>2.07.00</b> (<code>1.0.0.3999</code>)</span>
-      <span class="pill-stat num">CDAL IDs <b>5,125 / 5,125</b></span>
+      <span class="pill-stat num">Game <b>2.07.01</b> (<code>1.0.0.4014</code>)</span>
+      <span class="pill-stat num">CDAL IDs <b>5,099 / 5,125</b></span>
       <span class="pill-stat num">Lua API <b>631</b> fn &middot; <b>50</b> ev</span>
       <button type="button" id="theme-toggle">Theme</button>
     </div>
@@ -38,18 +38,19 @@
 
   <main>
     
-  <div class="notice warn" id="pending-update"><div>CDAL update for game version <strong>1.0.0.4014</strong> completed checks and is awaiting merge.</div><span class="badge warn">Ready to Merge</span></div>
+  <div class="notice warn" id="repairs-in-progress"><div><div>Initial data for <strong>1.0.0.4014</strong> is live, repairs still in progress</div><div class="muted">5,099 of 5,125 IDs are ready (run Update CDAL.cmd to install them). 6 IDs that BSX and enrolled mods use are still being checked and are held back safely while priority repairs roll out. Mods that use those IDs keep the affected features off until the next data update.</div></div><span class="badge warn">Repairs in Progress</span></div>
+  <div class="notice" id="background-repairs"><div class="muted">20 more IDs are still being checked in the background. Mods keep a feature off while one of its IDs is not ready, until a later data update.</div></div>
   <section class="grid-4" aria-label="Ecosystem metrics">
     <div class="card">
       <div class="kpi-label">Latest Recorded Build</div>
-      <div class="kpi-val">2.07.00</div>
-      <div class="kpi-sub">Exe <code>1.0.0.3999</code> &middot; Added 2026-12-10</div>
+      <div class="kpi-val">2.07.01</div>
+      <div class="kpi-sub">Exe <code>1.0.0.4014</code> &middot; Added 2026-12-11</div>
     </div>
     <div class="card">
       <div class="kpi-label">CDAL Engine Database</div>
-      <div class="kpi-val">5,125 <span style="font-size:13px;color:var(--muted);font-weight:400">/ 5,125 IDs</span></div>
+      <div class="kpi-val">5,099 <span style="font-size:13px;color:var(--muted);font-weight:400">/ 5,125 IDs</span></div>
       <div class="kpi-sub">3,019 fn &middot; 1,604 hooks &middot; 278 offsets &middot; 308 data &middot; 114 vtables</div>
-      <div class="kpi-sub" id="ids-breakdown">197 replaced or removed &middot; 1 held for BSX on 2.07.00 (5,323 cataloged across all builds)</div>
+      <div class="kpi-sub" id="ids-breakdown">197 replaced or removed &middot; 1 held for BSX on 2.07.01 (5,323 cataloged across all builds)</div>
     </div>
     <div class="card">
       <div class="kpi-label">BSX Lua API (1-8)</div>
@@ -373,42 +374,42 @@ CombatEvents=1</pre>
         <div class="card">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px">
             <a href="https://www.nexusmods.com/crimsondesert/mods/3768" target="_blank" rel="noopener"><strong>Crimson FastLoad</strong></a>
-            <span class="badge ok" title="Works via CDAL contract adapter for 2 CDAL IDs; requires an updated cdal.dll.">Requirements met on 1.0.0.3999</span>
+            <span class="badge fail">broken on 1.0.0.4014</span>
           </div>
           <div class="kpi-sub">By Ratrider &middot; 11 features &middot; 53 CDAL IDs &middot; Opt-in enrolled</div>
         </div>
         <div class="card">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px">
             <a href="https://www.nexusmods.com/crimsondesert/mods/4799" target="_blank" rel="noopener"><strong>Havok Physics - Ragdoll - Destruction and Blood Control</strong></a>
-            <span class="badge ok">Requirements met on 1.0.0.3999</span>
+            <span class="badge warn">Some requirements off on 1.0.0.4014</span>
           </div>
           <div class="kpi-sub">By Ratrider &middot; 6 features &middot; 195 CDAL IDs &middot; Opt-in enrolled</div>
         </div>
         <div class="card">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px">
             <a href="https://www.nexusmods.com/crimsondesert/mods/4606" target="_blank" rel="noopener"><strong>KC - Start Menu Changer</strong></a>
-            <span class="badge ok">Requirements met on 1.0.0.3999</span>
+            <span class="badge ok">Requirements met on 1.0.0.4014</span>
           </div>
           <div class="kpi-sub">By Naesia &middot; 4 features &middot; 10 CDAL IDs &middot; Opt-in enrolled</div>
         </div>
         <div class="card">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px">
             <a href="https://www.nexusmods.com/crimsondesert/mods/4800" target="_blank" rel="noopener"><strong>Parley - NPC Dialogue Framework</strong></a>
-            <span class="badge ok">Requirements met on 1.0.0.3999</span>
+            <span class="badge ok">Requirements met on 1.0.0.4014</span>
           </div>
           <div class="kpi-sub">By Mikael0 &middot; 2 features &middot; 34 CDAL IDs &middot; Opt-in enrolled</div><div class="kpi-sub">Also uses 6 addresses from its own site pack. The status counts only CDAL IDs; the author checks the pack after a game update.</div>
         </div>
         <div class="card">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px">
             <a href="https://www.nexusmods.com/crimsondesert/mods/2356" target="_blank" rel="noopener"><strong>Player Status Modifier (Updated)</strong></a>
-            <span class="badge ok">Requirements met on 1.0.0.3999</span>
+            <span class="badge warn">Some requirements off on 1.0.0.4014</span>
           </div>
           <div class="kpi-sub">By sreerajjay &middot; 30 features &middot; 133 CDAL IDs &middot; Opt-in enrolled</div>
         </div>
         <div class="card">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px">
             <a href="https://www.nexusmods.com/crimsondesert/mods/2852" target="_blank" rel="noopener"><strong>Super Axiom Force (Updated)</strong></a>
-            <span class="badge ok">Requirements met on 1.0.0.3999</span>
+            <span class="badge ok">Requirements met on 1.0.0.4014</span>
           </div>
           <div class="kpi-sub">By sreerajjay &middot; 7 features &middot; 80 CDAL IDs &middot; Opt-in enrolled</div>
         </div></div>

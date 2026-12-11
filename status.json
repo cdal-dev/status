@@ -1,15 +1,32 @@
 {
   "builds": [
     {
-      "build": "1.0.0.3999",
+      "build": "1.0.0.4014",
       "date": "2026-12-11"
     },
     {
-      "build": "1.0.0.3850",
+      "build": "1.0.0.3999",
       "date": "2026-12-11"
     }
   ],
   "game_builds": [
+    {
+      "added": "2026-12-11",
+      "build": "1.0.0.4014",
+      "exe_sha256": "99663eedd467a04b4c79dc1bd250003c9be49e39043eba853052efdb0c4ada8b",
+      "exe_size": 318307736,
+      "game_version": "2.07.01",
+      "game_version_from": "game files",
+      "ids": {
+        "found": 5099,
+        "gone": 197,
+        "held": 1,
+        "total": 5125
+      },
+      "pe_timestamp": "0x6B1B65C1",
+      "size_of_image": "0x1349D000",
+      "steam_build_id": "27311695"
+    },
     {
       "added": "2026-12-10",
       "build": "1.0.0.3999",
@@ -250,26 +267,15 @@
     }
   ],
   "latest_game": {
-    "cdal_update_pending": true,
-    "patch_day": "finished",
-    "repairs_in_progress": false,
+    "cdal_update_pending": false,
+    "patch_day": null,
+    "repairs_in_progress": true,
     "version": "1.0.0.4014"
   },
   "mods": [
     {
       "author": "Ratrider",
       "builds": {
-        "1.0.0.3850": {
-          "features": {
-            "available": 11,
-            "total": 11
-          },
-          "ids": {
-            "found": 50,
-            "total": 53
-          },
-          "status": "ok"
-        },
         "1.0.0.3999": {
           "adapted": 2,
           "features": {
@@ -281,15 +287,27 @@
             "total": 53
           },
           "status": "ok"
+        },
+        "1.0.0.4014": {
+          "adapted": 1,
+          "features": {
+            "available": 10,
+            "total": 11
+          },
+          "ids": {
+            "found": 48,
+            "total": 53
+          },
+          "status": "broken"
         }
       },
       "coverage": {
         "features": true,
-        "have": 11,
-        "level": "full",
+        "have": 10,
+        "level": "some",
         "missing": 0,
         "total": 11,
-        "use": "everything"
+        "use": "ids_pack"
       },
       "group": "enrolled",
       "key": "crimson-fastload",
@@ -310,17 +328,6 @@
     {
       "author": "Ratrider",
       "builds": {
-        "1.0.0.3850": {
-          "features": {
-            "available": 6,
-            "total": 6
-          },
-          "ids": {
-            "found": 194,
-            "total": 195
-          },
-          "status": "ok"
-        },
         "1.0.0.3999": {
           "features": {
             "available": 6,
@@ -331,15 +338,26 @@
             "total": 195
           },
           "status": "ok"
+        },
+        "1.0.0.4014": {
+          "features": {
+            "available": 5,
+            "total": 6
+          },
+          "ids": {
+            "found": 192,
+            "total": 195
+          },
+          "status": "partly"
         }
       },
       "coverage": {
         "features": true,
-        "have": 6,
-        "level": "full",
+        "have": 5,
+        "level": "some",
         "missing": 0,
         "total": 6,
-        "use": "everything"
+        "use": "ids_pack"
       },
       "group": "enrolled",
       "key": "havok-physics-ragdoll-blood",
@@ -360,7 +378,7 @@
     {
       "author": "Naesia",
       "builds": {
-        "1.0.0.3850": {
+        "1.0.0.3999": {
           "features": {
             "available": 4,
             "total": 4
@@ -371,7 +389,7 @@
           },
           "status": "ok"
         },
-        "1.0.0.3999": {
+        "1.0.0.4014": {
           "features": {
             "available": 4,
             "total": 4
@@ -410,18 +428,18 @@
     {
       "author": "Mikael0",
       "builds": {
-        "1.0.0.3850": {
+        "1.0.0.3999": {
           "features": {
             "available": 2,
             "total": 2
           },
           "ids": {
-            "found": 34,
+            "found": 33,
             "total": 34
           },
           "status": "ok"
         },
-        "1.0.0.3999": {
+        "1.0.0.4014": {
           "features": {
             "available": 2,
             "total": 2
@@ -463,17 +481,6 @@
     {
       "author": "sreerajjay",
       "builds": {
-        "1.0.0.3850": {
-          "features": {
-            "available": 30,
-            "total": 30
-          },
-          "ids": {
-            "found": 133,
-            "total": 133
-          },
-          "status": "ok"
-        },
         "1.0.0.3999": {
           "features": {
             "available": 30,
@@ -484,15 +491,26 @@
             "total": 133
           },
           "status": "ok"
+        },
+        "1.0.0.4014": {
+          "features": {
+            "available": 28,
+            "total": 30
+          },
+          "ids": {
+            "found": 132,
+            "total": 133
+          },
+          "status": "partly"
         }
       },
       "coverage": {
         "features": true,
-        "have": 30,
-        "level": "full",
+        "have": 28,
+        "level": "some",
         "missing": 0,
         "total": 30,
-        "use": "everything"
+        "use": "ids_pack"
       },
       "group": "enrolled",
       "key": "player-status-modifier-updated",
@@ -513,7 +531,7 @@
     {
       "author": "sreerajjay",
       "builds": {
-        "1.0.0.3850": {
+        "1.0.0.3999": {
           "features": {
             "available": 7,
             "total": 7
@@ -524,7 +542,7 @@
           },
           "status": "ok"
         },
-        "1.0.0.3999": {
+        "1.0.0.4014": {
           "features": {
             "available": 7,
             "total": 7
@@ -562,43 +580,43 @@
     }
   ],
   "patch": {
-    "background_under_review": 0,
-    "build": "1.0.0.3999",
+    "background_under_review": 20,
+    "build": "1.0.0.4014",
     "date": "2026-12-11",
-    "game_version": "2.07.00",
+    "game_version": "2.07.01",
     "ids": {
-      "found": 5125,
+      "found": 5099,
       "gone": 197,
       "held": 1,
-      "lost": 19,
+      "lost": 26,
       "total": 5125
     },
     "lost_why": {
-      "changed_meaning": 18,
-      "held": 1,
+      "changed_meaning": 0,
+      "held": 0,
       "not_found": 0,
-      "quarantined": 0,
+      "quarantined": 26,
       "removed": 0
     },
-    "previous": "1.0.0.3850",
-    "previous_game_version": "2.06.01",
-    "repairs_open": false,
+    "previous": "1.0.0.3999",
+    "previous_game_version": "2.07.00",
+    "repairs_open": true,
     "rescue": {
       "fixable": 0,
       "needs_ids": 0,
       "other": 0
     },
-    "tier0_under_review": 0,
-    "under_review": 0
+    "tier0_under_review": 6,
+    "under_review": 26
   },
   "summary": {
     "enrolled": {
-      "broken": 0,
+      "broken": 1,
       "none": 0,
       "nopatterns": 0,
-      "ok": 6,
+      "ok": 3,
       "outdated": 0,
-      "partly": 0,
+      "partly": 2,
       "unchecked": 0
     }
   }
