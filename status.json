@@ -251,7 +251,7 @@
   ],
   "latest_game": {
     "cdal_update_pending": true,
-    "patch_day": "running",
+    "patch_day": "failed",
     "repairs_in_progress": false,
     "version": "1.0.0.4014"
   },
