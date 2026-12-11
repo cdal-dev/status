@@ -18,7 +18,7 @@
       "game_version": "2.07.01",
       "game_version_from": "game files",
       "ids": {
-        "found": 5108,
+        "found": 5130,
         "gone": 197,
         "held": 1,
         "total": 5130
@@ -269,7 +269,7 @@
   "latest_game": {
     "cdal_update_pending": false,
     "patch_day": null,
-    "repairs_in_progress": true,
+    "repairs_in_progress": false,
     "version": "1.0.0.4014"
   },
   "mods": [
@@ -289,25 +289,25 @@
           "status": "ok"
         },
         "1.0.0.4014": {
-          "adapted": 1,
+          "adapted": 2,
           "features": {
-            "available": 10,
+            "available": 11,
             "total": 11
           },
           "ids": {
-            "found": 49,
+            "found": 50,
             "total": 53
           },
-          "status": "broken"
+          "status": "ok"
         }
       },
       "coverage": {
         "features": true,
-        "have": 10,
-        "level": "some",
+        "have": 11,
+        "level": "full",
         "missing": 0,
         "total": 11,
-        "use": "ids_pack"
+        "use": "everything"
       },
       "group": "enrolled",
       "key": "crimson-fastload",
@@ -341,23 +341,23 @@
         },
         "1.0.0.4014": {
           "features": {
-            "available": 5,
+            "available": 6,
             "total": 6
           },
           "ids": {
-            "found": 193,
+            "found": 194,
             "total": 195
           },
-          "status": "partly"
+          "status": "ok"
         }
       },
       "coverage": {
         "features": true,
-        "have": 5,
-        "level": "some",
+        "have": 6,
+        "level": "full",
         "missing": 0,
         "total": 6,
-        "use": "ids_pack"
+        "use": "everything"
       },
       "group": "enrolled",
       "key": "havok-physics-ragdoll-blood",
@@ -580,43 +580,43 @@
     }
   ],
   "patch": {
-    "background_under_review": 20,
+    "background_under_review": 0,
     "build": "1.0.0.4014",
     "date": "2026-12-11",
     "game_version": "2.07.01",
     "ids": {
-      "found": 5108,
+      "found": 5130,
       "gone": 197,
       "held": 1,
-      "lost": 22,
+      "lost": 0,
       "total": 5130
     },
     "lost_why": {
       "changed_meaning": 0,
       "held": 0,
       "not_found": 0,
-      "quarantined": 22,
+      "quarantined": 0,
       "removed": 0
     },
     "previous": "1.0.0.3999",
     "previous_game_version": "2.07.00",
-    "repairs_open": true,
+    "repairs_open": false,
     "rescue": {
       "fixable": 0,
       "needs_ids": 0,
       "other": 0
     },
-    "tier0_under_review": 2,
-    "under_review": 22
+    "tier0_under_review": 0,
+    "under_review": 0
   },
   "summary": {
     "enrolled": {
-      "broken": 1,
+      "broken": 0,
       "none": 0,
       "nopatterns": 0,
-      "ok": 4,
+      "ok": 6,
       "outdated": 0,
-      "partly": 1,
+      "partly": 0,
       "unchecked": 0
     }
   }
