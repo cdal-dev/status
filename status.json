@@ -2,11 +2,11 @@
   "builds": [
     {
       "build": "1.0.0.3999",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
       "build": "1.0.0.3850",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     }
   ],
   "game_builds": [
@@ -18,10 +18,10 @@
       "game_version": "2.07.00",
       "game_version_from": "game files",
       "ids": {
-        "found": 5045,
-        "gone": 199,
+        "found": 5052,
+        "gone": 197,
         "held": 1,
-        "total": 5045
+        "total": 5052
       },
       "pe_timestamp": "0x6B196C20",
       "size_of_image": "0x13BA7000",
@@ -35,10 +35,10 @@
       "game_version": "2.06.01",
       "game_version_from": "game files",
       "ids": {
-        "found": 5052,
+        "found": 5054,
         "gone": 183,
         "held": 0,
-        "total": 5062
+        "total": 5067
       },
       "pe_timestamp": "0x6B0D18E9",
       "size_of_image": "0x142F3000",
@@ -52,10 +52,10 @@
       "game_version": "2.06.00",
       "game_version_from": "game files",
       "ids": {
-        "found": 4945,
+        "found": 4947,
         "gone": 183,
         "held": 0,
-        "total": 5062
+        "total": 5067
       },
       "pe_timestamp": "0x6B07E5E9",
       "size_of_image": "0x13D05000",
@@ -72,7 +72,7 @@
         "found": 4907,
         "gone": 56,
         "held": 0,
-        "total": 5189
+        "total": 5194
       },
       "pe_timestamp": "0x6AFDC0CF",
       "size_of_image": "0x13C7E000",
@@ -89,7 +89,7 @@
         "found": 4907,
         "gone": 55,
         "held": 0,
-        "total": 5190
+        "total": 5195
       },
       "pe_timestamp": "0x6AF5D198",
       "size_of_image": "0x144E9000",
@@ -106,7 +106,7 @@
         "found": 3856,
         "gone": 0,
         "held": 0,
-        "total": 5245
+        "total": 5250
       },
       "pe_timestamp": "0x6AED2E85",
       "size_of_image": "0x13CC4000",
@@ -123,7 +123,7 @@
         "found": 2003,
         "gone": 0,
         "held": 0,
-        "total": 5245
+        "total": 5250
       },
       "pe_timestamp": "0x6AEA07A6",
       "size_of_image": "0x13EB2000",
@@ -140,7 +140,7 @@
         "found": 2004,
         "gone": 0,
         "held": 0,
-        "total": 5245
+        "total": 5250
       },
       "pe_timestamp": "0x6AE6E3E8",
       "size_of_image": "0x14073000",
@@ -157,7 +157,7 @@
         "found": 1026,
         "gone": 0,
         "held": 0,
-        "total": 5245
+        "total": 5250
       },
       "pe_timestamp": "0x6AE5F627",
       "size_of_image": "0x13E7F000",
@@ -174,7 +174,7 @@
         "found": 1026,
         "gone": 0,
         "held": 0,
-        "total": 5245
+        "total": 5250
       },
       "pe_timestamp": "0x6AE58024",
       "size_of_image": "0x13EE0000",
@@ -191,7 +191,7 @@
         "found": 1025,
         "gone": 0,
         "held": 0,
-        "total": 5245
+        "total": 5250
       },
       "pe_timestamp": "0x6AE46DD0",
       "size_of_image": "0x14268000",
@@ -208,7 +208,7 @@
         "found": 1024,
         "gone": 0,
         "held": 0,
-        "total": 5245
+        "total": 5250
       },
       "pe_timestamp": "0x6AE387F2",
       "size_of_image": "0x145B9000",
@@ -225,7 +225,7 @@
         "found": 1023,
         "gone": 0,
         "held": 0,
-        "total": 5245
+        "total": 5250
       },
       "pe_timestamp": "0x6AE2C6A6",
       "size_of_image": "0x1435A000",
@@ -242,7 +242,7 @@
         "found": 1138,
         "gone": 0,
         "held": 0,
-        "total": 5245
+        "total": 5250
       },
       "pe_timestamp": "0x6AB28F00",
       "size_of_image": "0x173AB000",
@@ -564,17 +564,17 @@
   "patch": {
     "background_under_review": 0,
     "build": "1.0.0.3999",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "game_version": "2.07.00",
     "ids": {
-      "found": 5045,
-      "gone": 199,
+      "found": 5052,
+      "gone": 197,
       "held": 1,
-      "lost": 21,
-      "total": 5045
+      "lost": 19,
+      "total": 5052
     },
     "lost_why": {
-      "changed_meaning": 20,
+      "changed_meaning": 18,
       "held": 1,
       "not_found": 0,
       "quarantined": 0,
