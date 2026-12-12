@@ -2,11 +2,11 @@
   "builds": [
     {
       "build": "1.0.0.4014",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
       "build": "1.0.0.3999",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     }
   ],
   "game_builds": [
@@ -55,7 +55,7 @@
       "game_version": "2.06.01",
       "game_version_from": "game files",
       "ids": {
-        "found": 5132,
+        "found": 5130,
         "gone": 183,
         "held": 0,
         "total": 5176
@@ -73,7 +73,7 @@
       "game_version": "2.06.00",
       "game_version_from": "game files",
       "ids": {
-        "found": 5025,
+        "found": 5023,
         "gone": 183,
         "held": 0,
         "total": 5176
@@ -597,7 +597,7 @@
   "patch": {
     "background_under_review": 0,
     "build": "1.0.0.4014",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "game_version": "2.07.01",
     "ids": {
       "found": 5161,
