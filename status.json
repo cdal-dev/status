@@ -420,6 +420,56 @@
         "1.0.0.3999": {
           "features": {
             "available": 4,
+            "total": 13
+          },
+          "ids": {
+            "found": 78,
+            "total": 109
+          },
+          "status": "broken"
+        },
+        "1.0.0.4014": {
+          "features": {
+            "available": 13,
+            "total": 13
+          },
+          "ids": {
+            "found": 109,
+            "total": 109
+          },
+          "status": "ok"
+        }
+      },
+      "coverage": {
+        "features": true,
+        "have": 13,
+        "level": "full",
+        "missing": 0,
+        "total": 13,
+        "use": "everything"
+      },
+      "group": "enrolled",
+      "key": "kc-live-character-editor",
+      "lab": {
+        "verdict": "untested"
+      },
+      "name": "KC - Live Character Editor (Chromatic Edition)",
+      "newest_code_upload": "2026-11-21T11:58:32Z",
+      "newest_main_file_upload": "2026-11-21T11:55:59Z",
+      "nexus": "https://www.nexusmods.com/crimsondesert/mods/3972",
+      "nexus_checked": "2026-11-21T20:50:56Z",
+      "nexus_updated": "2026-11-21T11:58:32Z",
+      "site_pack": null,
+      "supported": {
+        "verdict": "unchecked"
+      }
+    },
+    {
+      "author": "Naesia",
+      "builds": {
+        "1.0.0.3999": {
+          "features": {
+            "available": 4,
             "total": 4
           },
           "ids": {
@@ -653,7 +703,7 @@
       "broken": 0,
       "none": 0,
       "nopatterns": 0,
-      "ok": 6,
+      "ok": 7,
       "outdated": 0,
       "partly": 0,
       "unchecked": 0
