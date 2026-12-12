@@ -419,6 +419,56 @@
       "builds": {
         "1.0.0.3999": {
           "features": {
+            "available": 10,
+            "total": 10
+          },
+          "ids": {
+            "found": 65,
+            "total": 65
+          },
+          "status": "ok"
+        },
+        "1.0.0.4014": {
+          "features": {
+            "available": 10,
+            "total": 10
+          },
+          "ids": {
+            "found": 65,
+            "total": 65
+          },
+          "status": "ok"
+        }
+      },
+      "coverage": {
+        "features": true,
+        "have": 10,
+        "level": "full",
+        "missing": 0,
+        "total": 10,
+        "use": "everything"
+      },
+      "group": "enrolled",
+      "key": "custom-mounts-framework",
+      "lab": {
+        "verdict": "untested"
+      },
+      "name": "Custom Mounts Framework",
+      "newest_code_upload": "",
+      "newest_main_file_upload": "",
+      "nexus": "https://www.nexusmods.com/crimsondesert/mods/4880",
+      "nexus_checked": "",
+      "nexus_updated": "",
+      "site_pack": null,
+      "supported": {
+        "verdict": "unchecked"
+      }
+    },
+    {
+      "author": "Ratrider",
+      "builds": {
+        "1.0.0.3999": {
+          "features": {
             "available": 6,
             "total": 6
           },
@@ -753,7 +803,7 @@
       "broken": 0,
       "none": 0,
       "nopatterns": 0,
-      "ok": 8,
+      "ok": 9,
       "outdated": 0,
       "partly": 0,
       "unchecked": 0
