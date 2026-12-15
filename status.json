@@ -615,6 +615,56 @@
       }
     },
     {
+      "author": "IKilroyZA",
+      "builds": {
+        "1.0.0.3999": {
+          "features": {
+            "available": 1,
+            "total": 1
+          },
+          "ids": {
+            "found": 3,
+            "total": 3
+          },
+          "status": "ok"
+        },
+        "1.0.0.4014": {
+          "features": {
+            "available": 1,
+            "total": 1
+          },
+          "ids": {
+            "found": 3,
+            "total": 3
+          },
+          "status": "ok"
+        }
+      },
+      "coverage": {
+        "features": true,
+        "have": 1,
+        "level": "full",
+        "missing": 0,
+        "total": 1,
+        "use": "everything"
+      },
+      "group": "enrolled",
+      "key": "kilroy-s-dynamic-wind",
+      "lab": {
+        "verdict": "untested"
+      },
+      "name": "Kilroy's Dynamic Wind",
+      "newest_code_upload": "",
+      "newest_main_file_upload": "",
+      "nexus": "https://www.nexusmods.com/crimsondesert/mods/4865",
+      "nexus_checked": "",
+      "nexus_updated": "",
+      "site_pack": null,
+      "supported": {
+        "verdict": "unchecked"
+      }
+    },
+    {
       "author": "Naesia",
       "builds": {
         "1.0.0.3999": {
@@ -853,7 +903,7 @@
       "broken": 0,
       "none": 0,
       "nopatterns": 0,
-      "ok": 10,
+      "ok": 11,
       "outdated": 0,
       "partly": 0,
       "unchecked": 0
