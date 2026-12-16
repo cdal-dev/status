@@ -1,4 +1,4 @@
-window.CDAL_REQUESTS_CONFIG={"apiUrl":"https://cdal-feature-requests.cdmw-workbench.workers.dev","author":"Ratrider","mods":[{"key":"crimson-fastload","name":"Crimson FastLoad","nexus":"https://www.nexusmods.com/crimsondesert/mods/3768"},{"key":"crimson-frame","name":"Crimson Frame","nexus":"https://www.nexusmods.com/crimsondesert/mods/4879"},{"key":"custom-mounts-framework","name":"Custom Mounts Framework","nexus":"https://www.nexusmods.com/crimsondesert/mods/4880"},{"key":"havok-physics-ragdoll-blood","name":"Havok Physics - Ragdoll - Destruction and Blood Control","nexus":"https://www.nexusmods.com/crimsondesert/mods/4799"}],"turnstileSitekey":"0x4AAAAAAGszJqzMydnNy2IX"};
+window.CDAL_REQUESTS_CONFIG={"apiUrl":"https://cdal-feature-requests.cdmw-workbench.workers.dev","author":"Ratrider","mods":[{"key":"cdal","kind":"platform","name":"CDAL","nexus":"","url":"https://github.com/cdal-dev/CDAL","url_label":"GitHub"},{"key":"bsx","kind":"platform","name":"BSX","nexus":"","url":"https://github.com/cdal-dev/CDAL/tree/main/bsx","url_label":"GitHub"},{"key":"crimson-fastload","kind":"mod","name":"Crimson FastLoad","nexus":"https://www.nexusmods.com/crimsondesert/mods/3768","url":"","url_label":""},{"key":"crimson-frame","kind":"mod","name":"Crimson Frame","nexus":"https://www.nexusmods.com/crimsondesert/mods/4879","url":"","url_label":""},{"key":"custom-mounts-framework","kind":"mod","name":"Custom Mounts Framework","nexus":"https://www.nexusmods.com/crimsondesert/mods/4880","url":"","url_label":""},{"key":"havok-physics-ragdoll-blood","kind":"mod","name":"Havok Physics - Ragdoll - Destruction and Blood Control","nexus":"https://www.nexusmods.com/crimsondesert/mods/4799","url":"","url_label":""}],"turnstileSitekey":"0x4AAAAAAGszJqzMydnNy2IX"};
 (function () {
   "use strict";
 
@@ -222,8 +222,10 @@ window.CDAL_REQUESTS_CONFIG={"apiUrl":"https://cdal-feature-requests.cdmw-workbe
     var mod = modInfo(r.mod_key);
     var voted = !!state.votedIds[r.id];
     var shipped = r.status === "shipped";
-    var nexusHtml = mod.nexus
-      ? '<a class="fr-nexus-link" href="' + esc(mod.nexus) + '" target="_blank" rel="noopener">Nexus page</a>'
+    var linkUrl = mod.nexus || mod.url || "";
+    var linkLabel = mod.nexus ? "Nexus page" : (mod.url_label || "Project page");
+    var nexusHtml = linkUrl
+      ? '<a class="fr-nexus-link" href="' + esc(linkUrl) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a>'
       : "";
     var noteHtml = r.maintainer_note
       ? '<div class="fr-note-box"><strong>' + esc(CFG.author) + ' note:</strong> ' + esc(r.maintainer_note) + '</div>'
@@ -381,7 +383,7 @@ window.CDAL_REQUESTS_CONFIG={"apiUrl":"https://cdal-feature-requests.cdmw-workbe
     });
 
     var chips = [
-      '<button type="button" class="kind-chip" data-mod-chip="all" aria-pressed="' + (state.modFilter === "all" ? "true" : "false") + '">All ' + esc(CFG.author) + ' Mods <b>(' + state.requests.length + ')</b></button>'
+      '<button type="button" class="kind-chip" data-mod-chip="all" aria-pressed="' + (state.modFilter === "all" ? "true" : "false") + '">All <b>(' + state.requests.length + ')</b></button>'
     ];
     MODS.forEach(function (m) {
       chips.push(
@@ -409,6 +411,12 @@ window.CDAL_REQUESTS_CONFIG={"apiUrl":"https://cdal-feature-requests.cdmw-workbe
     }
 
     var footerAdminLabel = state.adminMode ? "Hide Maintainer Panel" : "Maintainer";
+    var platformNames = MODS.filter(function (m) { return m.kind === "platform"; }).map(function (m) { return m.name; });
+    var enrolledCount = MODS.length - platformNames.length;
+    var modWord = enrolledCount === 1 ? "mod" : "mods";
+    var trackingLabel = platformNames.length
+      ? ("Tracking " + esc(platformNames.join(" / ")) + " &amp; " + enrolledCount + " enrolled " + modWord + " by " + esc(CFG.author))
+      : ("Tracking " + enrolledCount + " enrolled " + modWord + " by " + esc(CFG.author));
 
     appEl.innerHTML =
       bannerHtml +
@@ -419,7 +427,7 @@ window.CDAL_REQUESTS_CONFIG={"apiUrl":"https://cdal-feature-requests.cdmw-workbe
       renderAdminSection() +
       '<div class="fr-chips">' + chips.join("") + '</div>' +
       '<div class="toolbar">' +
-        '<input type="search" id="fr-search" class="grow" value="' + esc(state.search) + '" placeholder="Filter requests by title, description, or mod..." aria-label="Filter feature requests">' +
+        '<input type="search" id="fr-search" class="grow" value="' + esc(state.search) + '" placeholder="Filter requests by title, description, or project..." aria-label="Filter feature requests">' +
         '<select id="fr-status-filter" aria-label="Filter by status">' +
           '<option value="all"' + (state.statusFilter === "all" ? " selected" : "") + '>All Public Statuses</option>' +
           '<option value="accepted"' + (state.statusFilter === "accepted" ? " selected" : "") + '>Open for Voting</option>' +
@@ -433,7 +441,7 @@ window.CDAL_REQUESTS_CONFIG={"apiUrl":"https://cdal-feature-requests.cdmw-workbe
       '</div>' +
       boardHtml +
       '<div class="fr-foot-bar">' +
-        '<span>Tracking ' + MODS.length + ' enrolled mods by ' + esc(CFG.author) + ' &middot; Powered by Cloudflare Workers &amp; D1</span>' +
+        '<span>' + trackingLabel + ' &middot; Powered by Cloudflare Workers &amp; D1</span>' +
         '<button type="button" id="fr-admin-toggle">' + footerAdminLabel + '</button>' +
       '</div>';
   }
@@ -497,9 +505,21 @@ window.CDAL_REQUESTS_CONFIG={"apiUrl":"https://cdal-feature-requests.cdmw-workbe
 
   function openModal() {
     if (!modalEl || !MODS.length) return;
-    modSelEl.innerHTML = MODS.map(function (m) {
-      return '<option value="' + esc(m.key) + '">' + esc(m.name) + '</option>';
-    }).join("");
+    var platItems = MODS.filter(function (m) { return m.kind === "platform"; });
+    var modItems = MODS.filter(function (m) { return m.kind !== "platform"; });
+    if (platItems.length && modItems.length) {
+      modSelEl.innerHTML =
+        '<optgroup label="Platform">' +
+          platItems.map(function (m) { return '<option value="' + esc(m.key) + '">' + esc(m.name) + '</option>'; }).join("") +
+        '</optgroup>' +
+        '<optgroup label="' + esc(CFG.author) + "'s Mods" + '">' +
+          modItems.map(function (m) { return '<option value="' + esc(m.key) + '">' + esc(m.name) + '</option>'; }).join("") +
+        '</optgroup>';
+    } else {
+      modSelEl.innerHTML = MODS.map(function (m) {
+        return '<option value="' + esc(m.key) + '">' + esc(m.name) + '</option>';
+      }).join("");
+    }
     if (state.modFilter !== "all" && MOD_MAP[state.modFilter]) {
       modSelEl.value = state.modFilter;
     }
