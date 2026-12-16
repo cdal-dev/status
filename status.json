@@ -866,6 +866,156 @@
       "supported": {
         "verdict": "unchecked"
       }
+    },
+    {
+      "author": "sreerajjay",
+      "builds": {
+        "1.0.0.3999": {
+          "features": {
+            "available": 1,
+            "total": 2
+          },
+          "ids": {
+            "found": 40,
+            "total": 64
+          },
+          "status": "broken"
+        },
+        "1.0.0.4014": {
+          "features": {
+            "available": 2,
+            "total": 2
+          },
+          "ids": {
+            "found": 64,
+            "total": 64
+          },
+          "status": "ok"
+        }
+      },
+      "coverage": {
+        "features": true,
+        "have": 2,
+        "level": "full",
+        "missing": 0,
+        "total": 2,
+        "use": "everything"
+      },
+      "group": "enrolled",
+      "key": "super-jump-double-jump-cdal",
+      "lab": {
+        "verdict": "untested"
+      },
+      "name": "Super Jump (Updated) - Double Jump",
+      "newest_code_upload": "2026-11-21T18:45:08Z",
+      "newest_main_file_upload": "2026-11-21T18:45:08Z",
+      "nexus": "https://www.nexusmods.com/crimsondesert/mods/3041",
+      "nexus_checked": "2026-11-21T20:51:06Z",
+      "nexus_updated": "2026-11-21T18:45:08Z",
+      "site_pack": null,
+      "supported": {
+        "verdict": "unchecked"
+      }
+    },
+    {
+      "author": "sreerajjay",
+      "builds": {
+        "1.0.0.3999": {
+          "features": {
+            "available": 1,
+            "total": 2
+          },
+          "ids": {
+            "found": 40,
+            "total": 64
+          },
+          "status": "broken"
+        },
+        "1.0.0.4014": {
+          "features": {
+            "available": 2,
+            "total": 2
+          },
+          "ids": {
+            "found": 64,
+            "total": 64
+          },
+          "status": "ok"
+        }
+      },
+      "coverage": {
+        "features": true,
+        "have": 2,
+        "level": "full",
+        "missing": 0,
+        "total": 2,
+        "use": "everything"
+      },
+      "group": "enrolled",
+      "key": "super-jump-keypress-cdal",
+      "lab": {
+        "verdict": "untested"
+      },
+      "name": "Super Jump (Updated) - Keypress",
+      "newest_code_upload": "2026-11-21T18:45:08Z",
+      "newest_main_file_upload": "2026-11-21T18:45:08Z",
+      "nexus": "https://www.nexusmods.com/crimsondesert/mods/3041",
+      "nexus_checked": "2026-11-21T20:51:06Z",
+      "nexus_updated": "2026-11-21T18:45:08Z",
+      "site_pack": null,
+      "supported": {
+        "verdict": "unchecked"
+      }
+    },
+    {
+      "author": "sreerajjay",
+      "builds": {
+        "1.0.0.3999": {
+          "features": {
+            "available": 0,
+            "total": 2
+          },
+          "ids": {
+            "found": 44,
+            "total": 75
+          },
+          "status": "broken"
+        },
+        "1.0.0.4014": {
+          "features": {
+            "available": 2,
+            "total": 2
+          },
+          "ids": {
+            "found": 75,
+            "total": 75
+          },
+          "status": "ok"
+        }
+      },
+      "coverage": {
+        "features": true,
+        "have": 2,
+        "level": "full",
+        "missing": 0,
+        "total": 2,
+        "use": "everything"
+      },
+      "group": "enrolled",
+      "key": "super-jump-third-palm-cdal",
+      "lab": {
+        "verdict": "untested"
+      },
+      "name": "Super Jump (Updated) - Third Palm",
+      "newest_code_upload": "2026-11-21T18:45:08Z",
+      "newest_main_file_upload": "2026-11-21T18:45:08Z",
+      "nexus": "https://www.nexusmods.com/crimsondesert/mods/3041",
+      "nexus_checked": "2026-11-21T20:51:06Z",
+      "nexus_updated": "2026-11-21T18:45:08Z",
+      "site_pack": null,
+      "supported": {
+        "verdict": "unchecked"
+      }
     }
   ],
   "patch": {
@@ -903,7 +1053,7 @@
       "broken": 0,
       "none": 0,
       "nopatterns": 0,
-      "ok": 11,
+      "ok": 14,
       "outdated": 0,
       "partly": 0,
       "unchecked": 0
