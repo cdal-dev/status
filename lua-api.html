@@ -26,8 +26,8 @@
     </a>
     <div class="top-actions">
       <span class="pill-stat num">Game <b>2.07.01</b> (<code>1.0.0.4014</code>)</span>
-      <span class="pill-stat num">CDAL IDs <b>5,203 / 5,203</b></span>
-      <span class="pill-stat num">Lua API <b>647</b> fn &middot; <b>50</b> ev</span>
+      <span class="pill-stat num">CDAL IDs <b>5,207 / 5,207</b></span>
+      <span class="pill-stat num">Lua API <b>647</b> fn &middot; <b>52</b> ev</span>
       <button type="button" id="theme-toggle">Theme</button>
     </div>
   </header>
@@ -41,7 +41,7 @@
   <div class="notice">
     <div><strong>BSX Lua Reference:</strong> Parsed live from <code>bsx/lua/types/bsx.lua</code>: structured namespaces, parameter tables, call examples, manifest permissions, and documented limitations.</div>
     <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-      <span class="badge num">647 functions &middot; 50 events &middot; 236 classes</span>
+      <span class="badge num">647 functions &middot; 52 events &middot; 238 classes</span>
       <a class="btn" href="report-api.html" style="font-size:12px;padding:4px 10px">Report API issue</a>
     </div>
   </div>
@@ -49,8 +49,8 @@
   <div class="toolbar">
     <div class="pill-row">
       <button type="button" class="tab-pill" data-akind="functions" aria-pressed="true">Functions (647)</button>
-      <button type="button" class="tab-pill" data-akind="events" aria-pressed="false">Events (50)</button>
-      <button type="button" class="tab-pill" data-akind="classes" aria-pressed="false">Classes (236)</button>
+      <button type="button" class="tab-pill" data-akind="events" aria-pressed="false">Events (52)</button>
+      <button type="button" class="tab-pill" data-akind="classes" aria-pressed="false">Classes (238)</button>
       <button type="button" class="tab-pill" data-akind="aliases" aria-pressed="false">Aliases (17)</button>
     </div>
     <input type="search" id="api-search" class="grow" placeholder="Search functions, events, classes, params (e.g. listbox, items.search, vfx, hit)...">
@@ -95,7 +95,7 @@
   </footer>
 </div>
 <script src="common.js?v=4680047ca0"></script>
-<script src="lua-api.js?v=577b0dbdb0"></script>
+<script src="lua-api.js?v=8518fac19e"></script>
 <script>
 (function () {
   var API = window.CDAL_LUA_API || window.BSX_LUA_API || { counts: {}, categories: [], functions: [], events: [], classes: [], aliases: {} };
@@ -138,7 +138,7 @@
     "Lifecycle & Saves": { plugins_loaded:1, title_screen:1, frame:1, save_load:1, save_load_after:1, save_loaded:1, load_request:1, load_request_after:1, world_ready:1, movie:1, movie_after:1 },
     "Combat & Stats": { hit:1, death:1, revive:1, battle_state:1, battle_state_after:1, stat_change:1, combat_damage:1, attack_hit:1, kill:1, just_action:1, groggy_changed:1, buff_applied:1, buff_removed:1 },
     "Inventory & Equipment": { equip:1, equip_after:1, equip_applied:1, unequip:1, unequip_after:1, unequip_applied:1, weapon_swap:1, weapon_swap_after:1, weapon_draw:1, quick_slot_use:1, quick_slot_use_after:1, loot_pickup:1 },
-    "World, Input & Systems": { key:1, gamepad:1, zone_changed:1, weather_changed:1, fishing_result:1, skill_learned:1, skill_reset:1, pet_summoned:1, quest_dialogue:1, journal_unlocked:1, minigame_record:1, boss_rush_event:1 }
+    "World, Input & Systems": { key:1, gamepad:1, zone_changed:1, weather_changed:1, fishing_result:1, skill_learned:1, skill_reset:1, pet_summoned:1, quest_dialogue:1, journal_unlocked:1, minigame_record:1, boss_rush_event:1, interaction_request:1, interaction_received:1, interaction_result:1 }
   };
   function eventDomain(name) {
     for (var k in EV_GROUPS) if (EV_GROUPS[k][name]) return k;
