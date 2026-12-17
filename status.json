@@ -312,6 +312,29 @@
     "cdal_update_pending": true,
     "delivery": "checking",
     "patch_day": "finished",
+    "progress": {
+      "mods": {
+        "crimson-fastload": "partly",
+        "crimson-frame": "ok",
+        "custom-mounts-framework": "broken",
+        "gamepad-zoom-remake": "ok",
+        "havok-physics-ragdoll-blood": "ok",
+        "kc-live-character-editor": "broken",
+        "kc-start-menu-changer": "ok",
+        "kilroy-s-dynamic-wind": "ok",
+        "nova": "partly",
+        "parley": "ok",
+        "player-status-modifier-updated": "broken",
+        "super-axiom-force-cdal": "ok",
+        "super-jump-double-jump-cdal": "broken",
+        "super-jump-keypress-cdal": "broken",
+        "super-jump-third-palm-cdal": "broken"
+      },
+      "quarantined": 109,
+      "resolved": 5098,
+      "stage": "analyzed",
+      "total": 5207
+    },
     "repairs_in_progress": false,
     "version": "1.0.0.4084"
   },

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Enrolled Mods - CDAL &amp; BSX Hub</title>
-<link rel="stylesheet" href="site.css?v=7e197f0713">
+<link rel="stylesheet" href="site.css?v=c32a7f4c5d">
 </head>
 <body>
 <div class="shell">
@@ -38,7 +38,7 @@
 
   <main>
     
-  <div class="notice warn" id="pending-update"><div>CDAL update for game version <strong>1.0.0.4084</strong> completed checks and is awaiting merge.</div><span class="badge warn">Ready to Merge</span></div>
+  <div class="notice warn notice-stack" id="pending-update"><div class="notice-head"><div>CDAL update for game version <strong>1.0.0.4084</strong> completed checks and is awaiting merge.</div><span class="badge warn">Ready to Merge</span></div><div class="progress-stats" id="wave1-progress"><span><strong>5,098</strong> / 5,207 IDs resolved</span> &middot; <span><strong>109</strong> quarantined and being repaired</span></div><div class="kpi-sub" id="wave1-mods">Enrolled mods on <strong>1.0.0.4084</strong> (preliminary): <strong>7</strong> working &middot; <strong>2</strong> partial &middot; <strong>6</strong> broken</div></div>
   <div class="notice">
     <div><strong>Opt-in Enrolled Directory:</strong> Only mods enrolled by their authors appear here, using declared CDAL IDs rather than heuristic third-party scans. Bundled BSX Lua examples are in <a href="examples.html">Examples &amp; Cookbook</a>.</div>
     <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
@@ -55,13 +55,14 @@
   <div class="tbl-wrap">
     <table class="mods-table">
       <thead>
-        <tr><th>Mod</th><th>Author</th><th>Declared Features</th><th>IDs</th><th>On 1.0.0.4014</th><th>On 1.0.0.3999</th></tr>
+        <tr><th>Mod</th><th>Author</th><th>Declared Features</th><th>IDs</th><th>Preview 1.0.0.4084</th><th>On 1.0.0.4014</th><th>On 1.0.0.3999</th></tr>
       </thead>
       <tbody id="mods-tbody"><tr data-q="crimson fastload ratrider">
           <td><strong><a href="https://www.nexusmods.com/crimsondesert/mods/3768" target="_blank" rel="noopener">Crimson FastLoad</a></strong> <a class="api-report-link" href="requests.html?mod=crimson-fastload">Requests</a></td>
           <td>Ratrider</td>
           <td class="num">11 features</td>
           <td class="num">53 IDs</td>
+          <td><span class="badge warn" title="Preliminary Wave 1 check on 1.0.0.4084 while repairs and verification are in progress.">Partial</span></td>
           <td><span class="badge ok" title="Works via CDAL contract adapter for 2 CDAL IDs; requires an updated cdal.dll.">Requirements met</span></td>
           <td><span class="badge ok" title="Works via CDAL contract adapter for 2 CDAL IDs; requires an updated cdal.dll.">Requirements met</span></td>
         </tr><tr data-q="crimson frame ratrider">
@@ -69,6 +70,7 @@
           <td>Ratrider</td>
           <td class="num">6 features</td>
           <td class="num">121 IDs</td>
+          <td><span class="badge ok" title="Preliminary Wave 1 check on 1.0.0.4084 while repairs and verification are in progress.">Working</span></td>
           <td><span class="badge ok">Requirements met</span></td>
           <td><span class="badge ok">Requirements met</span></td>
         </tr><tr data-q="custom mounts framework ratrider">
@@ -76,6 +78,7 @@
           <td>Ratrider</td>
           <td class="num">10 features</td>
           <td class="num">65 IDs</td>
+          <td><span class="badge fail" title="Preliminary Wave 1 check on 1.0.0.4084 while repairs and verification are in progress.">Broken</span></td>
           <td><span class="badge ok">Requirements met</span></td>
           <td><span class="badge ok">Requirements met</span></td>
         </tr><tr data-q="gamepad zoom remake flenyx">
@@ -83,6 +86,7 @@
           <td>Flenyx</td>
           <td class="num">5 features</td>
           <td class="num">13 IDs</td>
+          <td><span class="badge ok" title="Preliminary Wave 1 check on 1.0.0.4084 while repairs and verification are in progress.">Working</span></td>
           <td><span class="badge ok">Requirements met</span></td>
           <td><span class="badge ok">Requirements met</span></td>
         </tr><tr data-q="havok physics - ragdoll - destruction and blood control ratrider">
@@ -90,6 +94,7 @@
           <td>Ratrider</td>
           <td class="num">6 features</td>
           <td class="num">196 IDs</td>
+          <td><span class="badge ok" title="Preliminary Wave 1 check on 1.0.0.4084 while repairs and verification are in progress.">Working</span></td>
           <td><span class="badge ok">Requirements met</span></td>
           <td><span class="badge ok">Requirements met</span></td>
         </tr><tr data-q="kc - live character editor (chromatic edition) naesia">
@@ -97,6 +102,7 @@
           <td>Naesia</td>
           <td class="num">13 features</td>
           <td class="num">109 IDs</td>
+          <td><span class="badge fail" title="Preliminary Wave 1 check on 1.0.0.4084 while repairs and verification are in progress.">Broken</span></td>
           <td><span class="badge ok">Requirements met</span></td>
           <td><span class="badge fail">Broken</span></td>
         </tr><tr data-q="kc - start menu changer naesia">
@@ -104,6 +110,7 @@
           <td>Naesia</td>
           <td class="num">4 features</td>
           <td class="num">10 IDs</td>
+          <td><span class="badge ok" title="Preliminary Wave 1 check on 1.0.0.4084 while repairs and verification are in progress.">Working</span></td>
           <td><span class="badge ok">Requirements met</span></td>
           <td><span class="badge ok">Requirements met</span></td>
         </tr><tr data-q="kilroy&#x27;s dynamic wind ikilroyza">
@@ -111,6 +118,7 @@
           <td>IKilroyZA</td>
           <td class="num">1 features</td>
           <td class="num">3 IDs</td>
+          <td><span class="badge ok" title="Preliminary Wave 1 check on 1.0.0.4084 while repairs and verification are in progress.">Working</span></td>
           <td><span class="badge ok">Requirements met</span></td>
           <td><span class="badge ok">Requirements met</span></td>
         </tr><tr data-q="n.o.v.a&#x27;s hud naesia">
@@ -118,6 +126,7 @@
           <td>Naesia</td>
           <td class="num">16 features</td>
           <td class="num">62 IDs</td>
+          <td><span class="badge warn" title="Preliminary Wave 1 check on 1.0.0.4084 while repairs and verification are in progress.">Partial</span></td>
           <td><span class="badge ok">Requirements met</span></td>
           <td><span class="badge ok">Requirements met</span></td>
         </tr><tr data-q="parley - npc dialogue framework mikael0">
@@ -125,6 +134,7 @@
           <td>Mikael0</td>
           <td class="num">2 features</td>
           <td class="num">34 IDs</td>
+          <td><span class="badge ok" title="Preliminary Wave 1 check on 1.0.0.4084 while repairs and verification are in progress.">Working</span></td>
           <td><span class="badge ok">Requirements met</span></td>
           <td><span class="badge ok">Requirements met</span></td>
         </tr><tr class="mods-row-hidden" data-q="player status modifier (updated) sreerajjay">
@@ -132,6 +142,7 @@
           <td>sreerajjay</td>
           <td class="num">30 features</td>
           <td class="num">200 IDs</td>
+          <td><span class="badge fail" title="Preliminary Wave 1 check on 1.0.0.4084 while repairs and verification are in progress.">Broken</span></td>
           <td><span class="badge ok">Requirements met</span></td>
           <td><span class="badge ok">Requirements met</span></td>
         </tr><tr class="mods-row-hidden" data-q="super axiom force (updated) sreerajjay">
@@ -139,6 +150,7 @@
           <td>sreerajjay</td>
           <td class="num">7 features</td>
           <td class="num">119 IDs</td>
+          <td><span class="badge ok" title="Preliminary Wave 1 check on 1.0.0.4084 while repairs and verification are in progress.">Working</span></td>
           <td><span class="badge ok">Requirements met</span></td>
           <td><span class="badge ok">Requirements met</span></td>
         </tr><tr class="mods-row-hidden" data-q="super jump (updated) - double jump sreerajjay">
@@ -146,6 +158,7 @@
           <td>sreerajjay</td>
           <td class="num">2 features</td>
           <td class="num">64 IDs</td>
+          <td><span class="badge fail" title="Preliminary Wave 1 check on 1.0.0.4084 while repairs and verification are in progress.">Broken</span></td>
           <td><span class="badge ok">Requirements met</span></td>
           <td><span class="badge fail">Broken</span></td>
         </tr><tr class="mods-row-hidden" data-q="super jump (updated) - keypress sreerajjay">
@@ -153,6 +166,7 @@
           <td>sreerajjay</td>
           <td class="num">2 features</td>
           <td class="num">64 IDs</td>
+          <td><span class="badge fail" title="Preliminary Wave 1 check on 1.0.0.4084 while repairs and verification are in progress.">Broken</span></td>
           <td><span class="badge ok">Requirements met</span></td>
           <td><span class="badge fail">Broken</span></td>
         </tr><tr class="mods-row-hidden" data-q="super jump (updated) - third palm sreerajjay">
@@ -160,6 +174,7 @@
           <td>sreerajjay</td>
           <td class="num">2 features</td>
           <td class="num">75 IDs</td>
+          <td><span class="badge fail" title="Preliminary Wave 1 check on 1.0.0.4084 while repairs and verification are in progress.">Broken</span></td>
           <td><span class="badge ok">Requirements met</span></td>
           <td><span class="badge fail">Broken</span></td>
         </tr></tbody>
