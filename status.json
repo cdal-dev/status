@@ -11,6 +11,10 @@
   ],
   "delivery": [
     {
+      "build": "1.0.0.4084",
+      "state": "checking"
+    },
+    {
       "build": "1.0.0.4014",
       "catalog_sha256": "fe17b7960d403443f3654532e8a2e6c6aaeec9da06fda6c580e371c5d63ec80b",
       "revision": "30c0b6567365b5556a3554f01f9934adf6767501",
@@ -305,11 +309,11 @@
     }
   ],
   "latest_game": {
-    "cdal_update_pending": false,
-    "delivery": "available",
-    "patch_day": null,
+    "cdal_update_pending": true,
+    "delivery": "checking",
+    "patch_day": "running",
     "repairs_in_progress": false,
-    "version": "1.0.0.4014"
+    "version": "1.0.0.4084"
   },
   "mods": [
     {
