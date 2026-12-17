@@ -333,10 +333,10 @@
     "progress": {
       "mods": {
         "crimson-fastload": "ok",
-        "crimson-frame": "ok",
-        "custom-mounts-framework": "ok",
+        "crimson-frame": "partly",
+        "custom-mounts-framework": "partly",
         "gamepad-zoom-remake": "ok",
-        "havok-physics-ragdoll-blood": "ok",
+        "havok-physics-ragdoll-blood": "partly",
         "kc-live-character-editor": "partly",
         "kc-start-menu-changer": "ok",
         "kilroy-s-dynamic-wind": "ok",
@@ -348,9 +348,9 @@
         "super-jump-keypress-cdal": "broken",
         "super-jump-third-palm-cdal": "broken"
       },
-      "quarantined": 10,
-      "resolved": 5236,
-      "stage": "initial",
+      "quarantined": 8,
+      "resolved": 5245,
+      "stage": "analyzed",
       "total": 5288
     },
     "repairs_in_progress": false,
