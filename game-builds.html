@@ -25,8 +25,8 @@
       </span>
     </a>
     <div class="top-actions">
-      <span class="pill-stat num">Game <b>2.07.01</b> (<code>1.0.0.4014</code>)</span>
-      <span class="pill-stat num">CDAL IDs <b>5,207 / 5,207</b></span>
+      <span class="pill-stat num">Game <b>2.07.02</b> (<code>1.0.0.4084</code>)</span>
+      <span class="pill-stat num">CDAL IDs <b>5,098 / 5,207</b></span>
       <span class="pill-stat num">Lua API <b>648</b> fn &middot; <b>53</b> ev</span>
       <button type="button" id="theme-toggle">Theme</button>
     </div>
@@ -50,6 +50,15 @@
         </tr>
       </thead>
       <tbody id="builds-tbody"><tr>
+          <td><strong>2.07.02</strong></td>
+          <td><code>1.0.0.4084</code></td>
+          <td class="num">27464221</td>
+          <td>2026-12-17</td>
+          <td><code>0x6B22B315</code> / <code>0x13A49000</code></td>
+          <td><code title="18fe42ad4e1f592e4610755868c6d3a02cf9bc74161e5731a6d34245adacfa23">18fe42ad4e1f...</code></td>
+          <td class="num"><strong>5,098</strong> / 5,207</td>
+          <td><span class="badge warn" title="BSX has not been checked in game on this build yet; game events stay off by default unless [BSX] UncheckedBuild=1 is set for testing">Awaiting check</span></td>
+        </tr><tr>
           <td><strong>2.07.01</strong></td>
           <td><code>1.0.0.4014</code></td>
           <td class="num">27311695</td>
@@ -85,7 +94,7 @@
           <td><code title="ea2d84d947521332b002359818960ffd97765f37b447503d8a1efad4040269c8">ea2d84d94752...</code></td>
           <td class="num"><strong>5,023</strong> / 5,222</td>
           <td><span class="badge ok" title="BSX was checked in game on this build; game events turn on automatically">Checked</span></td>
-        </tr><tr>
+        </tr><tr class="extra-build">
           <td><strong>2.05.01</strong></td>
           <td><code>1.0.0.3732</code></td>
           <td class="num">26776744</td>
@@ -188,7 +197,7 @@
     </table>
   </div>
   <div class="toolbar">
-    <button type="button" id="toggle-builds">Show all 15 builds</button>
+    <button type="button" id="toggle-builds">Show all 16 builds</button>
     <span style="font-size:12px;color:var(--muted)">* Version matched by Steam patch date when not read directly from game files.</span>
   </div>
 
@@ -314,7 +323,7 @@
   </div>
   <div class="toolbar">
     <input type="search" id="id-search" class="grow" placeholder="Search ID name, number (e.g. 269), or hex address (0x...). Click any row for C++/Lua snippets">
-    <select id="id-build"><option value="1.0.0.4014">2.07.01 (1.0.0.4014)</option><option value="1.0.0.3999">2.07.00 (1.0.0.3999)</option><option value="1.0.0.3850">2.06.01 (1.0.0.3850)</option><option value="1.0.0.3840">2.06.00 (1.0.0.3840)</option><option value="1.0.0.3732">2.05.01 (1.0.0.3732)</option><option value="1.0.0.3663">2.05.00 (1.0.0.3663)</option><option value="1.0.0.3576">2.04.08 (1.0.0.3576)</option><option value="1.0.0.3527">2.04.06 (1.0.0.3527)</option><option value="1.0.0.3479">2.04.05 (1.0.0.3479)</option><option value="1.0.0.3462">2.04.04 (1.0.0.3462)</option><option value="1.0.0.3460">2.04.03 (1.0.0.3460)</option><option value="1.0.0.3446">2.04.02 (1.0.0.3446)</option><option value="1.0.0.3424">2.04.00 (1.0.0.3424)</option><option value="1.0.0.3392">2.04.00 (1.0.0.3392)</option><option value="1.0.0.2976">2.03.01 and 2.03.02 (1.0.0.2976)</option></select>
+    <select id="id-build"><option value="1.0.0.4084">2.07.02 (1.0.0.4084)</option><option value="1.0.0.4014">2.07.01 (1.0.0.4014)</option><option value="1.0.0.3999">2.07.00 (1.0.0.3999)</option><option value="1.0.0.3850">2.06.01 (1.0.0.3850)</option><option value="1.0.0.3840">2.06.00 (1.0.0.3840)</option><option value="1.0.0.3732">2.05.01 (1.0.0.3732)</option><option value="1.0.0.3663">2.05.00 (1.0.0.3663)</option><option value="1.0.0.3576">2.04.08 (1.0.0.3576)</option><option value="1.0.0.3527">2.04.06 (1.0.0.3527)</option><option value="1.0.0.3479">2.04.05 (1.0.0.3479)</option><option value="1.0.0.3462">2.04.04 (1.0.0.3462)</option><option value="1.0.0.3460">2.04.03 (1.0.0.3460)</option><option value="1.0.0.3446">2.04.02 (1.0.0.3446)</option><option value="1.0.0.3424">2.04.00 (1.0.0.3424)</option><option value="1.0.0.3392">2.04.00 (1.0.0.3392)</option><option value="1.0.0.2976">2.03.01 and 2.03.02 (1.0.0.2976)</option></select>
     <select id="id-kind">
       <option value="">All kinds</option>
       <option value="function">function</option>
@@ -350,7 +359,7 @@
   </main>
 
   <footer class="footer">
-    <div>CDAL 0.9.2 &middot; BSX 0.7.2 &middot; Crimson Desert Address Library &amp; Script Extender &middot; Data updated <time datetime="2026-12-16">2026-12-16</time></div>
+    <div>CDAL 0.9.2 &middot; BSX 0.7.2 &middot; Crimson Desert Address Library &amp; Script Extender &middot; Data updated <time datetime="2026-12-17">2026-12-17</time></div>
     <div class="footer-links">
       <a href="docs.html">Docs</a>
       <a href="https://github.com/cdal-dev/CDAL" target="_blank" rel="noopener">GitHub</a>
@@ -361,7 +370,7 @@
   </footer>
 </div>
 <script src="common.js?v=4680047ca0"></script>
-<script src="game-builds.js?v=a37a003b28"></script>
+<script src="game-builds.js?v=ede8d27fb1"></script>
 <script>window.CDAL_EXPLORER_CFG={"discordUrl": "https://discord.gg/Ucyp39ayUX", "enrollFormUrl": "https://github.com/cdal-dev/CDAL/issues/new?template=enroll-mod.yml"};</script>
 <script>
 (function () {
