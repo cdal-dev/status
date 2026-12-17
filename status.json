@@ -329,7 +329,7 @@
   "latest_game": {
     "cdal_update_pending": true,
     "delivery": "checking",
-    "patch_day": "running",
+    "patch_day": "finished",
     "progress": {
       "mods": {
         "crimson-fastload": "ok",
