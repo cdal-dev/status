@@ -354,36 +354,34 @@
         "1.0.0.4084": {
           "adapted": 2,
           "features": {
-            "available": 11,
-            "total": 11
+            "available": 27,
+            "total": 27
           },
           "ids": {
-            "found": 50,
-            "total": 53
+            "found": 143,
+            "total": 146
           },
-          "pinned_addresses": true,
           "status": "ok"
         },
         "1.0.0.4090": {
           "adapted": 2,
           "features": {
-            "available": 11,
-            "total": 11
+            "available": 27,
+            "total": 27
           },
           "ids": {
-            "found": 50,
-            "total": 53
+            "found": 143,
+            "total": 146
           },
-          "pinned_addresses": true,
           "status": "ok"
         }
       },
       "coverage": {
         "features": true,
-        "have": 11,
+        "have": 27,
         "level": "full",
         "missing": 0,
-        "total": 11,
+        "total": 27,
         "use": "everything"
       },
       "group": "enrolled",
@@ -397,7 +395,6 @@
       "nexus": "https://www.nexusmods.com/crimsondesert/mods/3768",
       "nexus_checked": "2026-11-25T20:50:52Z",
       "nexus_updated": "2026-11-25T11:22:44Z",
-      "pinned_addresses": true,
       "site_pack": null,
       "supported": {
         "verdict": "unchecked"
