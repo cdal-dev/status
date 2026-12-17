@@ -12,24 +12,21 @@
   "delivery": [
     {
       "build": "1.0.0.4090",
-      "catalog_sha256": "80f09e88a0d10ed5703be4c461f8fca6833087bfedf9a69b3cf847d8fc83cfbc",
-      "revision": "d483f44d17db14abfa7850c1cd73cd3aadfd36a5",
+      "catalog_sha256": "110136d3642539fa5eca4f4511c2af195831e212cbff5fc4838e5cef795ba627",
+      "revision": "67953b8c796fd678811bf964fe7df51479c58d8f",
       "state": "available",
-      "zip_sha256": "44466acbf2860668adf4b14f8c074142add3acbfc4ba5d8c644469729950e267"
+      "zip_sha256": "3afdba851a9d8deafa5d28d93432d4afd039cea10ddd270e2b2d5b493666fa0e"
     },
     {
       "build": "1.0.0.4084",
-      "catalog_sha256": "80f09e88a0d10ed5703be4c461f8fca6833087bfedf9a69b3cf847d8fc83cfbc",
-      "revision": "d483f44d17db14abfa7850c1cd73cd3aadfd36a5",
+      "catalog_sha256": "110136d3642539fa5eca4f4511c2af195831e212cbff5fc4838e5cef795ba627",
+      "revision": "67953b8c796fd678811bf964fe7df51479c58d8f",
       "state": "available",
-      "zip_sha256": "e5e5ddb11c27c714da3a4a5f3391c227693f34c19926ae79aef4d4bec24e1546"
+      "zip_sha256": "3afdba851a9d8deafa5d28d93432d4afd039cea10ddd270e2b2d5b493666fa0e"
     },
     {
       "build": "1.0.0.4014",
-      "catalog_sha256": "80f09e88a0d10ed5703be4c461f8fca6833087bfedf9a69b3cf847d8fc83cfbc",
-      "revision": "d483f44d17db14abfa7850c1cd73cd3aadfd36a5",
-      "state": "available",
-      "zip_sha256": "e5e5ddb11c27c714da3a4a5f3391c227693f34c19926ae79aef4d4bec24e1546"
+      "state": "publishing"
     }
   ],
   "game_builds": [
@@ -42,7 +39,7 @@
       "game_version": "2.07.03",
       "game_version_from": "game files",
       "ids": {
-        "found": 5250,
+        "found": 5253,
         "gone": 197,
         "held": 1,
         "total": 5288
@@ -1105,22 +1102,22 @@
     }
   ],
   "patch": {
-    "background_under_review": 3,
+    "background_under_review": 1,
     "build": "1.0.0.4090",
     "date": "2026-12-17",
     "game_version": "2.07.03",
     "ids": {
-      "found": 5250,
+      "found": 5253,
       "gone": 197,
       "held": 1,
-      "lost": 3,
+      "lost": 1,
       "total": 5288
     },
     "lost_why": {
       "changed_meaning": 0,
       "held": 0,
       "not_found": 0,
-      "quarantined": 3,
+      "quarantined": 1,
       "removed": 0
     },
     "previous": "1.0.0.4084",
@@ -1132,7 +1129,7 @@
       "other": 0
     },
     "tier0_under_review": 0,
-    "under_review": 3
+    "under_review": 1
   },
   "summary": {
     "enrolled": {
