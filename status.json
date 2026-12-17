@@ -12,37 +12,28 @@
   "delivery": [
     {
       "build": "1.0.0.4084",
-      "catalog_sha256": "42c14099b72d17b4298967a5268efc9126dbf47e9227df6f76186ecf4123b23a",
-      "revision": "bdb60e7f96ba14dc1a362d00111ff37052e29483",
-      "state": "available",
-      "zip_sha256": "fcbb2d5513c10d3e79a5910c85139f271ac535740cdd7ab6d2580dc33837724b"
+      "state": "unknown"
     },
     {
       "build": "1.0.0.4014",
-      "catalog_sha256": "42c14099b72d17b4298967a5268efc9126dbf47e9227df6f76186ecf4123b23a",
-      "revision": "bdb60e7f96ba14dc1a362d00111ff37052e29483",
-      "state": "available",
-      "zip_sha256": "c673f6856ff89e0d9fd911fe1e4d098e2d6d8ecf72fcb981e1ff177611ad9363"
+      "state": "unknown"
     },
     {
       "build": "1.0.0.3999",
-      "catalog_sha256": "42c14099b72d17b4298967a5268efc9126dbf47e9227df6f76186ecf4123b23a",
-      "revision": "bdb60e7f96ba14dc1a362d00111ff37052e29483",
-      "state": "available",
-      "zip_sha256": "c673f6856ff89e0d9fd911fe1e4d098e2d6d8ecf72fcb981e1ff177611ad9363"
+      "state": "unknown"
     }
   ],
   "game_builds": [
     {
       "added": "2026-12-17",
-      "bsx_checked": false,
+      "bsx_checked": true,
       "build": "1.0.0.4084",
       "exe_sha256": "18fe42ad4e1f592e4610755868c6d3a02cf9bc74161e5731a6d34245adacfa23",
       "exe_size": 324255640,
       "game_version": "2.07.02",
       "game_version_from": "game files",
       "ids": {
-        "found": 5116,
+        "found": 5119,
         "gone": 197,
         "held": 1,
         "total": 5207
@@ -323,10 +314,10 @@
     }
   ],
   "latest_game": {
-    "cdal_update_pending": false,
-    "delivery": "available",
+    "cdal_update_pending": true,
+    "delivery": "unknown",
     "patch_day": null,
-    "repairs_in_progress": true,
+    "repairs_in_progress": false,
     "version": "1.0.0.4084"
   },
   "mods": [
@@ -397,7 +388,6 @@
           "status": "ok"
         },
         "1.0.0.4084": {
-          "bsx_unchecked": true,
           "features": {
             "available": 6,
             "total": 6
@@ -449,23 +439,23 @@
         },
         "1.0.0.4084": {
           "features": {
-            "available": 9,
+            "available": 10,
             "total": 10
           },
           "ids": {
-            "found": 64,
+            "found": 65,
             "total": 65
           },
-          "status": "partly"
+          "status": "ok"
         }
       },
       "coverage": {
         "features": true,
-        "have": 9,
-        "level": "some",
+        "have": 10,
+        "level": "full",
         "missing": 0,
         "total": 10,
-        "use": "ids_pack"
+        "use": "everything"
       },
       "group": "enrolled",
       "key": "custom-mounts-framework",
@@ -548,7 +538,6 @@
           "status": "ok"
         },
         "1.0.0.4084": {
-          "bsx_unchecked": true,
           "features": {
             "available": 6,
             "total": 6
@@ -750,23 +739,23 @@
         },
         "1.0.0.4084": {
           "features": {
-            "available": 15,
+            "available": 16,
             "total": 16
           },
           "ids": {
-            "found": 61,
+            "found": 62,
             "total": 62
           },
-          "status": "partly"
+          "status": "ok"
         }
       },
       "coverage": {
         "features": true,
-        "have": 15,
-        "level": "some",
+        "have": 16,
+        "level": "full",
         "missing": 0,
         "total": 16,
-        "use": "ids_pack"
+        "use": "everything"
       },
       "group": "enrolled",
       "key": "nova",
@@ -799,7 +788,6 @@
           "status": "ok"
         },
         "1.0.0.4084": {
-          "bsx_unchecked": true,
           "features": {
             "available": 2,
             "total": 2
@@ -1095,17 +1083,17 @@
     "date": "2026-12-17",
     "game_version": "2.07.02",
     "ids": {
-      "found": 5116,
+      "found": 5119,
       "gone": 197,
       "held": 1,
-      "lost": 91,
+      "lost": 88,
       "total": 5207
     },
     "lost_why": {
       "changed_meaning": 0,
       "held": 0,
       "not_found": 0,
-      "quarantined": 91,
+      "quarantined": 88,
       "removed": 0
     },
     "previous": "1.0.0.4014",
@@ -1116,17 +1104,17 @@
       "needs_ids": 0,
       "other": 0
     },
-    "tier0_under_review": 3,
-    "under_review": 91
+    "tier0_under_review": 0,
+    "under_review": 88
   },
   "summary": {
     "enrolled": {
       "broken": 0,
       "none": 0,
       "nopatterns": 0,
-      "ok": 13,
+      "ok": 15,
       "outdated": 0,
-      "partly": 2,
+      "partly": 0,
       "unchecked": 0
     }
   }
