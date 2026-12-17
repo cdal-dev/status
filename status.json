@@ -12,24 +12,15 @@
   "delivery": [
     {
       "build": "1.0.0.4090",
-      "catalog_sha256": "cd4ac0e896cbb3443e25182852baa2de2d00a2f4a6e3e6c72b75eaa7c17cf4ba",
-      "revision": "eef789c6c37c32d108a0e236ee984916bd3f60fa",
-      "state": "available",
-      "zip_sha256": "31364aff544ba0c8cd3e866e42d03e5b30459992fa37bed955bd576bc33cd08c"
+      "state": "publishing"
     },
     {
       "build": "1.0.0.4084",
-      "catalog_sha256": "cd4ac0e896cbb3443e25182852baa2de2d00a2f4a6e3e6c72b75eaa7c17cf4ba",
-      "revision": "eef789c6c37c32d108a0e236ee984916bd3f60fa",
-      "state": "available",
-      "zip_sha256": "4a802cdc4b834d7624d74fb8d6ecafcd6221815b9067df4e0afd4b37289bccbd"
+      "state": "publishing"
     },
     {
       "build": "1.0.0.4014",
-      "catalog_sha256": "cd4ac0e896cbb3443e25182852baa2de2d00a2f4a6e3e6c72b75eaa7c17cf4ba",
-      "revision": "eef789c6c37c32d108a0e236ee984916bd3f60fa",
-      "state": "available",
-      "zip_sha256": "4a802cdc4b834d7624d74fb8d6ecafcd6221815b9067df4e0afd4b37289bccbd"
+      "state": "publishing"
     }
   ],
   "game_builds": [
@@ -42,7 +33,7 @@
       "game_version": "2.07.03",
       "game_version_from": "game files",
       "ids": {
-        "found": 5279,
+        "found": 5288,
         "gone": 197,
         "held": 1,
         "total": 5288
@@ -341,10 +332,10 @@
     }
   ],
   "latest_game": {
-    "cdal_update_pending": false,
-    "delivery": "available",
+    "cdal_update_pending": true,
+    "delivery": "publishing",
     "patch_day": null,
-    "repairs_in_progress": true,
+    "repairs_in_progress": false,
     "version": "1.0.0.4090"
   },
   "mods": [
@@ -1105,34 +1096,34 @@
     }
   ],
   "patch": {
-    "background_under_review": 1,
+    "background_under_review": 0,
     "build": "1.0.0.4090",
     "date": "2026-12-17",
     "game_version": "2.07.03",
     "ids": {
-      "found": 5279,
+      "found": 5288,
       "gone": 197,
       "held": 1,
-      "lost": 1,
+      "lost": 0,
       "total": 5288
     },
     "lost_why": {
       "changed_meaning": 0,
       "held": 0,
       "not_found": 0,
-      "quarantined": 1,
+      "quarantined": 0,
       "removed": 0
     },
     "previous": "1.0.0.4084",
     "previous_game_version": "2.07.02",
-    "repairs_open": true,
+    "repairs_open": false,
     "rescue": {
       "fixable": 0,
       "needs_ids": 0,
       "other": 0
     },
     "tier0_under_review": 0,
-    "under_review": 1
+    "under_review": 0
   },
   "summary": {
     "enrolled": {
