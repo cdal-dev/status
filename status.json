@@ -12,7 +12,7 @@
   "delivery": [
     {
       "build": "1.0.0.4084",
-      "state": "checking"
+      "state": "unknown"
     },
     {
       "build": "1.0.0.4014",
@@ -310,8 +310,8 @@
   ],
   "latest_game": {
     "cdal_update_pending": true,
-    "delivery": "checking",
-    "patch_day": "running",
+    "delivery": "unknown",
+    "patch_day": "failed",
     "repairs_in_progress": false,
     "version": "1.0.0.4084"
   },
