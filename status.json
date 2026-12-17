@@ -12,24 +12,15 @@
   "delivery": [
     {
       "build": "1.0.0.4084",
-      "catalog_sha256": "28f99e5acba9a3ebcd752c498116d1360b47be574bc3f858dce6b75614a24cd4",
-      "revision": "bd3ddac0103235faaf32d1b2c6090e90d09533ae",
-      "state": "available",
-      "zip_sha256": "37003be510fde2080322b6e962a88b1f7d09d7208bcbf574ce3a156103f74466"
+      "state": "publishing"
     },
     {
       "build": "1.0.0.4014",
-      "catalog_sha256": "28f99e5acba9a3ebcd752c498116d1360b47be574bc3f858dce6b75614a24cd4",
-      "revision": "bd3ddac0103235faaf32d1b2c6090e90d09533ae",
-      "state": "available",
-      "zip_sha256": "ed304ceb545646d932b99aae5df2c83a99684c486ab567fc5c6447018f0b2351"
+      "state": "publishing"
     },
     {
       "build": "1.0.0.3999",
-      "catalog_sha256": "28f99e5acba9a3ebcd752c498116d1360b47be574bc3f858dce6b75614a24cd4",
-      "revision": "bd3ddac0103235faaf32d1b2c6090e90d09533ae",
-      "state": "available",
-      "zip_sha256": "ed304ceb545646d932b99aae5df2c83a99684c486ab567fc5c6447018f0b2351"
+      "state": "publishing"
     }
   ],
   "game_builds": [
@@ -42,7 +33,7 @@
       "game_version": "2.07.02",
       "game_version_from": "game files",
       "ids": {
-        "found": 5098,
+        "found": 5116,
         "gone": 197,
         "held": 1,
         "total": 5207
@@ -323,10 +314,10 @@
     }
   ],
   "latest_game": {
-    "cdal_update_pending": false,
-    "delivery": "available",
+    "cdal_update_pending": true,
+    "delivery": "publishing",
     "patch_day": null,
-    "repairs_in_progress": true,
+    "repairs_in_progress": false,
     "version": "1.0.0.4084"
   },
   "mods": [
@@ -348,23 +339,23 @@
         "1.0.0.4084": {
           "adapted": 2,
           "features": {
-            "available": 10,
+            "available": 11,
             "total": 11
           },
           "ids": {
-            "found": 49,
+            "found": 50,
             "total": 53
           },
-          "status": "partly"
+          "status": "ok"
         }
       },
       "coverage": {
         "features": true,
-        "have": 10,
-        "level": "some",
+        "have": 11,
+        "level": "full",
         "missing": 0,
         "total": 11,
-        "use": "ids_pack"
+        "use": "everything"
       },
       "group": "enrolled",
       "key": "crimson-fastload",
@@ -449,19 +440,19 @@
         },
         "1.0.0.4084": {
           "features": {
-            "available": 8,
+            "available": 9,
             "total": 10
           },
           "ids": {
-            "found": 62,
+            "found": 64,
             "total": 65
           },
-          "status": "broken"
+          "status": "partly"
         }
       },
       "coverage": {
         "features": true,
-        "have": 8,
+        "have": 9,
         "level": "some",
         "missing": 0,
         "total": 10,
@@ -600,23 +591,23 @@
         },
         "1.0.0.4084": {
           "features": {
-            "available": 7,
+            "available": 13,
             "total": 13
           },
           "ids": {
-            "found": 101,
+            "found": 109,
             "total": 109
           },
-          "status": "broken"
+          "status": "ok"
         }
       },
       "coverage": {
         "features": true,
-        "have": 7,
-        "level": "some",
+        "have": 13,
+        "level": "full",
         "missing": 0,
         "total": 13,
-        "use": "ids_pack"
+        "use": "everything"
       },
       "group": "enrolled",
       "key": "kc-live-character-editor",
@@ -854,23 +845,23 @@
         },
         "1.0.0.4084": {
           "features": {
-            "available": 25,
+            "available": 30,
             "total": 30
           },
           "ids": {
-            "found": 196,
+            "found": 200,
             "total": 200
           },
-          "status": "broken"
+          "status": "ok"
         }
       },
       "coverage": {
         "features": true,
-        "have": 25,
-        "level": "some",
+        "have": 30,
+        "level": "full",
         "missing": 0,
         "total": 30,
-        "use": "ids_pack"
+        "use": "everything"
       },
       "group": "enrolled",
       "key": "player-status-modifier-updated",
@@ -954,23 +945,23 @@
         },
         "1.0.0.4084": {
           "features": {
-            "available": 1,
+            "available": 2,
             "total": 2
           },
           "ids": {
-            "found": 62,
+            "found": 64,
             "total": 64
           },
-          "status": "broken"
+          "status": "ok"
         }
       },
       "coverage": {
         "features": true,
-        "have": 1,
-        "level": "some",
+        "have": 2,
+        "level": "full",
         "missing": 0,
         "total": 2,
-        "use": "ids_pack"
+        "use": "everything"
       },
       "group": "enrolled",
       "key": "super-jump-double-jump-cdal",
@@ -1004,23 +995,23 @@
         },
         "1.0.0.4084": {
           "features": {
-            "available": 1,
+            "available": 2,
             "total": 2
           },
           "ids": {
-            "found": 62,
+            "found": 64,
             "total": 64
           },
-          "status": "broken"
+          "status": "ok"
         }
       },
       "coverage": {
         "features": true,
-        "have": 1,
-        "level": "some",
+        "have": 2,
+        "level": "full",
         "missing": 0,
         "total": 2,
-        "use": "ids_pack"
+        "use": "everything"
       },
       "group": "enrolled",
       "key": "super-jump-keypress-cdal",
@@ -1054,23 +1045,23 @@
         },
         "1.0.0.4084": {
           "features": {
-            "available": 1,
+            "available": 2,
             "total": 2
           },
           "ids": {
-            "found": 73,
+            "found": 75,
             "total": 75
           },
-          "status": "broken"
+          "status": "ok"
         }
       },
       "coverage": {
         "features": true,
-        "have": 1,
-        "level": "some",
+        "have": 2,
+        "level": "full",
         "missing": 0,
         "total": 2,
-        "use": "ids_pack"
+        "use": "everything"
       },
       "group": "enrolled",
       "key": "super-jump-third-palm-cdal",
@@ -1095,17 +1086,17 @@
     "date": "2026-12-17",
     "game_version": "2.07.02",
     "ids": {
-      "found": 5098,
+      "found": 5116,
       "gone": 197,
       "held": 1,
-      "lost": 109,
+      "lost": 91,
       "total": 5207
     },
     "lost_why": {
       "changed_meaning": 0,
       "held": 0,
       "not_found": 0,
-      "quarantined": 109,
+      "quarantined": 91,
       "removed": 0
     },
     "previous": "1.0.0.4014",
@@ -1116,15 +1107,15 @@
       "needs_ids": 0,
       "other": 0
     },
-    "tier0_under_review": 21,
-    "under_review": 109
+    "tier0_under_review": 3,
+    "under_review": 91
   },
   "summary": {
     "enrolled": {
-      "broken": 6,
+      "broken": 0,
       "none": 0,
       "nopatterns": 0,
-      "ok": 7,
+      "ok": 13,
       "outdated": 0,
       "partly": 2,
       "unchecked": 0
