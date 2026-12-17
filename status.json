@@ -12,24 +12,24 @@
   "delivery": [
     {
       "build": "1.0.0.4084",
-      "catalog_sha256": "d15d43b0e2e58346038992f60b7a666b68ead2b3676c41385aa4472a7200c4c9",
-      "revision": "d035fb0c821f8507da8f1dc8bfe68bfe6005c468",
+      "catalog_sha256": "4cc7ace7530d5588cad2b23aafefa6db51550b52212880af459c0a38bd4ac4a4",
+      "revision": "26f912ecfa38284ca00cd4fe98b37c85a874de6d",
       "state": "available",
-      "zip_sha256": "e6829b7eb28be4c6a3d1b784e2239c0e506dbea55a459a6c7fcf82e15f7b5982"
+      "zip_sha256": "e04ca73cef1f31ebb61a13583836ee6a72907595be0fa97d5d551876ca0e5234"
     },
     {
       "build": "1.0.0.4014",
-      "catalog_sha256": "d15d43b0e2e58346038992f60b7a666b68ead2b3676c41385aa4472a7200c4c9",
-      "revision": "d035fb0c821f8507da8f1dc8bfe68bfe6005c468",
+      "catalog_sha256": "4cc7ace7530d5588cad2b23aafefa6db51550b52212880af459c0a38bd4ac4a4",
+      "revision": "26f912ecfa38284ca00cd4fe98b37c85a874de6d",
       "state": "available",
-      "zip_sha256": "782acaaeff6b4ac3007f226195190d99c7a5ee546e51ce6297eb183af27b97bf"
+      "zip_sha256": "e04ca73cef1f31ebb61a13583836ee6a72907595be0fa97d5d551876ca0e5234"
     },
     {
       "build": "1.0.0.3999",
-      "catalog_sha256": "d15d43b0e2e58346038992f60b7a666b68ead2b3676c41385aa4472a7200c4c9",
-      "revision": "d035fb0c821f8507da8f1dc8bfe68bfe6005c468",
+      "catalog_sha256": "4cc7ace7530d5588cad2b23aafefa6db51550b52212880af459c0a38bd4ac4a4",
+      "revision": "26f912ecfa38284ca00cd4fe98b37c85a874de6d",
       "state": "available",
-      "zip_sha256": "782acaaeff6b4ac3007f226195190d99c7a5ee546e51ce6297eb183af27b97bf"
+      "zip_sha256": "e04ca73cef1f31ebb61a13583836ee6a72907595be0fa97d5d551876ca0e5234"
     }
   ],
   "game_builds": [
