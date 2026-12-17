@@ -1,42 +1,47 @@
 {
   "builds": [
     {
-      "build": "1.0.0.4084",
+      "build": "1.0.0.4090",
       "date": "2026-12-17"
     },
     {
-      "build": "1.0.0.4014",
+      "build": "1.0.0.4084",
       "date": "2026-12-17"
     }
   ],
   "delivery": [
     {
       "build": "1.0.0.4090",
-      "state": "checking"
+      "state": "publishing"
     },
     {
       "build": "1.0.0.4084",
-      "catalog_sha256": "49757f863a58f010016ba313c5022127e91356f299c4b0cc267e09b928ad7a15",
-      "revision": "1c73259a9e5e1b4ee9629590009163db8dd11680",
-      "state": "available",
-      "zip_sha256": "5d78ddf2378816ff56e11f58b068ed5fe9e7841509aaf0a4a719babb3170fd1d"
+      "state": "publishing"
     },
     {
       "build": "1.0.0.4014",
-      "catalog_sha256": "49757f863a58f010016ba313c5022127e91356f299c4b0cc267e09b928ad7a15",
-      "revision": "1c73259a9e5e1b4ee9629590009163db8dd11680",
-      "state": "available",
-      "zip_sha256": "1159fbc9713129d4a0e7305b7440d5636628b5a49dcd0d5e5a2f29890d6bf61d"
-    },
-    {
-      "build": "1.0.0.3999",
-      "catalog_sha256": "49757f863a58f010016ba313c5022127e91356f299c4b0cc267e09b928ad7a15",
-      "revision": "1c73259a9e5e1b4ee9629590009163db8dd11680",
-      "state": "available",
-      "zip_sha256": "1159fbc9713129d4a0e7305b7440d5636628b5a49dcd0d5e5a2f29890d6bf61d"
+      "state": "publishing"
     }
   ],
   "game_builds": [
+    {
+      "added": "2026-12-17",
+      "bsx_checked": true,
+      "build": "1.0.0.4090",
+      "exe_sha256": "0b51531ccd56e3699c6aee3101171ca3379a506ed5857308c35d35fb7859fe1e",
+      "exe_size": 326183832,
+      "game_version": "2.07.03",
+      "game_version_from": "game files",
+      "ids": {
+        "found": 5245,
+        "gone": 197,
+        "held": 1,
+        "total": 5288
+      },
+      "pe_timestamp": "0x6B2386B5",
+      "size_of_image": "0x13C1F000",
+      "steam_build_id": "27471360"
+    },
     {
       "added": "2026-12-17",
       "bsx_checked": true,
@@ -328,31 +333,8 @@
   ],
   "latest_game": {
     "cdal_update_pending": true,
-    "delivery": "checking",
-    "patch_day": "finished",
-    "progress": {
-      "mods": {
-        "crimson-fastload": "ok",
-        "crimson-frame": "partly",
-        "custom-mounts-framework": "partly",
-        "gamepad-zoom-remake": "ok",
-        "havok-physics-ragdoll-blood": "partly",
-        "kc-live-character-editor": "partly",
-        "kc-start-menu-changer": "ok",
-        "kilroy-s-dynamic-wind": "ok",
-        "nova": "ok",
-        "parley": "ok",
-        "player-status-modifier-updated": "ok",
-        "super-axiom-force-cdal": "broken",
-        "super-jump-double-jump-cdal": "broken",
-        "super-jump-keypress-cdal": "broken",
-        "super-jump-third-palm-cdal": "broken"
-      },
-      "quarantined": 8,
-      "resolved": 5245,
-      "stage": "analyzed",
-      "total": 5288
-    },
+    "delivery": "publishing",
+    "patch_day": null,
     "repairs_in_progress": false,
     "version": "1.0.0.4090"
   },
@@ -360,7 +342,7 @@
     {
       "author": "Ratrider",
       "builds": {
-        "1.0.0.4014": {
+        "1.0.0.4084": {
           "adapted": 2,
           "features": {
             "available": 11,
@@ -373,7 +355,7 @@
           "pinned_addresses": true,
           "status": "ok"
         },
-        "1.0.0.4084": {
+        "1.0.0.4090": {
           "adapted": 2,
           "features": {
             "available": 11,
@@ -415,17 +397,6 @@
     {
       "author": "Ratrider",
       "builds": {
-        "1.0.0.4014": {
-          "features": {
-            "available": 6,
-            "total": 6
-          },
-          "ids": {
-            "found": 129,
-            "total": 132
-          },
-          "status": "ok"
-        },
         "1.0.0.4084": {
           "features": {
             "available": 6,
@@ -436,15 +407,26 @@
             "total": 132
           },
           "status": "ok"
+        },
+        "1.0.0.4090": {
+          "features": {
+            "available": 5,
+            "total": 6
+          },
+          "ids": {
+            "found": 128,
+            "total": 132
+          },
+          "status": "partly"
         }
       },
       "coverage": {
         "features": true,
-        "have": 6,
-        "level": "full",
+        "have": 5,
+        "level": "some",
         "missing": 0,
         "total": 6,
-        "use": "everything"
+        "use": "ids_pack"
       },
       "group": "enrolled",
       "key": "crimson-frame",
@@ -465,17 +447,6 @@
     {
       "author": "Ratrider",
       "builds": {
-        "1.0.0.4014": {
-          "features": {
-            "available": 10,
-            "total": 10
-          },
-          "ids": {
-            "found": 65,
-            "total": 65
-          },
-          "status": "ok"
-        },
         "1.0.0.4084": {
           "features": {
             "available": 10,
@@ -486,15 +457,26 @@
             "total": 65
           },
           "status": "ok"
+        },
+        "1.0.0.4090": {
+          "features": {
+            "available": 9,
+            "total": 10
+          },
+          "ids": {
+            "found": 64,
+            "total": 65
+          },
+          "status": "partly"
         }
       },
       "coverage": {
         "features": true,
-        "have": 10,
-        "level": "full",
+        "have": 9,
+        "level": "some",
         "missing": 0,
         "total": 10,
-        "use": "everything"
+        "use": "ids_pack"
       },
       "group": "enrolled",
       "key": "custom-mounts-framework",
@@ -515,7 +497,7 @@
     {
       "author": "Flenyx",
       "builds": {
-        "1.0.0.4014": {
+        "1.0.0.4084": {
           "features": {
             "available": 5,
             "total": 5
@@ -526,7 +508,7 @@
           },
           "status": "ok"
         },
-        "1.0.0.4084": {
+        "1.0.0.4090": {
           "features": {
             "available": 5,
             "total": 5
@@ -565,17 +547,6 @@
     {
       "author": "Ratrider",
       "builds": {
-        "1.0.0.4014": {
-          "features": {
-            "available": 6,
-            "total": 6
-          },
-          "ids": {
-            "found": 196,
-            "total": 197
-          },
-          "status": "ok"
-        },
         "1.0.0.4084": {
           "features": {
             "available": 6,
@@ -586,15 +557,26 @@
             "total": 197
           },
           "status": "ok"
+        },
+        "1.0.0.4090": {
+          "features": {
+            "available": 5,
+            "total": 6
+          },
+          "ids": {
+            "found": 195,
+            "total": 197
+          },
+          "status": "partly"
         }
       },
       "coverage": {
         "features": true,
-        "have": 6,
-        "level": "full",
+        "have": 5,
+        "level": "some",
         "missing": 0,
         "total": 6,
-        "use": "everything"
+        "use": "ids_pack"
       },
       "group": "enrolled",
       "key": "havok-physics-ragdoll-blood",
@@ -615,17 +597,6 @@
     {
       "author": "Naesia",
       "builds": {
-        "1.0.0.4014": {
-          "features": {
-            "available": 13,
-            "total": 13
-          },
-          "ids": {
-            "found": 109,
-            "total": 109
-          },
-          "status": "ok"
-        },
         "1.0.0.4084": {
           "features": {
             "available": 13,
@@ -636,15 +607,26 @@
             "total": 109
           },
           "status": "ok"
+        },
+        "1.0.0.4090": {
+          "features": {
+            "available": 12,
+            "total": 13
+          },
+          "ids": {
+            "found": 108,
+            "total": 109
+          },
+          "status": "partly"
         }
       },
       "coverage": {
         "features": true,
-        "have": 13,
-        "level": "full",
+        "have": 12,
+        "level": "some",
         "missing": 0,
         "total": 13,
-        "use": "everything"
+        "use": "ids_pack"
       },
       "group": "enrolled",
       "key": "kc-live-character-editor",
@@ -665,7 +647,7 @@
     {
       "author": "Naesia",
       "builds": {
-        "1.0.0.4014": {
+        "1.0.0.4084": {
           "features": {
             "available": 4,
             "total": 4
@@ -676,7 +658,7 @@
           },
           "status": "ok"
         },
-        "1.0.0.4084": {
+        "1.0.0.4090": {
           "features": {
             "available": 4,
             "total": 4
@@ -715,7 +697,7 @@
     {
       "author": "IKilroyZA",
       "builds": {
-        "1.0.0.4014": {
+        "1.0.0.4084": {
           "features": {
             "available": 1,
             "total": 1
@@ -726,7 +708,7 @@
           },
           "status": "ok"
         },
-        "1.0.0.4084": {
+        "1.0.0.4090": {
           "features": {
             "available": 1,
             "total": 1
@@ -765,7 +747,7 @@
     {
       "author": "Naesia",
       "builds": {
-        "1.0.0.4014": {
+        "1.0.0.4084": {
           "features": {
             "available": 16,
             "total": 16
@@ -776,7 +758,7 @@
           },
           "status": "ok"
         },
-        "1.0.0.4084": {
+        "1.0.0.4090": {
           "features": {
             "available": 16,
             "total": 16
@@ -815,7 +797,7 @@
     {
       "author": "Mikael0",
       "builds": {
-        "1.0.0.4014": {
+        "1.0.0.4084": {
           "features": {
             "available": 2,
             "total": 2
@@ -826,7 +808,7 @@
           },
           "status": "ok"
         },
-        "1.0.0.4084": {
+        "1.0.0.4090": {
           "features": {
             "available": 2,
             "total": 2
@@ -868,7 +850,7 @@
     {
       "author": "sreerajjay",
       "builds": {
-        "1.0.0.4014": {
+        "1.0.0.4084": {
           "features": {
             "available": 30,
             "total": 30
@@ -879,7 +861,7 @@
           },
           "status": "ok"
         },
-        "1.0.0.4084": {
+        "1.0.0.4090": {
           "features": {
             "available": 30,
             "total": 30
@@ -918,17 +900,6 @@
     {
       "author": "sreerajjay",
       "builds": {
-        "1.0.0.4014": {
-          "features": {
-            "available": 7,
-            "total": 7
-          },
-          "ids": {
-            "found": 119,
-            "total": 119
-          },
-          "status": "ok"
-        },
         "1.0.0.4084": {
           "features": {
             "available": 7,
@@ -939,15 +910,26 @@
             "total": 119
           },
           "status": "ok"
+        },
+        "1.0.0.4090": {
+          "features": {
+            "available": 6,
+            "total": 7
+          },
+          "ids": {
+            "found": 117,
+            "total": 119
+          },
+          "status": "broken"
         }
       },
       "coverage": {
         "features": true,
-        "have": 7,
-        "level": "full",
+        "have": 6,
+        "level": "some",
         "missing": 0,
         "total": 7,
-        "use": "everything"
+        "use": "ids_pack"
       },
       "group": "enrolled",
       "key": "super-axiom-force-cdal",
@@ -968,17 +950,6 @@
     {
       "author": "sreerajjay",
       "builds": {
-        "1.0.0.4014": {
-          "features": {
-            "available": 2,
-            "total": 2
-          },
-          "ids": {
-            "found": 64,
-            "total": 64
-          },
-          "status": "ok"
-        },
         "1.0.0.4084": {
           "features": {
             "available": 2,
@@ -989,15 +960,26 @@
             "total": 64
           },
           "status": "ok"
+        },
+        "1.0.0.4090": {
+          "features": {
+            "available": 1,
+            "total": 2
+          },
+          "ids": {
+            "found": 63,
+            "total": 64
+          },
+          "status": "broken"
         }
       },
       "coverage": {
         "features": true,
-        "have": 2,
-        "level": "full",
+        "have": 1,
+        "level": "some",
         "missing": 0,
         "total": 2,
-        "use": "everything"
+        "use": "ids_pack"
       },
       "group": "enrolled",
       "key": "super-jump-double-jump-cdal",
@@ -1018,17 +1000,6 @@
     {
       "author": "sreerajjay",
       "builds": {
-        "1.0.0.4014": {
-          "features": {
-            "available": 2,
-            "total": 2
-          },
-          "ids": {
-            "found": 64,
-            "total": 64
-          },
-          "status": "ok"
-        },
         "1.0.0.4084": {
           "features": {
             "available": 2,
@@ -1039,15 +1010,26 @@
             "total": 64
           },
           "status": "ok"
+        },
+        "1.0.0.4090": {
+          "features": {
+            "available": 1,
+            "total": 2
+          },
+          "ids": {
+            "found": 63,
+            "total": 64
+          },
+          "status": "broken"
         }
       },
       "coverage": {
         "features": true,
-        "have": 2,
-        "level": "full",
+        "have": 1,
+        "level": "some",
         "missing": 0,
         "total": 2,
-        "use": "everything"
+        "use": "ids_pack"
       },
       "group": "enrolled",
       "key": "super-jump-keypress-cdal",
@@ -1068,17 +1050,6 @@
     {
       "author": "sreerajjay",
       "builds": {
-        "1.0.0.4014": {
-          "features": {
-            "available": 2,
-            "total": 2
-          },
-          "ids": {
-            "found": 75,
-            "total": 75
-          },
-          "status": "ok"
-        },
         "1.0.0.4084": {
           "features": {
             "available": 2,
@@ -1089,15 +1060,26 @@
             "total": 75
           },
           "status": "ok"
+        },
+        "1.0.0.4090": {
+          "features": {
+            "available": 1,
+            "total": 2
+          },
+          "ids": {
+            "found": 74,
+            "total": 75
+          },
+          "status": "broken"
         }
       },
       "coverage": {
         "features": true,
-        "have": 2,
-        "level": "full",
+        "have": 1,
+        "level": "some",
         "missing": 0,
         "total": 2,
-        "use": "everything"
+        "use": "ids_pack"
       },
       "group": "enrolled",
       "key": "super-jump-third-palm-cdal",
@@ -1117,43 +1099,43 @@
     }
   ],
   "patch": {
-    "background_under_review": 88,
-    "build": "1.0.0.4084",
+    "background_under_review": 3,
+    "build": "1.0.0.4090",
     "date": "2026-12-17",
-    "game_version": "2.07.02",
+    "game_version": "2.07.03",
     "ids": {
-      "found": 5200,
+      "found": 5245,
       "gone": 197,
       "held": 1,
-      "lost": 88,
+      "lost": 8,
       "total": 5288
     },
     "lost_why": {
       "changed_meaning": 0,
       "held": 0,
       "not_found": 0,
-      "quarantined": 88,
+      "quarantined": 8,
       "removed": 0
     },
-    "previous": "1.0.0.4014",
-    "previous_game_version": "2.07.01",
-    "repairs_open": false,
+    "previous": "1.0.0.4084",
+    "previous_game_version": "2.07.02",
+    "repairs_open": true,
     "rescue": {
       "fixable": 0,
       "needs_ids": 0,
       "other": 0
     },
-    "tier0_under_review": 0,
-    "under_review": 88
+    "tier0_under_review": 5,
+    "under_review": 8
   },
   "summary": {
     "enrolled": {
-      "broken": 0,
+      "broken": 4,
       "none": 0,
       "nopatterns": 0,
-      "ok": 15,
+      "ok": 7,
       "outdated": 0,
-      "partly": 0,
+      "partly": 4,
       "unchecked": 0
     }
   }
