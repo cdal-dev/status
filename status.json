@@ -562,7 +562,6 @@
             "found": 2,
             "total": 2
           },
-          "pinned_addresses": true,
           "status": "ok"
         },
         "1.0.0.4090": {
@@ -574,7 +573,6 @@
             "found": 2,
             "total": 2
           },
-          "pinned_addresses": true,
           "status": "ok"
         }
       },
@@ -597,7 +595,6 @@
       "nexus": "https://www.nexusmods.com/crimsondesert/mods/4305",
       "nexus_checked": "2026-11-22T08:51:06Z",
       "nexus_updated": "2026-11-22T08:34:35Z",
-      "pinned_addresses": true,
       "site_pack": null,
       "supported": {
         "verdict": "unchecked"
