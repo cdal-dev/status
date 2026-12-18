@@ -551,6 +551,59 @@
       }
     },
     {
+      "author": "quanticX",
+      "builds": {
+        "1.0.0.4084": {
+          "features": {
+            "available": 2,
+            "total": 2
+          },
+          "ids": {
+            "found": 2,
+            "total": 2
+          },
+          "pinned_addresses": true,
+          "status": "ok"
+        },
+        "1.0.0.4090": {
+          "features": {
+            "available": 2,
+            "total": 2
+          },
+          "ids": {
+            "found": 2,
+            "total": 2
+          },
+          "pinned_addresses": true,
+          "status": "ok"
+        }
+      },
+      "coverage": {
+        "features": true,
+        "have": 2,
+        "level": "full",
+        "missing": 0,
+        "total": 2,
+        "use": "everything"
+      },
+      "group": "enrolled",
+      "key": "easy-parry-and-evade",
+      "lab": {
+        "verdict": "untested"
+      },
+      "name": "Easy Parry and Evade",
+      "newest_code_upload": "2026-11-22T08:34:35Z",
+      "newest_main_file_upload": "2026-11-22T08:34:35Z",
+      "nexus": "https://www.nexusmods.com/crimsondesert/mods/4305",
+      "nexus_checked": "2026-11-22T08:51:06Z",
+      "nexus_updated": "2026-11-22T08:34:35Z",
+      "pinned_addresses": true,
+      "site_pack": null,
+      "supported": {
+        "verdict": "unchecked"
+      }
+    },
+    {
       "author": "Flenyx",
       "builds": {
         "1.0.0.4084": {
@@ -1292,7 +1345,7 @@
       "broken": 0,
       "none": 0,
       "nopatterns": 0,
-      "ok": 18,
+      "ok": 19,
       "outdated": 0,
       "partly": 0,
       "unchecked": 0
