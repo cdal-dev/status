@@ -951,6 +951,56 @@
       }
     },
     {
+      "author": "Naesia",
+      "builds": {
+        "1.0.0.4084": {
+          "features": {
+            "available": 3,
+            "total": 3
+          },
+          "ids": {
+            "found": 5,
+            "total": 5
+          },
+          "status": "ok"
+        },
+        "1.0.0.4090": {
+          "features": {
+            "available": 3,
+            "total": 3
+          },
+          "ids": {
+            "found": 5,
+            "total": 5
+          },
+          "status": "ok"
+        }
+      },
+      "coverage": {
+        "features": true,
+        "have": 3,
+        "level": "full",
+        "missing": 0,
+        "total": 3,
+        "use": "everything"
+      },
+      "group": "enrolled",
+      "key": "novas-navigation",
+      "lab": {
+        "verdict": "untested"
+      },
+      "name": "NOVAs Navigation",
+      "newest_code_upload": "",
+      "newest_main_file_upload": "",
+      "nexus": "https://www.nexusmods.com/crimsondesert/mods/5012",
+      "nexus_checked": "",
+      "nexus_updated": "",
+      "site_pack": null,
+      "supported": {
+        "verdict": "unchecked"
+      }
+    },
+    {
       "author": "Mikael0",
       "builds": {
         "1.0.0.4084": {
@@ -1342,7 +1392,7 @@
       "broken": 0,
       "none": 0,
       "nopatterns": 0,
-      "ok": 19,
+      "ok": 20,
       "outdated": 0,
       "partly": 0,
       "unchecked": 0
