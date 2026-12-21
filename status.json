@@ -12,24 +12,15 @@
   "delivery": [
     {
       "build": "1.0.0.4090",
-      "catalog_sha256": "ae53191349bbd8dde2ea55a5d23e8312629eb9cd99f4dea5fc846d4247383fc6",
-      "revision": "e456d8359d405c9e073627b063b8f807986ef4e8",
-      "state": "available",
-      "zip_sha256": "901a71c31371b18ce398938dbb135d81c0c1f10b4db761cbef59ac846c24b880"
+      "state": "failed"
     },
     {
       "build": "1.0.0.4084",
-      "catalog_sha256": "ae53191349bbd8dde2ea55a5d23e8312629eb9cd99f4dea5fc846d4247383fc6",
-      "revision": "e456d8359d405c9e073627b063b8f807986ef4e8",
-      "state": "available",
-      "zip_sha256": "901a71c31371b18ce398938dbb135d81c0c1f10b4db761cbef59ac846c24b880"
+      "state": "failed"
     },
     {
       "build": "1.0.0.4014",
-      "catalog_sha256": "ae53191349bbd8dde2ea55a5d23e8312629eb9cd99f4dea5fc846d4247383fc6",
-      "revision": "e456d8359d405c9e073627b063b8f807986ef4e8",
-      "state": "available",
-      "zip_sha256": "901a71c31371b18ce398938dbb135d81c0c1f10b4db761cbef59ac846c24b880"
+      "state": "failed"
     }
   ],
   "game_builds": [
@@ -42,10 +33,10 @@
       "game_version": "2.07.03",
       "game_version_from": "game files",
       "ids": {
-        "found": 5290,
+        "found": 5297,
         "gone": 197,
         "held": 1,
-        "total": 5290
+        "total": 5297
       },
       "pe_timestamp": "0x6B2386B5",
       "size_of_image": "0x13C1F000",
@@ -63,7 +54,7 @@
         "found": 5200,
         "gone": 197,
         "held": 1,
-        "total": 5290
+        "total": 5297
       },
       "pe_timestamp": "0x6B22B315",
       "size_of_image": "0x13A49000",
@@ -78,10 +69,10 @@
       "game_version": "2.07.01",
       "game_version_from": "game files",
       "ids": {
-        "found": 5290,
+        "found": 5297,
         "gone": 197,
         "held": 1,
-        "total": 5290
+        "total": 5297
       },
       "pe_timestamp": "0x6B1B65C1",
       "size_of_image": "0x1349D000",
@@ -96,10 +87,10 @@
       "game_version": "2.07.00",
       "game_version_from": "game files",
       "ids": {
-        "found": 5228,
+        "found": 5235,
         "gone": 197,
         "held": 1,
-        "total": 5290
+        "total": 5297
       },
       "pe_timestamp": "0x6B196C20",
       "size_of_image": "0x13BA7000",
@@ -117,7 +108,7 @@
         "found": 5134,
         "gone": 183,
         "held": 0,
-        "total": 5305
+        "total": 5312
       },
       "pe_timestamp": "0x6B0D18E9",
       "size_of_image": "0x142F3000",
@@ -135,7 +126,7 @@
         "found": 5023,
         "gone": 183,
         "held": 0,
-        "total": 5305
+        "total": 5312
       },
       "pe_timestamp": "0x6B07E5E9",
       "size_of_image": "0x13D05000",
@@ -153,7 +144,7 @@
         "found": 4907,
         "gone": 56,
         "held": 0,
-        "total": 5432
+        "total": 5439
       },
       "pe_timestamp": "0x6AFDC0CF",
       "size_of_image": "0x13C7E000",
@@ -171,7 +162,7 @@
         "found": 4907,
         "gone": 55,
         "held": 0,
-        "total": 5433
+        "total": 5440
       },
       "pe_timestamp": "0x6AF5D198",
       "size_of_image": "0x144E9000",
@@ -186,10 +177,10 @@
       "game_version": "2.04.08",
       "game_version_from": "",
       "ids": {
-        "found": 3862,
+        "found": 3869,
         "gone": 0,
         "held": 0,
-        "total": 5488
+        "total": 5495
       },
       "pe_timestamp": "0x6AED2E85",
       "size_of_image": "0x13CC4000",
@@ -204,10 +195,10 @@
       "game_version": "2.04.06",
       "game_version_from": "patch notes date",
       "ids": {
-        "found": 2009,
+        "found": 2016,
         "gone": 0,
         "held": 0,
-        "total": 5488
+        "total": 5495
       },
       "pe_timestamp": "0x6AEA07A6",
       "size_of_image": "0x13EB2000",
@@ -222,10 +213,10 @@
       "game_version": "2.04.05",
       "game_version_from": "patch notes date",
       "ids": {
-        "found": 2010,
+        "found": 2017,
         "gone": 0,
         "held": 0,
-        "total": 5488
+        "total": 5495
       },
       "pe_timestamp": "0x6AE6E3E8",
       "size_of_image": "0x14073000",
@@ -240,10 +231,10 @@
       "game_version": "2.04.04",
       "game_version_from": "patch notes date",
       "ids": {
-        "found": 1032,
+        "found": 1039,
         "gone": 0,
         "held": 0,
-        "total": 5488
+        "total": 5495
       },
       "pe_timestamp": "0x6AE5F627",
       "size_of_image": "0x13E7F000",
@@ -258,10 +249,10 @@
       "game_version": "2.04.03",
       "game_version_from": "patch notes date",
       "ids": {
-        "found": 1032,
+        "found": 1039,
         "gone": 0,
         "held": 0,
-        "total": 5488
+        "total": 5495
       },
       "pe_timestamp": "0x6AE58024",
       "size_of_image": "0x13EE0000",
@@ -276,10 +267,10 @@
       "game_version": "2.04.02",
       "game_version_from": "patch notes date",
       "ids": {
-        "found": 1031,
+        "found": 1038,
         "gone": 0,
         "held": 0,
-        "total": 5488
+        "total": 5495
       },
       "pe_timestamp": "0x6AE46DD0",
       "size_of_image": "0x14268000",
@@ -294,10 +285,10 @@
       "game_version": "2.04.00",
       "game_version_from": "patch notes date",
       "ids": {
-        "found": 1030,
+        "found": 1037,
         "gone": 0,
         "held": 0,
-        "total": 5488
+        "total": 5495
       },
       "pe_timestamp": "0x6AE387F2",
       "size_of_image": "0x145B9000",
@@ -312,10 +303,10 @@
       "game_version": "2.04.00",
       "game_version_from": "patch notes date",
       "ids": {
-        "found": 1029,
+        "found": 1036,
         "gone": 0,
         "held": 0,
-        "total": 5488
+        "total": 5495
       },
       "pe_timestamp": "0x6AE2C6A6",
       "size_of_image": "0x1435A000",
@@ -330,10 +321,10 @@
       "game_version": "2.03.01 and 2.03.02",
       "game_version_from": "",
       "ids": {
-        "found": 1144,
+        "found": 1147,
         "gone": 0,
         "held": 0,
-        "total": 5488
+        "total": 5495
       },
       "pe_timestamp": "0x6AB28F00",
       "size_of_image": "0x173AB000",
@@ -341,8 +332,8 @@
     }
   ],
   "latest_game": {
-    "cdal_update_pending": false,
-    "delivery": "available",
+    "cdal_update_pending": true,
+    "delivery": "failed",
     "patch_day": null,
     "repairs_in_progress": false,
     "version": "1.0.0.4090"
@@ -1363,11 +1354,11 @@
     "date": "2026-12-21",
     "game_version": "2.07.03",
     "ids": {
-      "found": 5290,
+      "found": 5297,
       "gone": 197,
       "held": 1,
       "lost": 0,
-      "total": 5290
+      "total": 5297
     },
     "lost_why": {
       "changed_meaning": 0,
