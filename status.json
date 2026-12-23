@@ -12,27 +12,15 @@
   "delivery": [
     {
       "build": "1.0.0.4090",
-      "catalog_sha256": "f02e50fc4a2d294d3c69f178beb3189d21ff6a97f694932bc219379ccd57f44a",
-      "refresh": "publishing",
-      "revision": "f517974e18a25f989fb60aad315b56d4bde9ab76",
-      "state": "available",
-      "zip_sha256": "e758b9e326a5e2246d40c722747e1775321bcb903c69a29aa79bb9cfbdb453f3"
+      "state": "unknown"
     },
     {
       "build": "1.0.0.4084",
-      "catalog_sha256": "f02e50fc4a2d294d3c69f178beb3189d21ff6a97f694932bc219379ccd57f44a",
-      "refresh": "publishing",
-      "revision": "f517974e18a25f989fb60aad315b56d4bde9ab76",
-      "state": "available",
-      "zip_sha256": "e758b9e326a5e2246d40c722747e1775321bcb903c69a29aa79bb9cfbdb453f3"
+      "state": "unknown"
     },
     {
       "build": "1.0.0.4014",
-      "catalog_sha256": "f02e50fc4a2d294d3c69f178beb3189d21ff6a97f694932bc219379ccd57f44a",
-      "refresh": "publishing",
-      "revision": "f517974e18a25f989fb60aad315b56d4bde9ab76",
-      "state": "available",
-      "zip_sha256": "e758b9e326a5e2246d40c722747e1775321bcb903c69a29aa79bb9cfbdb453f3"
+      "state": "unknown"
     }
   ],
   "game_builds": [
@@ -344,8 +332,8 @@
     }
   ],
   "latest_game": {
-    "cdal_update_pending": false,
-    "delivery": "available",
+    "cdal_update_pending": true,
+    "delivery": "unknown",
     "patch_day": null,
     "repairs_in_progress": false,
     "version": "1.0.0.4090"
