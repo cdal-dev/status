@@ -6,13 +6,14 @@
     },
     {
       "build": "1.0.0.4084",
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     }
   ],
   "delivery": [
     {
       "build": "1.0.0.4090",
       "catalog_sha256": "f02e50fc4a2d294d3c69f178beb3189d21ff6a97f694932bc219379ccd57f44a",
+      "refresh": "publishing",
       "revision": "f517974e18a25f989fb60aad315b56d4bde9ab76",
       "state": "available",
       "zip_sha256": "e758b9e326a5e2246d40c722747e1775321bcb903c69a29aa79bb9cfbdb453f3"
@@ -20,6 +21,7 @@
     {
       "build": "1.0.0.4084",
       "catalog_sha256": "f02e50fc4a2d294d3c69f178beb3189d21ff6a97f694932bc219379ccd57f44a",
+      "refresh": "publishing",
       "revision": "f517974e18a25f989fb60aad315b56d4bde9ab76",
       "state": "available",
       "zip_sha256": "e758b9e326a5e2246d40c722747e1775321bcb903c69a29aa79bb9cfbdb453f3"
@@ -27,6 +29,7 @@
     {
       "build": "1.0.0.4014",
       "catalog_sha256": "f02e50fc4a2d294d3c69f178beb3189d21ff6a97f694932bc219379ccd57f44a",
+      "refresh": "publishing",
       "revision": "f517974e18a25f989fb60aad315b56d4bde9ab76",
       "state": "available",
       "zip_sha256": "e758b9e326a5e2246d40c722747e1775321bcb903c69a29aa79bb9cfbdb453f3"
@@ -60,7 +63,7 @@
       "game_version": "2.07.02",
       "game_version_from": "game files",
       "ids": {
-        "found": 5202,
+        "found": 5235,
         "gone": 197,
         "held": 1,
         "total": 5668
@@ -114,7 +117,7 @@
       "game_version": "2.06.01",
       "game_version_from": "game files",
       "ids": {
-        "found": 5136,
+        "found": 5169,
         "gone": 183,
         "held": 0,
         "total": 5683
@@ -459,8 +462,8 @@
             "total": 6
           },
           "ids": {
-            "found": 129,
-            "total": 132
+            "found": 130,
+            "total": 133
           },
           "status": "ok"
         },
@@ -470,8 +473,8 @@
             "total": 6
           },
           "ids": {
-            "found": 129,
-            "total": 132
+            "found": 130,
+            "total": 133
           },
           "status": "ok"
         }
@@ -659,8 +662,8 @@
             "total": 6
           },
           "ids": {
-            "found": 196,
-            "total": 197
+            "found": 198,
+            "total": 199
           },
           "status": "ok"
         },
@@ -670,8 +673,8 @@
             "total": 6
           },
           "ids": {
-            "found": 196,
-            "total": 197
+            "found": 198,
+            "total": 199
           },
           "status": "ok"
         }
