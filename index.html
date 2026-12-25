@@ -26,8 +26,8 @@
     </a>
     <div class="top-actions">
       <span class="pill-stat num">Game <b>2.07.03</b> (<code>1.0.0.4090</code>)</span>
-      <span class="pill-stat num">CDAL IDs <b>5,669 / 5,669</b></span>
-      <span class="pill-stat num">Lua API <b>696</b> fn &middot; <b>54</b> ev</span>
+      <span class="pill-stat num">CDAL IDs <b>5,672 / 5,672</b></span>
+      <span class="pill-stat num">Lua API <b>704</b> fn &middot; <b>54</b> ev</span>
       <button type="button" id="theme-toggle">Theme</button>
     </div>
   </header>
@@ -38,7 +38,6 @@
 
   <main>
     
-  <div class="notice warn" id="pending-update"><div>CDAL data update for game version <strong>1.0.0.4090</strong> is publishing. Try Update CDAL.cmd again in a few minutes.</div><span class="badge warn">Updating Now</span></div>
   <section class="grid-4" aria-label="Ecosystem metrics">
     <div class="card">
       <div class="kpi-label">Latest Recorded Build</div>
@@ -47,19 +46,19 @@
     </div>
     <div class="card">
       <div class="kpi-label">CDAL Engine Database</div>
-      <div class="kpi-val">5,669 <span style="font-size:13px;color:var(--muted);font-weight:400">/ 5,669 IDs</span></div>
-      <div class="kpi-sub">3,134 fn &middot; 1,636 hooks &middot; 635 offsets &middot; 325 data &middot; 137 vtables</div>
-      <div class="kpi-sub" id="ids-breakdown">197 replaced or removed &middot; 1 held on 2.07.03 (5,867 cataloged across all builds)</div>
+      <div class="kpi-val">5,672 <span style="font-size:13px;color:var(--muted);font-weight:400">/ 5,672 IDs</span></div>
+      <div class="kpi-sub">3,134 fn &middot; 1,636 hooks &middot; 638 offsets &middot; 325 data &middot; 137 vtables</div>
+      <div class="kpi-sub" id="ids-breakdown">197 replaced or removed &middot; 1 held on 2.07.03 (5,870 cataloged across all builds)</div>
     </div>
     <div class="card">
       <div class="kpi-label">BSX Lua API (1-8)</div>
-      <div class="kpi-val">696 <span style="font-size:13px;color:var(--muted);font-weight:400">functions</span></div>
-      <div class="kpi-sub">54 events &middot; 266 types &middot; 69 namespaces &middot; <a href="lua-api.html">API docs &rarr;</a></div>
+      <div class="kpi-val">704 <span style="font-size:13px;color:var(--muted);font-weight:400">functions</span></div>
+      <div class="kpi-sub">54 events &middot; 275 types &middot; 71 namespaces &middot; <a href="lua-api.html">API docs &rarr;</a></div>
     </div>
     <div class="card">
       <div class="kpi-label">Cookbook &amp; Examples</div>
-      <div class="kpi-val">137 <span style="font-size:13px;color:var(--muted);font-weight:400">entries</span></div>
-      <div class="kpi-sub">38 Cookbook recipes + 92 Lua + 7 C/C++ &middot; <a href="examples.html">Browse source &rarr;</a></div>
+      <div class="kpi-val">138 <span style="font-size:13px;color:var(--muted);font-weight:400">entries</span></div>
+      <div class="kpi-sub">38 Cookbook recipes + 93 Lua + 7 C/C++ &middot; <a href="examples.html">Browse source &rarr;</a></div>
     </div>
   </section>
 
@@ -69,9 +68,9 @@
         <h3>1. CDAL (Core Foundation)</h3>
         <span class="badge ok">v0.11.0 &middot; Public Beta</span>
       </div>
-      <p style="margin:0 0 10px;color:var(--muted)">Permanent numeric IDs for 5,867 targets across 1,775 BlackSpace namespaces in <code>CrimsonDesert.exe</code> plus a shared hook chain manager (<code>cdal::hooks</code>).</p>
+      <p style="margin:0 0 10px;color:var(--muted)">Permanent numeric IDs for 5,870 targets across 1,775 BlackSpace namespaces in <code>CrimsonDesert.exe</code> plus a shared hook chain manager (<code>cdal::hooks</code>).</p>
       <div style="display:flex;gap:8px;flex-wrap:wrap">
-        <a class="btn primary" href="game-builds.html">Browse 5,867 IDs</a>
+        <a class="btn primary" href="game-builds.html">Browse 5,870 IDs</a>
         <a class="btn" href="docs.html#quickstart">Quickstart</a>
         <a class="btn" href="mods.html">Enroll a Mod</a>
       </div>
@@ -96,7 +95,7 @@
         <h3>3. CDAL Companion &amp; Cookbook</h3>
         <span class="badge">Public Beta &middot; Desktop + CLI</span>
       </div>
-      <p style="margin:0 0 10px;color:var(--muted)">Desktop app for players and mod authors: one-click CDAL/BSX setup, offline runner (<code>bsx-lua-run</code>), Flow Builder, Tweak Pack editor, Live Game Inspector, and 137 recipes &amp; examples.</p>
+      <p style="margin:0 0 10px;color:var(--muted)">Desktop app for players and mod authors: one-click CDAL/BSX setup, offline runner (<code>bsx-lua-run</code>), Flow Builder, Tweak Pack editor, Live Game Inspector, and 138 recipes &amp; examples.</p>
       <div style="display:flex;gap:8px;flex-wrap:wrap">
         <a class="btn primary" href="examples.html">Open Cookbook</a>
         <a class="btn" href="docs.html#studio">Companion Guide</a>
@@ -192,7 +191,7 @@
     <div class="card">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
         <h3>Items, Inventory, Stats &amp; Hooks</h3>
-        <span class="badge">69 Namespaces</span>
+        <span class="badge">71 Namespaces</span>
       </div>
       <p style="margin:0 0 10px;color:var(--muted)">Bilingual item catalog search (<code>game.items.search</code>), category trees, inventory grants, player stat deltas, and composable priority hooks (<code>game.hooks</code>).</p>
       <div style="display:flex;gap:8px;flex-wrap:wrap">
@@ -416,7 +415,7 @@ CombatEvents=1</pre>
   </main>
 
   <footer class="footer">
-    <div>CDAL 0.11.0 &middot; BSX 0.9.0 &middot; Crimson Desert Address Library &amp; Script Extender &middot; Data updated <time datetime="2026-12-24">2026-12-24</time></div>
+    <div>CDAL 0.11.0 &middot; BSX 0.9.0 &middot; Crimson Desert Address Library &amp; Script Extender &middot; Data updated <time datetime="2026-12-25">2026-12-25</time></div>
     <div class="footer-links">
       <a href="docs.html">Docs</a>
       <a href="https://github.com/cdal-dev/CDAL" target="_blank" rel="noopener">GitHub</a>
