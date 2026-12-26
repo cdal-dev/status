@@ -651,6 +651,56 @@
       }
     },
     {
+      "author": "Naesia",
+      "builds": {
+        "1.0.0.4084": {
+          "features": {
+            "available": 4,
+            "total": 5
+          },
+          "ids": {
+            "found": 16,
+            "total": 19
+          },
+          "status": "partly"
+        },
+        "1.0.0.4090": {
+          "features": {
+            "available": 5,
+            "total": 5
+          },
+          "ids": {
+            "found": 19,
+            "total": 19
+          },
+          "status": "ok"
+        }
+      },
+      "coverage": {
+        "features": true,
+        "have": 5,
+        "level": "full",
+        "missing": 0,
+        "total": 5,
+        "use": "everything"
+      },
+      "group": "enrolled",
+      "key": "estelsa-fairy-s-companion",
+      "lab": {
+        "verdict": "untested"
+      },
+      "name": "Estelsa - Fairy's Companion",
+      "newest_code_upload": "",
+      "newest_main_file_upload": "",
+      "nexus": "https://www.nexusmods.com/crimsondesert/mods/5148",
+      "nexus_checked": "",
+      "nexus_updated": "",
+      "site_pack": null,
+      "supported": {
+        "verdict": "unchecked"
+      }
+    },
+    {
       "author": "Flenyx",
       "builds": {
         "1.0.0.4084": {
@@ -1439,7 +1489,7 @@
       "broken": 0,
       "none": 0,
       "nopatterns": 0,
-      "ok": 21,
+      "ok": 22,
       "outdated": 0,
       "partly": 0,
       "unchecked": 0
