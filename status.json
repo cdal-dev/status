@@ -855,6 +855,59 @@
       "builds": {
         "1.0.0.4084": {
           "features": {
+            "available": 14,
+            "total": 14
+          },
+          "ids": {
+            "found": 60,
+            "total": 60
+          },
+          "pinned_addresses": true,
+          "status": "ok"
+        },
+        "1.0.0.4090": {
+          "features": {
+            "available": 14,
+            "total": 14
+          },
+          "ids": {
+            "found": 60,
+            "total": 60
+          },
+          "pinned_addresses": true,
+          "status": "ok"
+        }
+      },
+      "coverage": {
+        "features": true,
+        "have": 14,
+        "level": "full",
+        "missing": 0,
+        "total": 14,
+        "use": "everything"
+      },
+      "group": "enrolled",
+      "key": "kc-minimap-live-detection",
+      "lab": {
+        "verdict": "untested"
+      },
+      "name": "KC - Minimap Live Detection",
+      "newest_code_upload": "2026-11-21T12:23:09Z",
+      "newest_main_file_upload": "2026-11-21T12:23:09Z",
+      "nexus": "https://www.nexusmods.com/crimsondesert/mods/4289",
+      "nexus_checked": "2026-11-21T20:51:24Z",
+      "nexus_updated": "2026-11-21T12:23:09Z",
+      "pinned_addresses": true,
+      "site_pack": null,
+      "supported": {
+        "verdict": "unchecked"
+      }
+    },
+    {
+      "author": "Naesia",
+      "builds": {
+        "1.0.0.4084": {
+          "features": {
             "available": 4,
             "total": 4
           },
@@ -1489,7 +1542,7 @@
       "broken": 0,
       "none": 0,
       "nopatterns": 0,
-      "ok": 22,
+      "ok": 23,
       "outdated": 0,
       "partly": 0,
       "unchecked": 0
