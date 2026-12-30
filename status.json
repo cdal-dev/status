@@ -551,6 +551,56 @@
       }
     },
     {
+      "author": "OriginalSeosamh",
+      "builds": {
+        "1.0.0.4084": {
+          "features": {
+            "available": 5,
+            "total": 5
+          },
+          "ids": {
+            "found": 12,
+            "total": 12
+          },
+          "status": "ok"
+        },
+        "1.0.0.4090": {
+          "features": {
+            "available": 5,
+            "total": 5
+          },
+          "ids": {
+            "found": 12,
+            "total": 12
+          },
+          "status": "ok"
+        }
+      },
+      "coverage": {
+        "features": true,
+        "have": 5,
+        "level": "full",
+        "missing": 0,
+        "total": 5,
+        "use": "everything"
+      },
+      "group": "enrolled",
+      "key": "crimson-narrator",
+      "lab": {
+        "verdict": "untested"
+      },
+      "name": "Crimson Narrator",
+      "newest_code_upload": "",
+      "newest_main_file_upload": "",
+      "nexus": "https://www.nexusmods.com/crimsondesert/mods/5331",
+      "nexus_checked": "",
+      "nexus_updated": "",
+      "site_pack": null,
+      "supported": {
+        "verdict": "unchecked"
+      }
+    },
+    {
       "author": "Ratrider",
       "builds": {
         "1.0.0.4084": {
@@ -1542,7 +1592,7 @@
       "broken": 0,
       "none": 0,
       "nopatterns": 0,
-      "ok": 23,
+      "ok": 24,
       "outdated": 0,
       "partly": 0,
       "unchecked": 0
