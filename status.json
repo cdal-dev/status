@@ -399,6 +399,56 @@
       }
     },
     {
+      "author": "OriginalSeosamh",
+      "builds": {
+        "1.0.0.4084": {
+          "features": {
+            "available": 3,
+            "total": 3
+          },
+          "ids": {
+            "found": 35,
+            "total": 36
+          },
+          "status": "ok"
+        },
+        "1.0.0.4090": {
+          "features": {
+            "available": 3,
+            "total": 3
+          },
+          "ids": {
+            "found": 35,
+            "total": 36
+          },
+          "status": "ok"
+        }
+      },
+      "coverage": {
+        "features": true,
+        "have": 3,
+        "level": "full",
+        "missing": 0,
+        "total": 3,
+        "use": "everything"
+      },
+      "group": "enrolled",
+      "key": "armor-break",
+      "lab": {
+        "verdict": "untested"
+      },
+      "name": "Armor Break",
+      "newest_code_upload": "",
+      "newest_main_file_upload": "",
+      "nexus": "https://www.nexusmods.com/crimsondesert/mods/5302",
+      "nexus_checked": "",
+      "nexus_updated": "",
+      "site_pack": null,
+      "supported": {
+        "verdict": "unchecked"
+      }
+    },
+    {
       "author": "Flenyx",
       "builds": {
         "1.0.0.4084": {
@@ -1592,7 +1642,7 @@
       "broken": 0,
       "none": 0,
       "nopatterns": 0,
-      "ok": 24,
+      "ok": 25,
       "outdated": 0,
       "partly": 0,
       "unchecked": 0
