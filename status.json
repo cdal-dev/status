@@ -2,17 +2,18 @@
   "builds": [
     {
       "build": "1.0.0.4090",
-      "date": "2026-12-25"
+      "date": "2027-01-02"
     },
     {
       "build": "1.0.0.4084",
-      "date": "2026-12-23"
+      "date": "2027-01-02"
     }
   ],
   "delivery": [
     {
       "build": "1.0.0.4090",
       "catalog_sha256": "10d6200c509ab5cf30aea9f77b94e82b194c20429c105ddbb6b06b16950a05a9",
+      "refresh": "failed",
       "revision": "442c92fdbe06659c9cbd23aada3ac36f1dd7f822",
       "state": "available",
       "zip_sha256": "35854ee0fd0fe8cded4429b74233e452f8a50ba56e5f2b61d36a7372e357f29d"
@@ -20,6 +21,7 @@
     {
       "build": "1.0.0.4084",
       "catalog_sha256": "10d6200c509ab5cf30aea9f77b94e82b194c20429c105ddbb6b06b16950a05a9",
+      "refresh": "failed",
       "revision": "442c92fdbe06659c9cbd23aada3ac36f1dd7f822",
       "state": "available",
       "zip_sha256": "35854ee0fd0fe8cded4429b74233e452f8a50ba56e5f2b61d36a7372e357f29d"
@@ -27,6 +29,7 @@
     {
       "build": "1.0.0.4014",
       "catalog_sha256": "10d6200c509ab5cf30aea9f77b94e82b194c20429c105ddbb6b06b16950a05a9",
+      "refresh": "failed",
       "revision": "442c92fdbe06659c9cbd23aada3ac36f1dd7f822",
       "state": "available",
       "zip_sha256": "35854ee0fd0fe8cded4429b74233e452f8a50ba56e5f2b61d36a7372e357f29d"
@@ -186,7 +189,7 @@
       "game_version": "2.04.08",
       "game_version_from": "",
       "ids": {
-        "found": 3869,
+        "found": 3870,
         "gone": 0,
         "held": 0,
         "total": 5870
@@ -1610,7 +1613,7 @@
   "patch": {
     "background_under_review": 0,
     "build": "1.0.0.4090",
-    "date": "2026-12-25",
+    "date": "2027-01-02",
     "game_version": "2.07.03",
     "ids": {
       "found": 5672,
